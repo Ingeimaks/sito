@@ -1,0 +1,66 @@
+name: Pubblica il sito
+
+# Costruisce il sito e lo pubblica su GitHub Pages:
+#  - a ogni modifica inviata al ramo principale;
+#  - ogni giorno, per aggiornare da solo ultimi video e numeri del canale;
+#  - a mano, dal pulsante "Run workflow".
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  costruisci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # Finché la variabile del repository DOMINIO_ATTIVO non vale "si" il sito è un'ANTEPRIMA:
+      # vive in una sottocartella (ingeimaks.github.io/<repository>), senza pubblicità né statistiche,
+      # e chiede a Google di non indicizzarlo. Con DOMINIO_ATTIVO = si diventa il sito vero.
+      - name: Anteprima o dominio vero
+        run: |
+          if [ "${{ vars.DOMINIO_ATTIVO }}" = "si" ]; then
+            echo "NEXT_PUBLIC_ADSENSE=1" >> "$GITHUB_ENV"
+            echo "NEXT_PUBLIC_GA_ID=G-RMQQPBZ86L" >> "$GITHUB_ENV"
+          else
+            echo "NEXT_PUBLIC_BASE_PATH=/${{ github.event.repository.name }}" >> "$GITHUB_ENV"
+            echo "NEXT_PUBLIC_ANTEPRIMA=1" >> "$GITHUB_ENV"
+          fi
+
+      - run: npm run build
+
+      - name: Controllo di link e immagini
+        run: node scripts/controlla-sito.mjs
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./out
+
+  pubblica:
+    needs: costruisci
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pubblicazione.outputs.page_url }}
+    steps:
+      - id: pubblicazione
+        uses: actions/deploy-pages@v4
