@@ -66,10 +66,12 @@ const testi = {
     tutteGuide: "Tutte le guide",
     tab2: "Tabella 2 — Argomenti e numero di guide",
     ultime: "Ultime pubblicate",
-    s5: "In sviluppo · Beta a febbraio 2027",
-    app: "Un'app per imparare l'elettronica",
-    appTesto: "Sto lavorando a un'app che ti accompagna dalle basi ai primi progetti. Chi entra in lista d'attesa la prova per primo.",
-    lista: "Entra in lista d'attesa",
+    s5: "In arrivo · Gioco per Android",
+    app: "Voltvale: l'elettronica si impara giocando",
+    appTesto: "È il gioco per Android che sto costruendo per chi parte da zero: lezioni brevi di elettronica e Arduino, si comincia accendendo un LED. Il test sta per partire.",
+    lista: "Vai a voltvale.app",
+    appSotto: "Android · Test in arrivo",
+    appUrl: "https://voltvale.app",
     timbro: "Preliminare",
     s6: "Informazioni per i partner",
     collab: ["Collabo", "razioni"],
@@ -137,10 +139,12 @@ const testi = {
     tutteGuide: "All guides",
     tab2: "Table 2 — Topics and number of guides",
     ultime: "Latest guides",
-    s5: "In development · Beta in February 2027",
-    app: "An app to learn electronics",
-    appTesto: "I'm working on an app that takes you from the basics to your first projects. People on the waiting list get to try it first.",
-    lista: "Join the waiting list",
+    s5: "Coming soon · Android game",
+    app: "Voltvale: learn electronics by playing",
+    appTesto: "It is the Android game I am building for people starting from zero: short lessons on electronics and Arduino, starting with lighting an LED. The test is about to begin.",
+    lista: "Go to voltvale.app",
+    appSotto: "Android · Test coming",
+    appUrl: "https://voltvale.app/en",
     timbro: "Preliminary",
     s6: "Information for partners",
     collab: ["Work ", "with me"],
@@ -470,15 +474,15 @@ export default function Home({ lingua }: { lingua: Lingua }) {
             </p>
             <h2 className="titolo mt-5 text-[1.85rem] min-[420px]:text-4xl sm:text-5xl lg:text-6xl">{t.app}</h2>
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-white/90">{t.appTesto}</p>
-            <Link href={pagine.app[lingua]} className="btn btn-chiaro mt-8 hover:!border-ink hover:!bg-ink hover:!text-paper">
+            <a href={t.appUrl} rel="noopener" className="btn btn-chiaro mt-8 hover:!border-ink hover:!bg-ink hover:!text-paper">
               {t.lista}
               <Freccia />
-            </Link>
+            </a>
           </div>
           <div className="hidden justify-self-center md:block" aria-hidden="true">
             <p className="timbro text-2xl lg:text-3xl xl:text-4xl">
               {t.timbro}
-              <span className="mt-1 block font-mono text-xs font-medium tracking-[0.2em] [font-stretch:100%]">Beta · 02.2027</span>
+              <span className="mt-1 block font-mono text-xs font-medium tracking-[0.2em] [font-stretch:100%]">{t.appSotto}</span>
             </p>
           </div>
         </div>

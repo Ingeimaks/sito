@@ -72,3 +72,6 @@ next-env.d.ts
 
 # copia di sicurezza del vecchio sito e dei DNS: resta solo sul computer
 /copia-wordpress/
+
+# immagini per i social: restano solo sul computer
+storie-instagram/

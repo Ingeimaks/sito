@@ -1,49 +1,50 @@
 import type { Metadata } from "next";
-import { IconaMail } from "@/components/Icone";
+import { Freccia } from "@/components/Icone";
 import { Testata } from "@/components/Testata";
 import { metaPagina } from "@/lib/seo";
-import { sito, type Lingua } from "@/lib/sito";
+import type { Lingua } from "@/lib/sito";
+
+// Voltvale ha un sito suo: questa pagina lo presenta e manda lì chi vuole provarlo.
+const VOLTVALE = { it: "https://voltvale.app", en: "https://voltvale.app/en" };
 
 const testi = {
   it: {
-    metaTitolo: "L'app di Ingeimaks per imparare l'elettronica",
+    metaTitolo: "Voltvale, il gioco per imparare l'elettronica e Arduino",
     metaDescrizione:
-      "Sto preparando un'app per imparare l'elettronica, dalle basi ai primi progetti. Beta prevista a febbraio 2027: entra in lista d'attesa.",
-    etichetta: "In arrivo · Beta a febbraio 2027",
-    titolo: "Un'app per imparare l'elettronica.",
+      "Voltvale è il gioco per Android che sto costruendo per imparare l'elettronica da zero: circuiti da toccare, legge di Ohm e un corso Arduino in 15 lezioni brevi.",
+    etichetta: "In arrivo · Gioco per Android",
+    titolo: "Voltvale: l'elettronica si impara giocando.",
     intro:
-      "Sto lavorando a un'app che ti accompagna dalle basi ai primi progetti. I dettagli arriveranno più avanti: chi entra in lista d'attesa li riceve per primo e prova la beta in anteprima.",
-    pulsante: "Entra in lista d'attesa",
-    oggetto: "Lista d'attesa app Ingeimaks",
-    corpo: "Ciao Giovanni,\nvorrei entrare nella lista d'attesa della beta.\n",
-    listaTitolo: "Come funziona la lista",
+      "Voltvale è il gioco che sto costruendo per chi parte da zero. Lezioni brevi di elettronica e Arduino dentro un villaggio costruito sopra una scheda elettronica: si comincia accendendo un LED, la teoria arriva quando serve.",
+    pulsante: "Vai a voltvale.app",
+    listaTitolo: "Cosa c'è dentro",
     passi: [
-      { titolo: "Scrivi una email", testo: "Basta il pulsante qui sopra: oggetto e testo sono già compilati." },
-      { titolo: "Ti rispondo io", testo: "Ti confermo l'iscrizione alla lista. Nessuna newsletter, nessuno spam." },
-      { titolo: "Provi la beta per primo", testo: "A febbraio 2027 chi è in lista riceve l'accesso prima di tutti." },
+      { titolo: "Circuiti che rispondono", testo: "Apri, chiudi, cambi i valori: il circuito reagisce subito e te ne accorgi dal LED." },
+      { titolo: "5 laboratori, 15 lezioni", testo: "Dal primo circuito alla legge di Ohm, fino a un corso Arduino per principianti. La lezione iniziale dura circa due minuti." },
+      { titolo: "Il tuo primo programma", testo: "Completi Blink pezzo per pezzo, con codice vero: setup, loop, digitalWrite, delay." },
     ],
-    nota: "Il tuo indirizzo viene usato solo per avvisarti della beta. Puoi chiedere di essere tolto dalla lista in qualsiasi momento rispondendo alla stessa email.",
+    nota: "Il test su Android sta per partire. Per entrare usa il pulsante «Diventa tester» su voltvale.app: lì trovi anche una prova da fare subito nel browser.",
     timbro: "Preliminare",
+    timbroSotto: "Android · Test in arrivo",
   },
   en: {
-    metaTitolo: "The Ingeimaks app for learning electronics",
+    metaTitolo: "Voltvale, the game for learning electronics and Arduino",
     metaDescrizione:
-      "I am preparing an app for learning electronics, from the basics to your first projects. Beta planned for February 2027: join the waiting list.",
-    etichetta: "Coming soon · Beta in February 2027",
-    titolo: "An app for learning electronics.",
+      "Voltvale is the Android game I am building for learning electronics from scratch: circuits you can touch, Ohm's law and an Arduino course in 15 short lessons.",
+    etichetta: "Coming soon · Android game",
+    titolo: "Voltvale: learn electronics by playing.",
     intro:
-      "I am working on an app that takes you from the basics to your first projects. Details will follow later: people on the waiting list receive them first and try the beta early.",
-    pulsante: "Join the waiting list",
-    oggetto: "Ingeimaks app waiting list",
-    corpo: "Hi Giovanni,\nI would like to join the waiting list for the beta.\n",
-    listaTitolo: "How the list works",
+      "Voltvale is the game I am building for people starting from zero. Short lessons on electronics and Arduino inside a village built on top of a circuit board: you start by lighting an LED, and the theory comes when you need it.",
+    pulsante: "Go to voltvale.app",
+    listaTitolo: "What is inside",
     passi: [
-      { titolo: "Send an email", testo: "Just use the button above: subject and message are already filled in." },
-      { titolo: "I reply personally", testo: "I confirm your place on the list. No newsletter, no spam." },
-      { titolo: "You try the beta first", testo: "In February 2027 people on the list get access before everyone else." },
+      { titolo: "Circuits that respond", testo: "Open, close, change the values: the circuit reacts straight away and the LED shows it." },
+      { titolo: "5 labs, 15 lessons", testo: "From the first circuit to Ohm's law, up to an Arduino course for beginners. The first lesson takes about two minutes." },
+      { titolo: "Your first program", testo: "You complete Blink piece by piece, with real code: setup, loop, digitalWrite, delay." },
     ],
-    nota: "Your address is used only to let you know about the beta. You can ask to be removed from the list at any time by replying to the same email.",
+    nota: "The Android test is about to start. To join, use the tester button on voltvale.app: there is also a demo you can try right away in the browser.",
     timbro: "Preliminary",
+    timbroSotto: "Android · Test coming",
   },
 };
 
@@ -55,18 +56,14 @@ export function metadati(lingua: Lingua): Metadata {
 export default function App({ lingua }: { lingua: Lingua }) {
   const t = testi[lingua];
 
-  // La lista d'attesa per ora passa da una email già compilata: nessun servizio esterno,
-  // nessun dato salvato dal sito. Quando serve un modulo vero basta cambiare questo link.
-  const iscrizione = `mailto:${sito.email}?subject=${encodeURIComponent(t.oggetto)}&body=${encodeURIComponent(t.corpo)}`;
-
   return (
     <>
       <Testata etichetta={t.etichetta} titolo={t.titolo}>
         <p>{t.intro}</p>
         <div className="mt-8 text-base">
-          <a href={iscrizione} className="btn btn-coral">
-            <IconaMail />
+          <a href={VOLTVALE[lingua]} rel="noopener" className="btn btn-coral">
             {t.pulsante}
+            <Freccia />
           </a>
         </div>
       </Testata>
@@ -94,7 +91,7 @@ export default function App({ lingua }: { lingua: Lingua }) {
         <div className="max-w-full justify-self-center overflow-hidden px-4 py-8 text-accent" aria-hidden="true">
           <p className="timbro text-xl min-[420px]:text-3xl sm:text-4xl">
             {t.timbro}
-            <span className="mt-1 block font-mono text-xs font-medium tracking-[0.2em] [font-stretch:100%]">Beta · 02.2027</span>
+            <span className="mt-1 block font-mono text-xs font-medium tracking-[0.2em] [font-stretch:100%]">{t.timbroSotto}</span>
           </p>
         </div>
       </section>

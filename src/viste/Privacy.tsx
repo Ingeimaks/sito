@@ -64,9 +64,9 @@ const testi = {
           "Le miniature dei video sono immagini caricate dai server di YouTube. Il player viene caricato solo quando fai clic su un video, dal dominio youtube-nocookie.com. Da quel momento vale anche l'informativa di YouTube (Google).",
       },
       {
-        titolo: "Email e lista d'attesa dell'app",
+        titolo: "Email e Voltvale",
         testo:
-          "Se mi scrivi, uso il tuo indirizzo e il contenuto del messaggio solo per risponderti. Se chiedi di entrare nella lista d'attesa dell'app, conservo il tuo indirizzo solo per avvisarti dell'apertura della beta; puoi chiedere di essere cancellato in qualsiasi momento rispondendo alla stessa email.",
+          "Se mi scrivi, uso il tuo indirizzo e il contenuto del messaggio solo per risponderti. Se in passato hai chiesto da questo sito di entrare nella lista d'attesa dell'app, conservo il tuo indirizzo solo per avvisarti dell'apertura del test; puoi chiedere di essere cancellato in qualsiasi momento rispondendo alla stessa email. Il gioco Voltvale ha un sito suo, voltvale.app, con una propria informativa sulla privacy.",
       },
       {
         titolo: "Dove si trovano i file del sito",
@@ -140,9 +140,9 @@ const testi = {
           "Video thumbnails are images loaded from YouTube's servers. The player is loaded only when you click on a video, from the youtube-nocookie.com domain. From that moment the YouTube (Google) privacy policy also applies.",
       },
       {
-        titolo: "Email and the app waiting list",
+        titolo: "Email and Voltvale",
         testo:
-          "If you write to me, I use your address and the content of your message only to reply. If you ask to join the app waiting list, I keep your address only to let you know when the beta opens; you can ask to be removed at any time by replying to the same email.",
+          "If you write to me, I use your address and the content of your message only to reply. If you previously asked through this site to join the app waiting list, I keep your address only to let you know when the test opens; you can ask to be removed at any time by replying to the same email. The Voltvale game has its own website, voltvale.app, with its own privacy policy.",
       },
       {
         titolo: "Where the site's files are hosted",
