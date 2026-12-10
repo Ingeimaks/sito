@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ArticoloCard } from "@/components/ArticoloCard";
-import { IconaCategoria } from "@/components/Icone";
+import { TabellaArgomenti } from "@/components/TabellaArgomenti";
 import { Testata } from "@/components/Testata";
-import { articoliDi, tuttiGliArticoli } from "@/lib/articoli";
-import { categorie } from "@/lib/sito";
+import { tuttiGliArticoli } from "@/lib/articoli";
 
 export const metadata: Metadata = {
   title: "Progetti e tutorial di elettronica",
@@ -25,32 +23,13 @@ export default function Progetti() {
         </p>
       </Testata>
 
-      <section className="section !pb-6 !pt-10">
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {categorie.map((c) => (
-            <Link
-              key={c.slug}
-              href={`/category/${c.slug}/`}
-              className="group surface flex gap-4 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:bg-card-hover"
-            >
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-primary/25 bg-primary/10 text-primary">
-                <IconaCategoria slug={c.slug} />
-              </span>
-              <div className="min-w-0">
-                <h2 className="flex items-baseline justify-between gap-3 font-semibold">
-                  {c.nome}
-                  <span className="font-mono text-xs font-normal text-muted-foreground">{articoliDi(c.slug).length} guide</span>
-                </h2>
-                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{c.descrizione}</p>
-              </div>
-            </Link>
-          ))}
-        </div>
+      <section className="section !pb-4 !pt-12">
+        <TabellaArgomenti didascalia="Tabella 1 — Argomenti e numero di guide" />
       </section>
 
       <section className="section !pt-8">
-        <h2 className="text-2xl font-bold tracking-tight">Tutte le guide</h2>
-        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <h2 className="titolo border-t-2 border-ink pt-5 text-3xl sm:text-4xl">Tutte le guide</h2>
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {articoli.map((a) => (
             <ArticoloCard key={a.slug} articolo={a} />
           ))}

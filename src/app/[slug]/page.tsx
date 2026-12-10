@@ -62,23 +62,23 @@ export default async function PaginaArticolo({ params }: { params: Promise<{ slu
   return (
     <>
       <article>
-        <header className="relative overflow-hidden border-b">
-          <div className="bg-grid absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black,transparent_75%)]" aria-hidden="true" />
+        <header className="relative border-b border-ink">
+          <div className="bg-grid absolute inset-0" aria-hidden="true" />
           <div className="relative mx-auto max-w-3xl px-4 pb-10 pt-10 sm:px-6 md:pt-14">
             <nav aria-label="Percorso" className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground">
-              <Link href="/progetti/" className="hover:text-primary">
+              <Link href="/progetti/" className="hover:text-ink">
                 Progetti
               </Link>
               {categoria && (
                 <>
                   <span aria-hidden="true">/</span>
-                  <Link href={`/category/${categoria}/`} className="text-primary hover:underline">
+                  <Link href={`/category/${categoria}/`} className="text-accent hover:underline">
                     {nomeCategoria(categoria)}
                   </Link>
                 </>
               )}
             </nav>
-            <h1 className="mt-5 text-balance text-3xl font-bold leading-[1.12] tracking-tight sm:text-[2.6rem]">{a.titolo}</h1>
+            <h1 className="mt-5 text-balance text-3xl font-extrabold leading-[1.1] sm:text-[2.75rem]">{a.titolo}</h1>
             <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
               <span>
                 Di <Link href="/chi-sono/" className="text-foreground hover:text-primary">{sito.autore}</Link>
@@ -97,12 +97,12 @@ export default async function PaginaArticolo({ params }: { params: Promise<{ slu
             <img
               src={file(a.copertina)}
               alt=""
-              className="mb-9 aspect-[16/9] w-full rounded-2xl border border-border-strong object-cover"
+              className="mb-10 aspect-[16/9] w-full border border-ink object-cover"
             />
           )}
 
           {datato && (
-            <p className="mb-8 rounded-xl border border-coral/30 bg-coral/5 px-4 py-3 text-sm leading-relaxed text-muted-foreground">
+            <p className="mb-8 border-l-[3px] border-accent bg-card px-4 py-3 text-sm leading-relaxed text-muted-foreground">
               <strong className="font-semibold text-foreground">Guida del {anno}.</strong> I concetti restano validi, ma
               versioni di software, librerie e prezzi possono essere cambiati.
             </p>
@@ -110,12 +110,12 @@ export default async function PaginaArticolo({ params }: { params: Promise<{ slu
 
           <div className="prosa" dangerouslySetInnerHTML={{ __html: a.html }} />
 
-          <aside className="surface mt-14 flex flex-col items-start gap-5 p-6 sm:flex-row sm:items-center sm:justify-between">
+          <aside className="mt-14 flex flex-col items-start gap-5 border-[1.5px] border-ink bg-card p-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <p className="font-semibold">Ti è stata utile questa guida?</p>
+              <p className="font-display text-lg font-bold">Ti è stata utile questa guida?</p>
               <p className="mt-1 text-sm text-muted-foreground">Sul canale trovi il video completo e i progetti più recenti.</p>
             </div>
-            <a href={sito.iscriviti} rel="noopener" className="btn btn-primary shrink-0">
+            <a href={sito.iscriviti} rel="noopener" className="btn btn-coral shrink-0">
               <IconaYoutube />
               Iscriviti al canale
             </a>
@@ -123,10 +123,10 @@ export default async function PaginaArticolo({ params }: { params: Promise<{ slu
         </div>
       </article>
 
-      <section className="border-t bg-card/40">
+      <section className="border-t border-ink bg-paper-2">
         <div className="section !py-14">
-          <h2 className="text-2xl font-bold tracking-tight">Altri progetti</h2>
-          <div className="mt-6 grid gap-5 sm:grid-cols-3">
+          <h2 className="titolo text-3xl sm:text-4xl">Altri progetti</h2>
+          <div className="mt-8 grid gap-6 sm:grid-cols-3">
             {correlati(a).map((b) => (
               <ArticoloCard key={b.slug} articolo={b} />
             ))}

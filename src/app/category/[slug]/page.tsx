@@ -38,7 +38,7 @@ export default async function PaginaCategoria({ params }: { params: Promise<{ sl
 
       <section className="section !pt-10">
         <nav aria-label="Argomenti" className="flex flex-wrap gap-2">
-          <Link href="/progetti/" className="rounded-full border border-border-strong px-3.5 py-1.5 text-sm text-muted-foreground hover:border-primary hover:text-primary">
+          <Link href="/progetti/" className="border border-ink px-3.5 py-1.5 font-mono text-xs uppercase tracking-[0.12em] hover:bg-ink hover:text-paper">
             Tutti
           </Link>
           {categorie.map((c) => (
@@ -48,8 +48,8 @@ export default async function PaginaCategoria({ params }: { params: Promise<{ sl
               aria-current={c.slug === categoria.slug ? "page" : undefined}
               className={
                 c.slug === categoria.slug
-                  ? "rounded-full bg-primary px-3.5 py-1.5 text-sm font-semibold text-primary-foreground"
-                  : "rounded-full border border-border-strong px-3.5 py-1.5 text-sm text-muted-foreground hover:border-primary hover:text-primary"
+                  ? "border border-ink bg-ink px-3.5 py-1.5 font-mono text-xs uppercase tracking-[0.12em] text-paper"
+                  : "border border-ink px-3.5 py-1.5 font-mono text-xs uppercase tracking-[0.12em] hover:bg-ink hover:text-paper"
               }
             >
               {c.nome}
@@ -57,7 +57,7 @@ export default async function PaginaCategoria({ params }: { params: Promise<{ sl
           ))}
         </nav>
 
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {articoli.map((a) => (
             <ArticoloCard key={a.slug} articolo={a} />
           ))}

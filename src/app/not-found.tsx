@@ -5,11 +5,11 @@ import { categorie } from "@/lib/sito";
 // Pagina mostrata quando un indirizzo non esiste (anche per i vecchi articoli non migrati).
 export default function NonTrovata() {
   return (
-    <section className="relative overflow-hidden">
-      <div className="bg-grid absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black,transparent_75%)]" aria-hidden="true" />
+    <section className="relative">
+      <div className="bg-grid absolute inset-0" aria-hidden="true" />
       <div className="section relative text-center md:!py-28">
         <p className="eyebrow">Errore 404</p>
-        <h1 className="mx-auto mt-5 max-w-2xl text-balance text-4xl font-bold tracking-tight sm:text-5xl">
+        <h1 className="titolo mx-auto mt-5 max-w-3xl text-balance text-4xl sm:text-6xl">
           Questa pagina non c&apos;è più.
         </h1>
         <p className="mx-auto mt-5 max-w-md text-lg text-muted-foreground">
@@ -28,7 +28,7 @@ export default function NonTrovata() {
             <li key={c.slug}>
               <Link
                 href={`/category/${c.slug}/`}
-                className="rounded-full border border-border-strong px-3.5 py-1.5 text-sm text-muted-foreground hover:border-primary hover:text-primary"
+                className="border border-ink px-3.5 py-1.5 font-mono text-xs uppercase tracking-[0.12em] hover:bg-ink hover:text-paper"
               >
                 {c.nome}
               </Link>

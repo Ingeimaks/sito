@@ -1,36 +1,61 @@
 @import "tailwindcss";
 
-/* Stessa palette del media kit (tema scuro): blu/ciano dello scudo + corallo della "K". */
+/*
+  Stile "scheda tecnica": il sito è impaginato come il datasheet di un componente.
+  Carta calda, inchiostro quasi nero, un solo colore d'accento (il rosso della "K" del logo)
+  e l'azzurro dello scudo usato come evidenziatore. Linee sottili, angoli vivi, niente aloni.
+*/
 :root {
-  --background: #050b16;
-  --foreground: #ecf3f8;
-  --card: #0a1421;
-  --card-hover: #0e1b2b;
-  --muted: #15202d;
-  --muted-foreground: #96a7b7;
-  --primary: #37d2f2;
-  --primary-foreground: #04111c;
-  --coral: #f66d67;
-  --border: rgb(255 255 255 / 0.09);
-  --border-strong: rgb(255 255 255 / 0.16);
-  --grid-line: rgb(55 210 242 / 0.06);
-  color-scheme: dark;
+  --paper: #f3efe6;
+  --paper-2: #e9e3d6;
+  --card: #faf7f0;
+  --ink: #14171a;
+  --ink-soft: #565c63;
+  --accent: #dc4530;
+  --accent-ink: #ffffff;
+  --marker: #8fdcee;
+  --night: #14171a;
+  --line: rgb(20 23 26 / 0.18);
+  --line-strong: rgb(20 23 26 / 0.9);
+  --grid-line: rgb(20 23 26 / 0.05);
+
+  /* Disponibili anche fuori da Tailwind (ad esempio nella scena 3D). */
+  --font-mono: var(--font-plex-mono), ui-monospace, "Cascadia Mono", monospace;
+  --font-display: var(--font-archivo), "Arial Black", system-ui, sans-serif;
+
+  color-scheme: light;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-background: var(--paper);
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-foreground: var(--ink);
+  --color-ink: var(--ink);
+  --color-night: var(--night);
   --color-card: var(--card);
-  --color-card-hover: var(--card-hover);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-coral: var(--coral);
-  --color-border: var(--border);
-  --color-border-strong: var(--border-strong);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card-hover: #ffffff;
+  --color-muted: var(--paper-2);
+  --color-muted-foreground: var(--ink-soft);
+  --color-primary: var(--accent);
+  --color-primary-foreground: var(--accent-ink);
+  --color-accent: var(--accent);
+  --color-coral: var(--accent);
+  --color-marker: var(--marker);
+  --color-border: var(--line);
+  --color-border-strong: var(--line-strong);
+
+  --font-sans: var(--font-plex-sans), system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, "Cascadia Mono", monospace;
+  --font-display: var(--font-archivo), "Arial Black", system-ui, sans-serif;
+
+  /* Angoli vivi ovunque: i raggi grandi di Tailwind diventano appena accennati. */
+  --radius-sm: 1px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --radius-xl: 3px;
+  --radius-2xl: 3px;
+  --radius-3xl: 4px;
 }
 
 @layer base {
@@ -39,57 +64,97 @@
     scroll-padding-top: 5rem;
   }
   * {
-    border-color: var(--border);
+    border-color: var(--line);
   }
   body {
-    background: var(--background);
-    color: var(--foreground);
-    font-family: var(--font-geist-sans), system-ui, sans-serif;
-    font-feature-settings: "ss01", "cv11";
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-plex-sans), system-ui, sans-serif;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.015em;
   }
   a:focus-visible,
   button:focus-visible,
   input:focus-visible {
-    outline: 2px solid var(--primary);
-    outline-offset: 2px;
-    border-radius: 0.375rem;
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
   }
   ::selection {
-    background: rgb(55 210 242 / 0.3);
+    background: var(--marker);
+    color: var(--ink);
   }
 }
 
 @layer components {
-  /* Griglia tecnica tipo carta millimetrata / PCB. */
+  /* Carta millimetrata appena visibile. */
   .bg-grid {
     background-image:
       linear-gradient(var(--grid-line) 1px, transparent 1px),
       linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-    background-size: 48px 48px;
+    background-size: 24px 24px;
   }
 
+  /* Titoli grandi: grottesco largo, maiuscolo, da manifesto tecnico. */
+  .titolo {
+    font-family: var(--font-display);
+    font-stretch: 125%;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    line-height: 0.94;
+    /* Rete di sicurezza su schermi stretti: le parole lunghe vanno a capo con il trattino. */
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
+  /* Passata di evidenziatore sotto una parola. */
+  .evidenzia,
   .text-gradient {
-    background: linear-gradient(100deg, var(--foreground) 15%, var(--primary) 90%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    background: linear-gradient(transparent 56%, var(--marker) 56% 90%, transparent 90%);
+    padding-inline: 0.06em;
+    margin-inline: -0.06em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  /* Etichette tecniche: monospaziato piccolo, maiuscolo. */
+  .etichetta,
+  .eyebrow,
+  .serigrafia {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .eyebrow {
+    color: var(--accent);
   }
 
   .surface {
-    border: 1px solid var(--border);
-    border-radius: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 2px;
     background: var(--card);
   }
 
   .section {
     margin-inline: auto;
     width: 100%;
-    max-width: 72rem;
-    padding: 4rem 1rem;
+    max-width: 76rem;
+    padding: 3.5rem 1.25rem;
   }
   @media (min-width: 640px) {
     .section {
-      padding-inline: 1.5rem;
+      padding-inline: 2rem;
     }
   }
   @media (min-width: 768px) {
@@ -97,31 +162,15 @@
       padding-block: 5.5rem;
     }
   }
-  @media (min-width: 1024px) {
-    .section {
-      padding-inline: 2rem;
-    }
-  }
-
-  .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-family: var(--font-geist-mono), ui-monospace, monospace;
-    font-size: 0.75rem;
-    font-weight: 500;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--primary);
-  }
 
   .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.5rem;
-    border-radius: 9999px;
-    padding: 0.7rem 1.25rem;
+    gap: 0.6rem;
+    border: 1.5px solid var(--ink);
+    border-radius: 2px;
+    padding: 0.8rem 1.25rem;
     font-size: 0.9375rem;
     font-weight: 600;
     line-height: 1.2;
@@ -131,126 +180,121 @@
       color 0.15s;
   }
   .btn-primary {
-    background: var(--primary);
-    color: var(--primary-foreground);
+    background: var(--ink);
+    color: var(--paper);
   }
   .btn-primary:hover {
-    background: #6adff6;
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--accent-ink);
   }
   .btn-ghost {
-    border: 1px solid var(--border-strong);
-    color: var(--foreground);
+    color: var(--ink);
   }
   .btn-ghost:hover {
-    border-color: var(--primary);
-    color: var(--primary);
+    background: var(--ink);
+    color: var(--paper);
   }
   .btn-coral {
-    background: var(--coral);
-    color: #1c0706;
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--accent-ink);
   }
   .btn-coral:hover {
-    background: #f98b86;
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--paper);
   }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
+  /* Varianti per le fasce scure o colorate. */
+  .btn-chiaro {
+    border-color: var(--paper);
+    background: var(--paper);
+    color: var(--ink);
   }
-  * {
-    transition: none !important;
+  .btn-chiaro:hover {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--accent-ink);
   }
-}
-
-/* ---------- Motivo "circuito stampato" ---------- */
-
-/* Impulsi che corrono lungo le piste. */
-.pista-impulso {
-  stroke-dasharray: 26 1400;
-  stroke-dashoffset: 1426;
-  animation: impulso 7s linear infinite;
-}
-@keyframes impulso {
-  to {
-    stroke-dashoffset: 0;
+  .btn-contorno-chiaro {
+    border-color: rgb(243 239 230 / 0.6);
+    color: var(--paper);
   }
-}
-
-/* Il video in evidenza è disegnato come un integrato: piedini sui lati. */
-.piedini {
-  position: absolute;
-  top: 1.75rem;
-  bottom: 1.75rem;
-  display: none;
-  flex-direction: column;
-  justify-content: space-between;
-  width: 14px;
-}
-@media (min-width: 768px) {
-  .piedini {
-    display: flex;
+  .btn-contorno-chiaro:hover {
+    border-color: var(--paper);
+    background: var(--paper);
+    color: var(--ink);
   }
-}
-.piedini span {
-  display: block;
-  height: 6px;
-  border-radius: 2px;
-  background: linear-gradient(90deg, rgb(55 210 242 / 0.15), rgb(55 210 242 / 0.6));
-}
-.piedini-sx {
-  left: -14px;
-}
-.piedini-dx {
-  right: -14px;
-  transform: scaleX(-1);
-}
 
-/* Etichetta tipo serigrafia: "U1 · ULTIMO VIDEO". */
-.serigrafia {
-  font-family: var(--font-geist-mono), ui-monospace, monospace;
-  font-size: 0.6875rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--muted-foreground);
-}
-
-/* Punto "acceso" accanto alle etichette. */
-.led {
-  display: inline-block;
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 9999px;
-  background: var(--coral);
-  box-shadow: 0 0 0 0 rgb(246 109 103 / 0.6);
-  animation: led 2.4s ease-out infinite;
-}
-@keyframes led {
-  70%,
-  100% {
-    box-shadow: 0 0 0 0.5rem rgb(246 109 103 / 0);
+  /* Rifili agli angoli, come sulle tavole da stampa. */
+  .rifili {
+    position: relative;
   }
-}
+  .rifili::before {
+    content: "";
+    position: absolute;
+    inset: -9px;
+    pointer-events: none;
+    --r: var(--rifilo, var(--ink));
+    background:
+      linear-gradient(var(--r), var(--r)) top left / 16px 1px no-repeat,
+      linear-gradient(var(--r), var(--r)) top left / 1px 16px no-repeat,
+      linear-gradient(var(--r), var(--r)) top right / 16px 1px no-repeat,
+      linear-gradient(var(--r), var(--r)) top right / 1px 16px no-repeat,
+      linear-gradient(var(--r), var(--r)) bottom left / 16px 1px no-repeat,
+      linear-gradient(var(--r), var(--r)) bottom left / 1px 16px no-repeat,
+      linear-gradient(var(--r), var(--r)) bottom right / 16px 1px no-repeat,
+      linear-gradient(var(--r), var(--r)) bottom right / 1px 16px no-repeat;
+  }
 
-/* ---------- Fascia scorrevole dei partner ---------- */
-.fascia {
-  display: flex;
-  overflow: hidden;
-  mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
-}
-.fascia-binario {
-  display: flex;
-  flex-shrink: 0;
-  gap: 0.75rem;
-  padding-right: 0.75rem;
-  animation: scorri 38s linear infinite;
-}
-.fascia:hover .fascia-binario {
-  animation-play-state: paused;
-}
-@keyframes scorri {
-  to {
-    transform: translateX(-100%);
+  /* Timbro, come "PRELIMINARY" sulle schede tecniche dei prodotti non ancora usciti. */
+  .timbro {
+    display: inline-block;
+    border: 3px solid currentColor;
+    border-radius: 4px;
+    padding: 0.5em 0.9em 0.4em;
+    font-family: var(--font-display);
+    font-stretch: 125%;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    line-height: 1.1;
+    text-align: center;
+    text-transform: uppercase;
+    transform: rotate(-9deg);
+  }
+
+  /* Tabelle da scheda tecnica. */
+  .tabella-dati {
+    width: 100%;
+    border-collapse: collapse;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+  }
+  .tabella-dati th {
+    border-bottom: 1px solid var(--ink);
+    padding: 0.6rem 0.75rem 0.55rem 0;
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-align: left;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .tabella-dati td {
+    border-bottom: 1px solid var(--line);
+    padding: 0.8rem 0.75rem 0.8rem 0;
+    vertical-align: baseline;
+  }
+  .tabella-dati tr:last-child td {
+    border-bottom: 0;
+  }
+  .tabella-dati .num {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    white-space: nowrap;
   }
 }
 
@@ -258,116 +302,68 @@
 .riga-scorrevole {
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: minmax(9.5rem, 1fr);
-  gap: 0.875rem;
+  grid-auto-columns: minmax(9.25rem, 1fr);
+  gap: 1rem;
   overflow-x: auto;
   scroll-snap-type: x proximity;
-  padding-bottom: 0.5rem;
+  padding-bottom: 0.75rem;
   scrollbar-width: thin;
-  scrollbar-color: var(--muted) transparent;
+  scrollbar-color: rgb(243 239 230 / 0.35) transparent;
 }
 .riga-scorrevole > * {
   scroll-snap-align: start;
-}
-
-/* ---------- Comparsa delle sezioni mentre si scorre (solo browser che la supportano) ---------- */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .compare {
-      animation: compare linear both;
-      animation-timeline: view();
-      animation-range: cover 0% cover 15%;
-    }
-  }
-}
-@keyframes compare {
-  from {
-    opacity: 0;
-    transform: translateY(28px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-/* Chi ha disattivato le animazioni nel sistema vede tutto fermo: niente impulsi,
-   e i loghi dei partner disposti su più righe invece che in scorrimento. */
-@media (prefers-reduced-motion: reduce) {
-  .pista-impulso {
-    display: none;
-  }
-  .led,
-  .fascia-binario {
-    animation: none;
-  }
-  .fascia {
-    mask-image: none;
-    justify-content: center;
-    padding-inline: 1rem;
-  }
-  .fascia-binario {
-    flex-shrink: 1;
-    flex-wrap: wrap;
-    justify-content: center;
-    max-width: 72rem;
-    padding-right: 0;
-  }
-  .fascia-binario[aria-hidden="true"] {
-    display: none;
-  }
 }
 
 /* ---------- Testo degli articoli ---------- */
 .prosa {
   font-size: 1.0625rem;
   line-height: 1.75;
-  color: #d5e0ea;
+  color: #24282d;
   overflow-wrap: break-word;
 }
 .prosa > * + * {
   margin-top: 1.25em;
 }
 .prosa h2 {
-  margin-top: 2.2em;
+  margin-top: 2.3em;
+  border-top: 1px solid var(--line-strong);
+  padding-top: 0.7em;
   font-size: 1.6rem;
-  font-weight: 700;
-  line-height: 1.25;
-  letter-spacing: -0.02em;
-  color: var(--foreground);
+  line-height: 1.2;
+  color: var(--ink);
   scroll-margin-top: 5rem;
 }
 .prosa h3 {
   margin-top: 1.8em;
   font-size: 1.25rem;
-  font-weight: 600;
   line-height: 1.3;
-  color: var(--foreground);
+  color: var(--ink);
 }
 .prosa h4 {
   margin-top: 1.6em;
   font-weight: 600;
-  color: var(--foreground);
+  color: var(--ink);
 }
 .prosa a {
-  color: var(--primary);
+  color: var(--ink);
   text-decoration: underline;
-  text-decoration-color: rgb(55 210 242 / 0.4);
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
 .prosa a:hover {
-  text-decoration-color: var(--primary);
+  color: var(--accent);
 }
 .prosa strong {
   font-weight: 600;
-  color: var(--foreground);
+  color: var(--ink);
 }
 .prosa ul,
 .prosa ol {
   padding-left: 1.4em;
 }
 .prosa ul {
-  list-style: disc;
+  list-style: square;
 }
 .prosa ol {
   list-style: decimal;
@@ -376,33 +372,29 @@
   margin-top: 0.4em;
 }
 .prosa li::marker {
-  color: var(--primary);
+  color: var(--accent);
 }
 .prosa blockquote {
-  border-left: 2px solid var(--primary);
+  border-left: 3px solid var(--accent);
   background: var(--card);
-  border-radius: 0 0.75rem 0.75rem 0;
   padding: 0.9em 1.2em;
-  color: var(--foreground);
+  color: var(--ink);
 }
 .prosa img {
   max-width: 100%;
   height: auto;
-  border-radius: 0.875rem;
-  border: 1px solid var(--border);
+  border: 1px solid var(--line-strong);
 }
 .prosa code {
-  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.875em;
-  background: var(--muted);
-  border-radius: 0.375rem;
+  background: var(--paper-2);
   padding: 0.15em 0.4em;
 }
 .prosa pre {
   overflow-x: auto;
-  border: 1px solid var(--border);
-  border-radius: 0.875rem;
-  background: #060d18;
+  background: var(--night);
+  color: #e9e4d8;
   padding: 1.1em 1.25em;
   font-size: 0.875rem;
   line-height: 1.6;
@@ -415,13 +407,13 @@
 }
 .prosa hr {
   border: 0;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid var(--line-strong);
   margin-block: 2.5em;
 }
 .prosa .tabella {
   overflow-x: auto;
-  border: 1px solid var(--border);
-  border-radius: 0.875rem;
+  border-top: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
 }
 .prosa table {
   width: 100%;
@@ -430,15 +422,15 @@
 }
 .prosa th,
 .prosa td {
-  border-bottom: 1px solid var(--border);
-  padding: 0.65em 0.9em;
+  border-bottom: 1px solid var(--line);
+  padding: 0.65em 0.9em 0.65em 0;
   text-align: left;
   vertical-align: top;
 }
 .prosa th {
-  background: var(--card);
+  border-bottom-color: var(--ink);
   font-weight: 600;
-  color: var(--foreground);
+  color: var(--ink);
 }
 .prosa tr:last-child td {
   border-bottom: 0;
@@ -449,8 +441,7 @@
   position: relative;
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  border: 1px solid var(--border);
-  border-radius: 0.875rem;
+  border: 1px solid var(--line-strong);
   background: #000;
 }
 .video-yt a,
@@ -467,23 +458,18 @@
   height: 100%;
   object-fit: cover;
   border: 0;
-  border-radius: 0;
-  opacity: 0.85;
-  transition: opacity 0.2s;
+  transition: transform 0.4s;
 }
 .video-yt a:hover img {
-  opacity: 1;
+  transform: scale(1.03);
 }
 .video-yt-play {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 4.25rem;
-  height: 3rem;
-  transform: translate(-50%, -50%);
-  border-radius: 0.875rem;
-  background: var(--primary);
-  box-shadow: 0 8px 30px rgb(0 0 0 / 0.5);
+  bottom: 0;
+  left: 0;
+  width: 4rem;
+  height: 3.25rem;
+  background: var(--accent);
 }
 .video-yt-play::after {
   content: "";
@@ -492,6 +478,15 @@
   left: 54%;
   transform: translate(-50%, -50%);
   border-style: solid;
-  border-width: 0.6rem 0 0.6rem 1rem;
-  border-color: transparent transparent transparent var(--primary-foreground);
+  border-width: 0.55rem 0 0.55rem 0.9rem;
+  border-color: transparent transparent transparent #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
 }

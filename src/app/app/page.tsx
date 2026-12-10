@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { IconaMail } from "@/components/Icone";
 import { Testata } from "@/components/Testata";
-import { file, sito } from "@/lib/sito";
+import { sito } from "@/lib/sito";
 
 export const metadata: Metadata = {
   title: "L'app di Ingeimaks per imparare l'elettronica",
@@ -39,16 +39,16 @@ export default function App() {
       </Testata>
 
       <section className="section grid items-center gap-12 md:grid-cols-[1.4fr_1fr]">
-        <div>
-          <p className="eyebrow">Come funziona la lista</p>
+        <div className="min-w-0">
+          <p className="etichetta flex w-full border-t-2 border-ink pt-3">Come funziona la lista</p>
           <ol className="mt-6 space-y-6">
             {passi.map((p, i) => (
               <li key={p.titolo} className="flex gap-5">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-primary/30 bg-primary/10 font-mono text-sm text-primary">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center border-[1.5px] border-ink font-mono text-sm">
                   {i + 1}
                 </span>
                 <div>
-                  <h2 className="font-semibold">{p.titolo}</h2>
+                  <h2 className="text-lg">{p.titolo}</h2>
                   <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{p.testo}</p>
                 </div>
               </li>
@@ -60,23 +60,12 @@ export default function App() {
           </p>
         </div>
 
-        {/* Telefono stilizzato: volutamente astratto, l'app non è ancora pubblica. */}
-        <div className="justify-self-center" aria-hidden="true">
-          <div className="relative h-[22rem] w-[11.25rem] rotate-3 rounded-[2rem] border-2 border-border-strong bg-background p-2.5 shadow-2xl shadow-black/60">
-            <div className="absolute left-1/2 top-3 h-1.5 w-12 -translate-x-1/2 rounded-full bg-muted" />
-            <div className="flex h-full flex-col items-center justify-center gap-5 rounded-[1.5rem] bg-gradient-to-b from-card to-background px-5">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={file("/brand/logo.png")} alt="" width={64} height={64} className="h-16 w-16" />
-              <div className="w-full space-y-2.5">
-                <div className="h-1.5 w-full rounded-full bg-muted" />
-                <div className="h-1.5 w-4/5 rounded-full bg-muted" />
-                <div className="h-1.5 w-3/5 rounded-full bg-coral/60" />
-              </div>
-              <span className="rounded-full border border-coral/40 px-3 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.16em] text-coral">
-                Beta · Feb 2027
-              </span>
-            </div>
-          </div>
+        {/* Timbro "preliminare", come sulle schede tecniche dei prodotti non ancora usciti. */}
+        <div className="max-w-full justify-self-center overflow-hidden px-4 py-8 text-accent" aria-hidden="true">
+          <p className="timbro text-xl min-[420px]:text-3xl sm:text-4xl">
+            Preliminare
+            <span className="mt-1 block font-mono text-xs font-medium tracking-[0.2em] [font-stretch:100%]">Beta · 02.2027</span>
+          </p>
         </div>
       </section>
     </>

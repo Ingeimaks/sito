@@ -34,15 +34,14 @@ export default function ChiSono() {
       </Testata>
 
       <section className="section grid gap-12 md:grid-cols-[auto_1fr] md:gap-16">
-        <div className="relative mx-auto w-60 md:mx-0 md:w-72">
-          <div className="absolute -inset-3 rounded-[1.75rem] border border-dashed border-primary/25" aria-hidden="true" />
+        <div className="rifili mx-auto h-fit w-60 md:mx-0 md:w-72">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={file("/brand/giovanni.jpg")}
             alt="Giovanni Mannara"
             width={640}
             height={640}
-            className="relative aspect-square w-full rounded-2xl border border-border-strong object-cover"
+            className="aspect-square w-full border border-ink object-cover"
           />
         </div>
 
@@ -76,13 +75,13 @@ export default function ChiSono() {
         </div>
       </section>
 
-      <section className="border-y bg-card/40">
+      <section className="border-y border-ink bg-paper-2">
         <div className="section">
-          <p className="eyebrow">Il percorso</p>
+          <p className="etichetta flex w-full border-t-2 border-ink pt-3">Il percorso</p>
           <ol className="mt-8 grid gap-6 md:grid-cols-3">
             {tappe.map((t) => (
-              <li key={t.anno} className="border-l-2 border-primary/50 pl-5">
-                <p className="font-mono text-2xl font-semibold text-primary">{t.anno}</p>
+              <li key={t.anno}>
+                <p className="font-display text-4xl font-extrabold text-accent [font-stretch:125%]">{t.anno}</p>
                 <p className="mt-2 leading-relaxed text-muted-foreground">{t.testo}</p>
               </li>
             ))}
@@ -92,8 +91,8 @@ export default function ChiSono() {
 
       <section className="section">
         <div className="grid gap-5 md:grid-cols-2">
-          <div className="surface p-7">
-            <h2 className="text-xl font-bold tracking-tight">Seguimi</h2>
+          <div className="border border-ink bg-card p-7">
+            <h2 className="text-2xl">Seguimi</h2>
             <ul className="mt-5 flex flex-wrap gap-2.5">
               {social.map((s) => (
                 <li key={s.chiave}>
@@ -105,13 +104,13 @@ export default function ChiSono() {
               ))}
             </ul>
           </div>
-          <div className="surface p-7">
-            <h2 className="text-xl font-bold tracking-tight">Contatti</h2>
+          <div className="border border-ink bg-card p-7">
+            <h2 className="text-2xl">Contatti</h2>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               Per domande, segnalazioni o proposte di collaborazione scrivimi una email.
             </p>
             <div className="mt-5 flex flex-wrap gap-2.5">
-              <a href={`mailto:${sito.email}`} className="btn btn-primary !py-2 text-sm">
+              <a href={`mailto:${sito.email}`} className="btn btn-coral !py-2 text-sm">
                 <IconaMail />
                 {sito.email}
               </a>

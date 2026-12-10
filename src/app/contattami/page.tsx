@@ -34,7 +34,7 @@ export default function Contatti() {
       <Testata etichetta="Contatti" titolo="Scrivimi.">
         <p>Il modo più diretto è l&apos;email. Di solito rispondo entro un paio di giorni.</p>
         <div className="mt-8 text-base">
-          <a href={`mailto:${sito.email}`} className="btn btn-primary">
+          <a href={`mailto:${sito.email}`} className="btn btn-coral">
             <IconaMail />
             {sito.email}
           </a>
@@ -44,15 +44,15 @@ export default function Contatti() {
       <section className="section">
         <div className="grid gap-4 md:grid-cols-3">
           {motivi.map((m) => (
-            <div key={m.titolo} className="surface flex flex-col p-6">
-              <h2 className="text-lg font-semibold leading-snug">{m.titolo}</h2>
+            <div key={m.titolo} className="flex flex-col border border-ink bg-card p-6">
+              <h2 className="text-xl leading-snug">{m.titolo}</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{m.testo}</p>
               {m.link.interno ? (
-                <Link href={m.link.href} className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-medium text-primary hover:underline">
+                <Link href={m.link.href} className="mt-auto inline-flex items-center gap-1.5 pt-5 font-mono text-xs uppercase tracking-[0.12em] underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">
                   {m.link.label} <Freccia />
                 </Link>
               ) : (
-                <a href={m.link.href} className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-medium text-primary hover:underline">
+                <a href={m.link.href} className="mt-auto inline-flex items-center gap-1.5 pt-5 font-mono text-xs uppercase tracking-[0.12em] underline decoration-accent decoration-2 underline-offset-4 hover:text-accent">
                   {m.link.label} <Freccia />
                 </a>
               )}
@@ -60,7 +60,7 @@ export default function Contatti() {
           ))}
         </div>
 
-        <h2 className="mt-14 text-xl font-bold tracking-tight">Oppure sui social</h2>
+        <h2 className="titolo mt-14 border-t-2 border-ink pt-5 text-2xl sm:text-3xl">Oppure sui social</h2>
         <ul className="mt-5 flex flex-wrap gap-2.5">
           {social.map((s) => (
             <li key={s.chiave}>
