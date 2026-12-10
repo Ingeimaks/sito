@@ -43,8 +43,51 @@ This driver uses current-loop microstepping control: the motor's torque ripple i
 - [TB6600HG datasheet](http://www.kosmodrom.com.ua/pdf/TB6600HG.pdf)
 - [GRBL, free CNC control software for Arduino](https://github.com/grbl/grbl)
 
-## Download
+## Code
 
-[Arduino files](https://www.mediafire.com/file/ez8uzcrp41ogvmu/TB6600_HY-DIV268N-5A.rar/file)
+The code is below: copy it and paste it into the Arduino IDE.
+
+**Nema23Driver.ino**
+
+```cpp
+// defines pins numbers
+const int dirPin  = 3;
+const int stepPin = 4;
+const int enPin   = 5;
+
+void setup() {
+
+  // Sets the two pins as Outputs
+  pinMode(stepPin,OUTPUT);
+  pinMode(dirPin,OUTPUT);
+
+  pinMode(enPin,OUTPUT);
+  digitalWrite(enPin,LOW);
+
+}
+void loop() {
+
+  digitalWrite(dirPin,HIGH); // Enables the motor to move in a particular direction
+  // Makes 200 pulses for making one full cycle rotation
+  for(int x = 0; x < 1600; x++) {
+    digitalWrite(stepPin,HIGH);
+    delayMicroseconds(500);
+    digitalWrite(stepPin,LOW);
+    delayMicroseconds(500);
+  }
+  delay(1000); // One second delay
+
+  digitalWrite(dirPin,LOW); //Changes the rotations direction
+  // Makes 400 pulses for making two full cycle rotation
+  for(int x = 0; x < 1600; x++) {
+    digitalWrite(stepPin,HIGH);
+    delayMicroseconds(1000);
+    digitalWrite(stepPin,LOW);
+    delayMicroseconds(1000);
+  }
+  delay(1000);
+
+}
+```
 
 @[youtube](HbKDtPwZBa8)

@@ -42,8 +42,41 @@ Tracciando quando ogni pin si collega e si disconnette da **GND**, possiamo usar
 
 ![Encoder Rotativo Arduino](/wp-content/uploads/2023/03/Rotary-encoder-arduino-1024x783.png)
 
-## Download
+## Codice
 
-[File Arduino](https://www.mediafire.com/file/xgo13shdqpgwuih/Encoder.rar/file)
+Il codice è qui sotto: copialo e incollalo nell'IDE di Arduino.
+
+**Encoder.ino**
+
+```cpp
+#define outputA 2
+#define outputB 3
+ int counter = 0;
+ int aState;
+ int aLastState;
+ void setup() {
+   pinMode (outputA,INPUT);
+   pinMode (outputB,INPUT);
+
+   Serial.begin (9600);
+   // Reads the initial state of the outputA
+   aLastState = digitalRead(outputA);
+ }
+ void loop() {
+   aState = digitalRead(outputA); // Reads the "current" state of the outputA
+   // If the previous and the current state of the outputA are different, that means a Pulse has occured
+   if (aState != aLastState){
+     // If the outputB state is different to the outputA state, that means the encoder is rotating clockwise
+     if (digitalRead(outputB) != aState) {
+       counter ++;
+     } else {
+       counter --;
+     }
+     Serial.print("Position: ");
+     Serial.println(counter);
+   }
+   aLastState = aState; // Updates the previous state of the outputA with the current state
+ }
+```
 
 @[youtube](aKcsAv0pgSI)

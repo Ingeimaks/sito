@@ -24,8 +24,33 @@ Collegare il connettore **USB di Arduino** per alimentare l’LCD. Dovresti vede
 
 ![LCD ARDUINO UNO](/wp-content/uploads/2023/03/lcd20x4-i2c-arduino-uno.png)
 
-## Download
+## Codice
 
-[File Arduino](https://www.mediafire.com/file/lbz998hqf8d83c4/LCD_20x4.rar/file)
+Il codice è qui sotto: copialo e incollalo nell'IDE di Arduino.
+
+**LCD_20x4.ino**
+
+```cpp
+// Include the libraries:
+// LiquidCrystal_I2C.h: https://github.com/johnrickman/LiquidCrystal_I2C
+#include <Wire.h> // Library for I2C communication
+#include <LiquidCrystal_I2C.h> // Library for LCD
+// Wiring: SDA pin is connected to A4 and SCL pin to A5.
+// Connect to LCD via I2C, default address 0x27 (A0-A2 not jumpered)
+LiquidCrystal_I2C lcd = LiquidCrystal_I2C(0x27, 20, 4); // Change to (0x27,16,2) for 16x2 LCD.
+void setup() {
+  // Initiate the LCD:
+  lcd.init();
+  lcd.backlight();
+  //lcd.clear();
+}
+void loop() {
+
+  lcd.setCursor(3, 1);
+  lcd.print("Hello YouTube!");
+  lcd.setCursor(0, 2);
+  lcd.print("ISCRIVITI AL CANALE!");
+}
+```
 
 @[youtube](32QWGn3wr0o)

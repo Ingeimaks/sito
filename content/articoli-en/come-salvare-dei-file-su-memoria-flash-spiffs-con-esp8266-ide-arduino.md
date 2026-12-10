@@ -42,8 +42,46 @@ Once the files are uploaded to **SPIFFS**, you can access them from your sketch 
 
 In short, **SPIFFS** is a useful tool for saving files to the flash memory **of the ESP8266**. However, because of its limitations, you need to plan carefully how files are managed and organized. The **"ESP8266 filesystem uploader"** library simplifies the process of uploading files to **SPIFFS**, making file system management more accessible even to those with little experience.
 
-## Download
+## Code
 
-[ESP8266 files](https://www.mediafire.com/file/lv5ljhldojz4hen/ESP8266.rar/file)
+The code is below: copy it and paste it into the Arduino IDE.
+
+**Prova.ino**
+
+```cpp
+#include "FS.h"
+
+void setup() {
+  Serial.begin(115200);
+
+  if(!SPIFFS.begin()){
+    Serial.println("An Error has occurred while mounting SPIFFS");
+    return;
+  }
+
+  File file = SPIFFS.open("/test.txt", "r");
+  if(!file){
+    Serial.println("Failed to open file for reading");
+    return;
+  }
+
+  Serial.println();
+  Serial.println("File Content:");
+  while(file.available()){
+    Serial.write(file.read());
+  }
+  file.close();
+}
+
+void loop() {
+
+}
+```
+
+**data/test.txt**
+
+```text
+ISCRIVITI AL CANALE
+```
 
 @[youtube](wogDYo18QgA)

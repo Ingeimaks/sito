@@ -20,8 +20,64 @@ The **ESP32** comes with Wi-Fi, Bluetooth Low Energy and Bluetooth Classic. In t
 - [ESP32 Datasheet](https://cdn-shop.adafruit.com/product-files/3269/esp32_datasheet_en_0.pdf)
 - [Serial Bluetooth Terminal – ANDROID](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal&hl=en)
 
-## Download
+## Code
 
-[ESP32 code](https://www.mediafire.com/file/cwmxvls0o97t05z/ESP32_Bluetooth_LED.rar/file)
+The code is below: copy it and paste it into the Arduino IDE.
+
+**ESP32_Bluetooth_LED.ino**
+
+```cpp
+//This example code is in the Public Domain (or CC0 licensed, at your option.)
+//By Evandro Copercini - 2018
+//
+//This example creates a bridge between Serial and Classical Bluetooth (SPP)
+//and also demonstrate that SerialBT have the same functionalities of a normal Serial
+
+#include "BluetoothSerial.h"
+
+#if !defined(CONFIG_BT_ENABLED) || !defined(CONFIG_BLUEDROID_ENABLED)
+#error Bluetooth is not enabled! Please run `make menuconfig` to and enable it
+#endif
+
+String message = "";
+char incomingChar;
+
+BluetoothSerial SerialBT;
+
+void setup() {
+  pinMode(LED_BUILTIN, OUTPUT);
+  Serial.begin(115200);
+  // Bluetooth device name
+  SerialBT.begin("ESP32");
+  Serial.println("The device started, now you can pair it with bluetooth!");
+}
+
+void loop() {
+
+  if (SerialBT.available())
+  {
+    char incomingChar = SerialBT.read();
+    if (incomingChar != '\n'){
+      message += String(incomingChar);
+    }
+    else{
+      message = "";
+    }
+    Serial.write(incomingChar);
+  }
+
+ if (message =="led_on")
+  {
+    digitalWrite(LED_BUILTIN, HIGH);
+  }
+  else if (message =="led_off")
+  {
+    digitalWrite(LED_BUILTIN, LOW);
+  }
+
+  delay(20);
+
+}
+```
 
 @[youtube](cvDDRkehVls)

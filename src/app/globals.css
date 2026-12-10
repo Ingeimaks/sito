@@ -400,6 +400,28 @@
   line-height: 1.6;
   tab-size: 2;
 }
+.prosa .codice {
+  position: relative;
+}
+.prosa .copia-codice {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e9e4d8;
+  background: rgb(255 255 255 / 0.06);
+  border: 1px solid rgb(255 255 255 / 0.35);
+  padding: 0.3em 0.7em;
+  cursor: pointer;
+}
+.prosa .copia-codice:hover,
+.prosa .copia-codice:focus-visible {
+  background: var(--accent);
+  border-color: var(--accent);
+}
 .prosa pre code {
   background: none;
   padding: 0;

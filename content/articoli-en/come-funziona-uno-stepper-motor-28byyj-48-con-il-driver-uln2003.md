@@ -26,8 +26,26 @@ In full-step control mode, two windings are always energized at the same time ac
 
 ![stepper motor wiring](/wp-content/uploads/2023/03/cablaggio-jpg.webp)
 
-## Download
+## Code
 
-[Arduino files](https://www.mediafire.com/folder/ss9rfgo4zuefm/Stepper_Arduino_Ingeimaks)
+The code is below: copy it and paste it into the Arduino IDE.
+
+**Stepper_Arduino_Ingeimaks.ino**
+
+```cpp
+#include <Stepper.h>
+Stepper myStepper(2048, 11, 9, 10, 8);
+void setup() {
+myStepper.setSpeed(10);
+}
+void loop() {
+float gradi = 20;
+gradi = map(gradi, 0, 360, 0, 2048);
+myStepper.step(gradi);
+delay(1000);
+myStepper.step(-gradi);
+delay(1000);
+}
+```
 
 @[youtube](OsAIcfPWjlg)

@@ -29,8 +29,26 @@ Nella modalità di controllo passo-passo sempre due avvolgimenti vengono eccitat
 
 ![cablaggio stepper motor](/wp-content/uploads/2023/03/cablaggio-jpg.webp)
 
-## Download
+## Codice
 
-[File Arduino](https://www.mediafire.com/folder/ss9rfgo4zuefm/Stepper_Arduino_Ingeimaks)
+Il codice è qui sotto: copialo e incollalo nell'IDE di Arduino.
+
+**Stepper_Arduino_Ingeimaks.ino**
+
+```cpp
+#include <Stepper.h>
+Stepper myStepper(2048, 11, 9, 10, 8);
+void setup() {
+myStepper.setSpeed(10);
+}
+void loop() {
+float gradi = 20;
+gradi = map(gradi, 0, 360, 0, 2048);
+myStepper.step(gradi);
+delay(1000);
+myStepper.step(-gradi);
+delay(1000);
+}
+```
 
 @[youtube](OsAIcfPWjlg)

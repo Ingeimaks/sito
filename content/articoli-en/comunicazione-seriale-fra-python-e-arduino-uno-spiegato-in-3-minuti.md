@@ -14,8 +14,36 @@ Here is an example that will clear up many doubts **about serial communication.*
 **Serial transmission is a method of communication** between digital devices in which bits are transferred along a **communication** channel one after another and reach the receiver sequentially, in the same order in which the sender transmitted them. To set up this **communication**, download all the files below.
 Now you need to upload to **Arduino the sketch** that sends a value over serial, and in Python write a script that reads these values!
 
-## Download
+## Code
 
-[Serial communication files](https://www.mediafire.com/file/hiqhhqeon152yyq/Comunicazione_Seriale.rar/file)
+The code is below: copy it and paste it into the Arduino IDE.
+
+**Code_Arduino-Ingeimaks.ino**
+
+```cpp
+void setup() {
+  // put your setup code here, to run once:
+Serial.begin(9600);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+Serial.println("1");
+delay(1000);
+}
+```
+
+**Python-Arudino-Comunicazione.py**
+
+```python
+import serial
+import time
+arduino = serial.Serial("COM7",9600)
+time.sleep(1)
+
+while(True):
+    print arduino.readline()
+    time.sleep(1)
+```
 
 @[youtube](sDfXX4MXIEY)

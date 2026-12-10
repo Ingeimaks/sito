@@ -45,8 +45,46 @@ Una volta caricati i file su **SPIFFS**, è possibile accedervi tramite il codic
 
 In sintesi, **SPIFFS** è uno strumento utile per salvare file sulla memoria flash **dell’ESP8266**. Tuttavia, a causa delle sue limitazioni, è necessario pianificare con cura la gestione dei file e la loro organizzazione. La libreria **“ESP8266 filesystem uploader”** semplifica il processo di caricamento dei file su **SPIFFS**, rendendo la gestione del sistema di file più accessibile anche a chi ha poca esperienza.
 
-## Download
+## Codice
 
-[File ESP8266](https://www.mediafire.com/file/lv5ljhldojz4hen/ESP8266.rar/file)
+Il codice è qui sotto: copialo e incollalo nell'IDE di Arduino.
+
+**Prova.ino**
+
+```cpp
+#include "FS.h"
+
+void setup() {
+  Serial.begin(115200);
+
+  if(!SPIFFS.begin()){
+    Serial.println("An Error has occurred while mounting SPIFFS");
+    return;
+  }
+
+  File file = SPIFFS.open("/test.txt", "r");
+  if(!file){
+    Serial.println("Failed to open file for reading");
+    return;
+  }
+
+  Serial.println();
+  Serial.println("File Content:");
+  while(file.available()){
+    Serial.write(file.read());
+  }
+  file.close();
+}
+
+void loop() {
+
+}
+```
+
+**data/test.txt**
+
+```text
+ISCRIVITI AL CANALE
+```
 
 @[youtube](wogDYo18QgA)

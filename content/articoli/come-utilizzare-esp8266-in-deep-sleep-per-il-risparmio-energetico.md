@@ -50,8 +50,44 @@ Per testare questa **configurazione**, collegare un pulsante alla scheda **ESP82
 >
 > In questo caso, 30e6 corrisponde a 30000000 microsecondi, che equivale a 30 secondi.**
 
-## Download
+## Codice
 
-[File ESP8266](https://www.mediafire.com/file/d80e61kax3hd9v2/Deep_Sleep_ESP8266.rar/file)
+Il codice è qui sotto: copialo e incollalo nell'IDE di Arduino.
+
+**1_Timer.ino**
+
+```cpp
+void setup() {
+  Serial.begin(115200);
+  Serial.setTimeout(2000);
+
+  while(!Serial) { }
+
+  Serial.println("Sono Sveglio");
+  ESP.deepSleep(30e6);
+
+}
+
+void loop() {
+}
+```
+
+**2_Button.ino**
+
+```cpp
+void setup() {
+  Serial.begin(115200);
+  Serial.setTimeout(2000);
+
+  while(!Serial) { }
+
+  Serial.println("Sono Sveglio");
+  ESP.deepSleep(0);
+
+}
+
+void loop() {
+}
+```
 
 @[youtube](ka1At93DedE)

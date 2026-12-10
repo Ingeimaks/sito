@@ -69,11 +69,77 @@ Il **modulo HC-06**, ha sei pin (KEY, RX, TX, VCC, GND, STATE):
 
 ![Arduino HC-05/06](/wp-content/uploads/2023/03/arduino-bluetooth-hc-05-hc-06.png)
 
-## Download
+## Codice e download
 
-[**File Arduino senza TXRX**](https://www.mediafire.com/file/znvvln3yzbi8hzh/Bluetooth_HC-06_Senza_Usare+TXRX.ino)
+Il codice è qui sotto: copialo e incollalo nell'IDE di Arduino.
 
-[**File Arduino TXRX**](https://www.mediafire.com/file/b6cuovzibkqgup9/Bluetooth_HC-06_TXRX.ino/file)
+**Bluetooth_HC-06_Senza_Usare TXRX.ino**
+
+```cpp
+#include <SoftwareSerial.h>
+
+int txPin = 3;
+int rxPin = 2;
+SoftwareSerial bluetooth(rxPin, txPin);
+
+char data = 0;
+
+void setup()
+{
+  Serial.begin(9600); //set baud rate
+  bluetooth.begin(9600); //set baud rate
+  pinMode(13, OUTPUT);   //Setta il pin del led ad output
+}
+
+void loop()
+{
+   if(bluetooth.available() > 0){
+    data = bluetooth.read();        //Legge il dato in arrivo e lo mette in data
+    Serial.println(data);          //Stampa il valore del dato nel Serial monitor (per vederlo ricordate di impostare il baund a 9600)
+
+    if(data == 'O'){             //Se il dato ricevuto è 1, allora...
+      digitalWrite(13, HIGH);       //...accendi il led
+      Serial.println("LED Acceso");
+    }
+    else if(data == '0'){       // Altrimenti se è 0 ...
+      digitalWrite(13, LOW);        //...spegni il led
+      Serial.println("LED Spento");
+
+    }
+  }
+
+}
+```
+
+**Bluetooth_HC-06_TXRX.ino**
+
+```cpp
+char data = 0;
+
+void setup(){
+  Serial.begin(9600);   //Setta il baund per la trasmissione seriale
+  pinMode(13, OUTPUT);   //Setta il pin del led ad output
+}
+
+void loop(){
+
+  if(Serial.available() > 0){
+    data = Serial.read();        //Legge il dato in arrivo e lo mette in data
+    Serial.println(data);          //Stampa il valore del dato nel Serial monitor (per vederlo ricordate di impostare il baund a 9600)
+
+    if(data == '1'){             //Se il dato ricevuto è 1, allora...
+      digitalWrite(13, HIGH);       //...accendi il led
+      Serial.println("LED Acceso");
+    }
+    else if(data == '0'){       // Altrimenti se è 0 ...
+      digitalWrite(13, LOW);        //...spegni il led
+      Serial.println("LED Spento");
+
+    }
+  }
+
+}
+```
 
 [App Inventor](https://accounts.google.com/o/oauth2/v2/auth?response_type=code&client_id=835377224499-p6kuf1tm823g8vmvkpl7urs5r0gfasns.apps.googleusercontent.com&scope=openid%20email&redirect_uri=https://login.appinventor.mit.edu/return&state=e6083ae5-0681-49f5-811e-c2cf9680a629&nonce=c115cc4b-5654-48da-9878-4f7c36e9ae34&)
 

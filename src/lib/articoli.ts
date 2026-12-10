@@ -86,6 +86,12 @@ function inHtml(markdown: string, lingua: Lingua, interni: Map<string, string>) 
   // Immagini: percorso corretto anche in anteprima e caricamento pigro.
   html = html.replace(/<img src="(\/[^"]+)"/g, (_tutto, src: string) => `<img loading="lazy" decoding="async" src="${basePath}${src}"`);
 
+  // Blocchi di codice: pulsante per copiarlo (il clic è gestito da AttivaVideo).
+  const copia = lingua === "it" ? { testo: "Copia", fatto: "Copiato" } : { testo: "Copy", fatto: "Copied" };
+  html = html
+    .replace(/<pre>/g, `<div class="codice"><button type="button" class="copia-codice" data-copia data-fatto="${copia.fatto}">${copia.testo}</button><pre>`)
+    .replace(/<\/pre>/g, "</pre></div>");
+
   // Tabelle larghe: scorrono in orizzontale su telefono.
   html = html.replace(/<table>/g, '<div class="tabella"><table>').replace(/<\/table>/g, "</table></div>");
 
