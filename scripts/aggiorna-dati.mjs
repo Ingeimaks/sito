@@ -106,6 +106,11 @@ async function aggiornaNumeri() {
       numeri.youtube.iscritti && numeri.youtube.visualizzazioni && numeri.youtube.video &&
       numeri.instagram && numeri.facebook && numeri.tiktok && numeri.telegram;
     if (!completi) throw new Error("numeri incompleti nei file del media kit");
+    // Se i numeri salvati sono più recenti di quelli del media kit (aggiornati a mano), restano quelli.
+    if (attuale?.aggiornato && numeri.aggiornato && attuale.aggiornato > numeri.aggiornato) {
+      console.log(`[dati] numeri salvati (${attuale.aggiornato}) più recenti del media kit (${numeri.aggiornato}): li tengo`);
+      return;
+    }
     await writeFile(fileNumeri, JSON.stringify(numeri, null, 2) + "\n");
     console.log(`[dati] numeri aggiornati al ${numeri.aggiornato}`);
   } catch (errore) {

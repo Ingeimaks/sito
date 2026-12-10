@@ -93,7 +93,7 @@ export function ShortCard({ video, lingua }: { video: Video; lingua: Lingua }) {
       <div className="relative overflow-hidden border border-paper/30">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={`https://i.ytimg.com/vi/${video.id}/oar2.jpg`}
+          src={`https://i.ytimg.com/vi/${video.id}/maxresdefault.jpg`}
           alt=""
           loading="lazy"
           width={405}
