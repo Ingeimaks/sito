@@ -1,4 +1,4 @@
-import { formattaData } from "@/lib/sito";
+import { formattaData, type Lingua } from "@/lib/sito";
 
 export type Video = {
   id: string;
@@ -29,7 +29,7 @@ function Play({ grande = false }: { grande?: boolean }) {
 }
 
 // Video principale: miniatura grande, titolo sotto. Pensato per la fascia scura.
-export function VideoGrande({ video }: { video: Video }) {
+export function VideoGrande({ video, lingua }: { video: Video; lingua: Lingua }) {
   return (
     <a href={`https://www.youtube.com/watch?v=${video.id}`} rel="noopener" className="group block">
       <div className="relative overflow-hidden border border-paper/30">
@@ -37,6 +37,7 @@ export function VideoGrande({ video }: { video: Video }) {
         <img
           src={`https://i.ytimg.com/vi/${video.id}/maxresdefault.jpg`}
           alt=""
+          loading="lazy"
           width={1280}
           height={720}
           className="aspect-video w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
@@ -44,7 +45,7 @@ export function VideoGrande({ video }: { video: Video }) {
         <Play grande />
       </div>
       <p className="mt-4 font-mono text-[0.6875rem] uppercase tracking-[0.14em] text-paper/60">
-        Ultimo video · <time dateTime={video.data}>{formattaData(video.data)}</time>
+        {lingua === "it" ? "Ultimo video" : "Latest video"} · <time dateTime={video.data}>{formattaData(video.data, lingua)}</time>
       </p>
       <h3 className="mt-2 text-2xl leading-tight decoration-accent decoration-2 underline-offset-4 group-hover:underline sm:text-3xl">
         {titoloPulito(video.titolo)}
@@ -54,7 +55,7 @@ export function VideoGrande({ video }: { video: Video }) {
 }
 
 // Riga dell'elenco video: numero, miniatura piccola, titolo e data.
-export function VideoRiga({ video, numero }: { video: Video; numero: number }) {
+export function VideoRiga({ video, numero, lingua }: { video: Video; numero: number; lingua: Lingua }) {
   return (
     <a
       href={`https://www.youtube.com/watch?v=${video.id}`}
@@ -78,7 +79,7 @@ export function VideoRiga({ video, numero }: { video: Video; numero: number }) {
           {titoloPulito(video.titolo)}
         </span>
         <time dateTime={video.data} className="mt-1 block font-mono text-[0.6875rem] uppercase tracking-[0.12em] text-paper/50">
-          {formattaData(video.data)}
+          {formattaData(video.data, lingua)}
         </time>
       </span>
     </a>
@@ -86,7 +87,7 @@ export function VideoRiga({ video, numero }: { video: Video; numero: number }) {
 }
 
 // Short: miniatura verticale 9:16, titolo sotto.
-export function ShortCard({ video }: { video: Video }) {
+export function ShortCard({ video, lingua }: { video: Video; lingua: Lingua }) {
   return (
     <a href={`https://www.youtube.com/shorts/${video.id}`} rel="noopener" className="group block">
       <div className="relative overflow-hidden border border-paper/30">
@@ -105,7 +106,7 @@ export function ShortCard({ video }: { video: Video }) {
         {titoloPulito(video.titolo)}
       </h4>
       <time dateTime={video.data} className="mt-1 block font-mono text-[0.625rem] uppercase tracking-[0.12em] text-paper/50">
-        {formattaData(video.data)}
+        {formattaData(video.data, lingua)}
       </time>
     </a>
   );

@@ -4,7 +4,7 @@ titoloSeo: "Come utilizzare il motore passo-passo 28BYJ-48 con ULN2003"
 data: "2020-05-30T11:33:00"
 aggiornato: "2023-03-26T18:32:55"
 categorie: ["progetti-arduino"]
-descrizione: "Scopri come funziona il motore passo-passo 28BYJ-48 in combinazione con il driver ULN2003. Leggi la nostra guida completa all'utilizzo di questi componenti e impara come controllare con precisione il movimento del tuo prossimo progetto di automazione."
+descrizione: "Come funziona il motore passo-passo 28BYJ-48 con il driver ULN2003 e come controllarne con precisione il movimento con Arduino."
 copertina: "/wp-content/uploads/2023/03/StepperMotor.png"
 ---
 

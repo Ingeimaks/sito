@@ -11,6 +11,9 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   basePath: basePath || undefined,
   images: { unoptimized: true },
+  // Pagina "non trovata" unica (src/app/global-not-found.tsx): serve perché il sito
+  // ha due layout principali, uno per lingua.
+  experimental: { globalNotFound: true },
   turbopack: {
     rules: {
       "*.css": {

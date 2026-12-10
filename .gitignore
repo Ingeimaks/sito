@@ -43,6 +43,15 @@ next-env.d.ts
 # impostazioni locali degli strumenti
 /.claude/
 
+# paginette di reindirizzamento dai vecchi indirizzi WordPress: le ricrea a ogni build
+# scripts/genera-file-seo.mjs e cambiano tra anteprima e sito vero (elenco: VECCHI_INDIRIZZI)
+/public/tag/
+/public/author/
+/public/category/
+/public/altri-argomenti/
+/public/feed/
+/public/come-funziona-blynk-con-esp8266-insieme-alla-sonda-ph/
+
 # file di altri lavori finiti in questa cartella: non fanno parte del sito
 /linkedin-banner/
 /reports/

@@ -4,7 +4,7 @@ titoloSeo: "Differenza tra ENCODER ROTATIVI e POTENZIOMETRI"
 data: "2022-03-28T11:05:00"
 aggiornato: "2023-03-26T18:29:56"
 categorie: ["progetti-arduino"]
-descrizione: "Impara a misurare il PH utilizzando un sensore di pH e Arduino UNO. Il tutorial ti guiderà passo dopo passo"
+descrizione: "Che cos'è un encoder rotativo, come funziona e in cosa è diverso da un potenziometro, con lo schema per collegarlo ad Arduino."
 copertina: "/wp-content/uploads/2023/03/Copertina_Encoder_potenziometro.png"
 ---
 

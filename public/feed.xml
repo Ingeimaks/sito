@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ingeimaks</title>
+    <link>https://www.ingeimaks.it/</link>
+    <description>Progetti di elettronica con ESP32, Arduino e Raspberry Pi, IoT, edge AI e stampa 3D. Il sito di Giovanni Mannara, ingegnere e creator del canale Ingeimaks.</description>
+    <language>it-IT</language>
+    <lastBuildDate>Mon, 04 May 2026 19:30:07 +0200</lastBuildDate>
+    <atom:link href="https://www.ingeimaks.it/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ZimaBoard 2 recensione: il mini server x86 per il self-hosting economico</title>
+      <link>https://www.ingeimaks.it/zimaboard-2-recensione-il-mini-server-x86-per-il-self-hosting-economico/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/zimaboard-2-recensione-il-mini-server-x86-per-il-self-hosting-economico/</guid>
+      <pubDate>Mon, 04 May 2026 19:29:11 +0200</pubDate>
+      <description>I NAS commerciali sono comodi ma costosi. Ho provato la ZimaBoard 2 per capire se questa scheda x86 a basso consumo può sostituirne uno.</description>
+      <category>Recensioni</category>
+    </item>
+    <item>
+      <title>Recensione Sculpfun iCube: la rivoluzione dell&#39;incisione laser portatile?</title>
+      <link>https://www.ingeimaks.it/recensione-sculpfun-icube-la-rivoluzione-dellincisione-laser-portatile/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/recensione-sculpfun-icube-la-rivoluzione-dellincisione-laser-portatile/</guid>
+      <pubDate>Fri, 20 Mar 2026 15:42:03 +0100</pubDate>
+      <description>Ho provato Sculpfun iCube, un incisore laser chiuso e ultraportatile: recensione pratica con pregi, difetti e risultati dei test.</description>
+      <category>Recensioni</category>
+    </item>
+    <item>
+      <title>Guidare un&#39;auto con il potere del pensiero utilizzando ESP32 e un sensore per onde cerebrali</title>
+      <link>https://www.ingeimaks.it/guidare-con-il-pensiero-utilizzando-un-sensore-eeg-esp32/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/guidare-con-il-pensiero-utilizzando-un-sensore-eeg-esp32/</guid>
+      <pubDate>Wed, 20 Sep 2023 10:39:38 +0200</pubDate>
+      <description>In questo articolo, vi racconterò com&#39;è possibile guidare la vostra auto utilizzando il pensiero, utilizzando un ESP32 e un sensore EEG proveniente dal gioco &quot;MIND Flex&quot;</description>
+      <category>ESP32</category>
+    </item>
+    <item>
+      <title>Tutorial mini CNC Arduino Uno: guida passo passo</title>
+      <link>https://www.ingeimaks.it/tutorial-mini-cnc-arduino/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/tutorial-mini-cnc-arduino/</guid>
+      <pubDate>Wed, 26 Oct 2022 21:56:00 +0200</pubDate>
+      <description>In questo tutorial passo-passo, imparerai come creare una mini CNC utilizzando Arduino Uno. Realizza il tuo progetto in pochi semplici ...</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Come salvare dei file su memoria flash SPIFFS con ESP8266 e IDE Arduino</title>
+      <link>https://www.ingeimaks.it/come-salvare-dei-file-su-memoria-flash-spiffs-con-esp8266-ide-arduino/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-salvare-dei-file-su-memoria-flash-spiffs-con-esp8266-ide-arduino/</guid>
+      <pubDate>Mon, 20 Jun 2022 11:40:00 +0200</pubDate>
+      <description>Come scaricare i file nel filesystem ESP8266 usando un plugin per Arduino IDE.SPIFFS ti consente di accedere alla memoria del chip ...</description>
+      <category>ESP8266</category>
+    </item>
+    <item>
+      <title>Come utilizzare Arduino Uno in deep sleep</title>
+      <link>https://www.ingeimaks.it/come-utilizzare-arduino-uno-in-deep-sleep/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-utilizzare-arduino-uno-in-deep-sleep/</guid>
+      <pubDate>Fri, 10 Jun 2022 11:37:00 +0200</pubDate>
+      <description>Come utilizzare al meglio la modalità Deep Sleep di Arduino Uno per ridurre il consumo energetico del microcontrollore. Leggi ...</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Come misurare il pH con Arduino Uno</title>
+      <link>https://www.ingeimaks.it/come-misurare-il-ph-con-arduino-uno/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-misurare-il-ph-con-arduino-uno/</guid>
+      <pubDate>Sat, 16 Apr 2022 11:07:00 +0200</pubDate>
+      <description>Impara a misurare il PH utilizzando un sensore di pH e Arduino UNO. Il tutorial ti guiderà passo dopo passo.</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Encoder rotativi vs potenziometri: facciamo chiarezza</title>
+      <link>https://www.ingeimaks.it/encoder-rotativi-vs-potenziometri-facciamo-chiarezza/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/encoder-rotativi-vs-potenziometri-facciamo-chiarezza/</guid>
+      <pubDate>Mon, 28 Mar 2022 11:05:00 +0200</pubDate>
+      <description>Che cos&#39;è un encoder rotativo, come funziona e in cosa è diverso da un potenziometro, con lo schema per collegarlo ad Arduino.</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Usare ESP8266 in Access Point e controllare un LED da smartphone</title>
+      <link>https://www.ingeimaks.it/usare-esp8266-in-access-point-e-controllare-un-led-da-smartphone/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/usare-esp8266-in-access-point-e-controllare-un-led-da-smartphone/</guid>
+      <pubDate>Mon, 07 Mar 2022 10:51:00 +0100</pubDate>
+      <description>Scopri come utilizzare ESP8266 in modalità Access Point e controllare un Led direttamente dal tuo smartphone grazie a questo tutorial ...</description>
+      <category>ESP8266</category>
+    </item>
+    <item>
+      <title>Come realizzare un web server con ESP8266 in modalità STA</title>
+      <link>https://www.ingeimaks.it/come-realizzare-un-web-server-con-esp8266-modalita-sta/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-realizzare-un-web-server-con-esp8266-modalita-sta/</guid>
+      <pubDate>Mon, 28 Feb 2022 10:49:00 +0100</pubDate>
+      <description>Come creare un web server con ESP8266 in modalità STA e controllare i tuoi dispositivi da remoto con questo tutorial dettagliato.</description>
+      <category>ESP8266</category>
+    </item>
+    <item>
+      <title>Come funziona uno stepper motor 28BYJ-48 con il driver ULN2003</title>
+      <link>https://www.ingeimaks.it/come-funziona-uno-stepper-motor-28byyj-48-con-il-driver-uln2003/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-funziona-uno-stepper-motor-28byyj-48-con-il-driver-uln2003/</guid>
+      <pubDate>Sat, 30 May 2020 11:33:00 +0200</pubDate>
+      <description>Come funziona il motore passo-passo 28BYJ-48 con il driver ULN2003 e come controllarne con precisione il movimento con Arduino.</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Come utilizzare ESP8266 in deep sleep per il risparmio energetico</title>
+      <link>https://www.ingeimaks.it/come-utilizzare-esp8266-in-deep-sleep-per-il-risparmio-energetico/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-utilizzare-esp8266-in-deep-sleep-per-il-risparmio-energetico/</guid>
+      <pubDate>Sat, 16 May 2020 11:30:00 +0200</pubDate>
+      <description>Ottimizza l&#39;efficienza energetica del tuo progetto IoT con ESP8266 in modalità Deep Sleep. Scopri come leggendo la nostra guida.</description>
+      <category>ESP8266</category>
+    </item>
+    <item>
+      <title>Come utilizzare Arduino Ethernet con un web server</title>
+      <link>https://www.ingeimaks.it/come-utilizzare-arduino-ethernet-con-un-webserver/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-utilizzare-arduino-ethernet-con-un-webserver/</guid>
+      <pubDate>Sat, 09 May 2020 11:28:00 +0200</pubDate>
+      <description>Scopri come utilizzare l&#39;Ethernet Shield con Arduino Uno e connettere il tuo progetto ad internet. Velocità di connessione fino a 10/100Mb</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Come controllare un display LCD 20x4 I2C con Arduino Uno</title>
+      <link>https://www.ingeimaks.it/come-controllare-un-display-lcd-20x4-i2c-con-arduino-uno/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-controllare-un-display-lcd-20x4-i2c-con-arduino-uno/</guid>
+      <pubDate>Wed, 22 Apr 2020 11:15:00 +0200</pubDate>
+      <description>Controllare un display LCD 20x4 I2c con Arduino Uno è facile e conveniente. Leggi il nostro articolo per scoprire come farlo</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Comunicazione seriale fra Python e Arduino Uno, spiegata in 3 minuti</title>
+      <link>https://www.ingeimaks.it/comunicazione-seriale-fra-python-e-arduino-uno-spiegato-in-3-minuti/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/comunicazione-seriale-fra-python-e-arduino-uno-spiegato-in-3-minuti/</guid>
+      <pubDate>Wed, 18 Dec 2019 10:27:00 +0100</pubDate>
+      <description>Come creare una comunicazione seriale tra Python e Arduino UNO. Guida completa con esempi pratici e codici sorgente per controllare i tuoi ...</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Alexa comunica con ESP32 ed ESP8266 utilizzando Sinric con Sonoff</title>
+      <link>https://www.ingeimaks.it/alexa-comunica-con-esp32-and-esp8266-utilizzando-sinric-con-sonoff-fai-da-te/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/alexa-comunica-con-esp32-and-esp8266-utilizzando-sinric-con-sonoff-fai-da-te/</guid>
+      <pubDate>Fri, 06 Dec 2019 10:25:00 +0100</pubDate>
+      <description>Controlla i tuoi dispositivi ESP32 e ESP8266 con l&#39;aiuto di Alexa utilizzando SINRIC e Sonoff. Scopri come farlo in questo tutorial ...</description>
+      <category>ESP32</category>
+      <category>ESP8266</category>
+    </item>
+    <item>
+      <title>Assemblaggio di una stampante 3D: la guida completa alla creazione della tua stampante fai-da-te</title>
+      <link>https://www.ingeimaks.it/assemblaggio-elettronica-di-una-stampante-3d/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/assemblaggio-elettronica-di-una-stampante-3d/</guid>
+      <pubDate>Tue, 03 Dec 2019 11:17:55 +0100</pubDate>
+      <description>Come assemblare una stampante 3D con questa guida dettagliata. Impara i passi essenziali per costruire la tua stampante 3D</description>
+      <category>Stampa 3D</category>
+    </item>
+    <item>
+      <title>Configurazione del firmware Marlin 1.1.9 per la tua stampante 3D: guida dettagliata</title>
+      <link>https://www.ingeimaks.it/configurazione-marlin-1-1-9-firmware/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/configurazione-marlin-1-1-9-firmware/</guid>
+      <pubDate>Sat, 16 Nov 2019 11:08:34 +0100</pubDate>
+      <description>Come configurare il firmware Marlin 1.1.9 per la tua stampante 3D con questa guida dettagliata. Imposta correttamente il firmware ...</description>
+      <category>Stampa 3D</category>
+    </item>
+    <item>
+      <title>Come creare una pedaliera joystick con Arduino Uno + Cambio sequenziale (Library UnoJoy)</title>
+      <link>https://www.ingeimaks.it/come-creare-una-pedaliera-joystick-con-arduino-uno-cambio-sequenziale-library-unojoy/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-creare-una-pedaliera-joystick-con-arduino-uno-cambio-sequenziale-library-unojoy/</guid>
+      <pubDate>Thu, 19 Sep 2019 10:16:00 +0200</pubDate>
+      <description>Realizza una pedaliera joystick personalizzata con Arduino Uno grazie alla guida passo-passo di questo tutorial:</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>ESP32 Bluetooth Classic con Arduino IDE: comunicazione seriale</title>
+      <link>https://www.ingeimaks.it/esp32-bluetooth-classic-con-arduino-ide-comunicazione-seriale/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/esp32-bluetooth-classic-con-arduino-ide-comunicazione-seriale/</guid>
+      <pubDate>Thu, 05 Sep 2019 10:15:00 +0200</pubDate>
+      <description>Impara a utilizzare la connessione Bluetooth Classic dell&#39;ESP32 con Arduino IDE: una guida completa con esempi pratici ...</description>
+      <category>ESP32</category>
+    </item>
+    <item>
+      <title>Assemblaggio degli assi X-Y per la tua stampante 3D: guida completa</title>
+      <link>https://www.ingeimaks.it/assembliamo-assi-x-y/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/assembliamo-assi-x-y/</guid>
+      <pubDate>Tue, 27 Aug 2019 10:28:43 +0200</pubDate>
+      <description>Assemblaggio asse X-Y per la tua stampante 3D: segui la guida passo-passo per il montaggio preciso e senza errori.</description>
+      <category>Stampa 3D</category>
+    </item>
+    <item>
+      <title>Come controllare Nema23 con TB6600 HY-DIV268N-5A utilizzando Arduino Uno</title>
+      <link>https://www.ingeimaks.it/come-controllare-nema23-con-tb6600-hy-div268n-5a-utilizzando-arduino-uno/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-controllare-nema23-con-tb6600-hy-div268n-5a-utilizzando-arduino-uno/</guid>
+      <pubDate>Tue, 13 Aug 2019 10:11:00 +0200</pubDate>
+      <description>Controllare un motore Nema23 utilizzando il driver TB6600 HY-DIV268N-5A con Arduino. Guida dettagliata passo-passo con schema elettrico ...</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Guida all’introduzione di ESP32 con IDE Arduino: tutto quello che devi sapere</title>
+      <link>https://www.ingeimaks.it/esp32-ide-arduino-introduzione/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/esp32-ide-arduino-introduzione/</guid>
+      <pubDate>Tue, 06 Aug 2019 11:21:28 +0200</pubDate>
+      <description>Come utilizzare l&#39;ESP32 con l&#39;IDE di Arduino per creare progetti IoT avanzati con WiFi, Bluetooth e molto altro. Guida introduttiva completa.</description>
+      <category>ESP32</category>
+    </item>
+    <item>
+      <title>Guida all’assemblaggio dell’asse Z per la tua stampante 3D: passo dopo passo</title>
+      <link>https://www.ingeimaks.it/assembliamo-asse-z/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/assembliamo-asse-z/</guid>
+      <pubDate>Tue, 30 Jul 2019 10:05:05 +0200</pubDate>
+      <description>Assembliamo insieme l&#39;asse Z per la tua stampante 3D. Scopri i passaggi e i componenti necessari per il montaggio in questa guida ...</description>
+      <category>Stampa 3D</category>
+    </item>
+    <item>
+      <title>Come creare litofanie: stampa le tue foto in 3D – Guida completa</title>
+      <link>https://www.ingeimaks.it/stampare-foto-in-3d-litofanie/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/stampare-foto-in-3d-litofanie/</guid>
+      <pubDate>Sat, 06 Apr 2019 09:56:02 +0200</pubDate>
+      <description>Realizza le tue foto in 3D con le litofanie! Scopri come stampare in 3D queste particolari sculture luminose con la nostra guida dettagliata.</description>
+      <category>Stampa 3D</category>
+    </item>
+    <item>
+      <title>Guida completa alla costruzione di una stampante 3D fai da te: materiali, componenti e istruzioni passo-passo</title>
+      <link>https://www.ingeimaks.it/come-costruire-una-stampante-3d-fai-da-te/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-costruire-una-stampante-3d-fai-da-te/</guid>
+      <pubDate>Wed, 20 Mar 2019 09:34:17 +0100</pubDate>
+      <description>Come costruire una stampante 3D fai da te seguendo questa guida. Realizza oggetti personalizzati a basso costo con la tua creatività!</description>
+      <category>Stampa 3D</category>
+    </item>
+    <item>
+      <title>Come costruire un inseguitore solare con Arduino Uno fai da te</title>
+      <link>https://www.ingeimaks.it/inseguitore-solare-arduino-fai-da-te/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/inseguitore-solare-arduino-fai-da-te/</guid>
+      <pubDate>Wed, 13 Mar 2019 10:05:00 +0100</pubDate>
+      <description>Realizzazione di un inseguitore solare controllato da Arduino: scopri come costruire il tuo progetto fai-da-te per ottimizzare l&#39;efficienza</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Come creare un impianto di videosorveglianza con Raspberry Pi Zero</title>
+      <link>https://www.ingeimaks.it/come-creare-un-impianto-di-videosorveglianza-con-raspberry-pi-zero/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-creare-un-impianto-di-videosorveglianza-con-raspberry-pi-zero/</guid>
+      <pubDate>Wed, 13 Mar 2019 08:07:56 +0100</pubDate>
+      <description>Realizza il tuo sistema di videosorveglianza con Raspberry Pi Zero e una Pi camera: guida passo passo per principianti.</description>
+      <category>Raspberry Pi</category>
+    </item>
+    <item>
+      <title>Come misurare la frequenza cardiaca con Arduino XD-58C</title>
+      <link>https://www.ingeimaks.it/come-misurare-la-frequenza-cardiaca-con-arduino/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-misurare-la-frequenza-cardiaca-con-arduino/</guid>
+      <pubDate>Sun, 20 Jan 2019 09:54:00 +0100</pubDate>
+      <description>Misura la tua frequenza cardiaca con Arduino XD-58C! Scopri come realizzare un sistema di monitoraggio personalizzato con questa guida ...</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Guida all’utilizzo di un joystick analogico con Arduino: progetti e applicazioni</title>
+      <link>https://www.ingeimaks.it/utilizzo-joystick-analogico-con-arduino/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/utilizzo-joystick-analogico-con-arduino/</guid>
+      <pubDate>Fri, 07 Sep 2018 09:47:00 +0200</pubDate>
+      <description>Come utilizzare un joystick analogico con Arduino Uno. Guida completa con esempi pratici e video Tutorial</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Come creare un volante joystick con Arduino Uno (Library UnoJoy)</title>
+      <link>https://www.ingeimaks.it/come-creare-un-volante-joystick-con-arduino-uno-library-unojoy/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-creare-un-volante-joystick-con-arduino-uno-library-unojoy/</guid>
+      <pubDate>Sun, 12 Aug 2018 09:35:00 +0200</pubDate>
+      <description>Guida dettagliata alla creazione di un volante joystick con Arduino Uno utilizzando la libreria UnoJoy: progetti e applicazioni.</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Controllare un LED da smartphone con Arduino e Bluetooth HC-05 / HC-06</title>
+      <link>https://www.ingeimaks.it/controllare-un-led-da-smartphone-con-arduino-bluetooth-hc-05-hc-06/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/controllare-un-led-da-smartphone-con-arduino-bluetooth-hc-05-hc-06/</guid>
+      <pubDate>Thu, 02 Aug 2018 09:25:00 +0200</pubDate>
+      <description>Guida all&#39;utilizzo di Arduino e moduli Bluetooth HC-05 e HC-06 per controllare un LED: progetti e applicazioni.</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Recensione Raspberry Pi 3: caratteristiche, prestazioni e utilizzo in progetti</title>
+      <link>https://www.ingeimaks.it/recensione-raspberry-pi-3/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/recensione-raspberry-pi-3/</guid>
+      <pubDate>Mon, 18 Sep 2017 08:46:09 +0200</pubDate>
+      <description>Scopri le caratteristiche, le prestazioni e le applicazioni del Raspberry Pi 3 attraverso la nostra recensione. Entra nel mondo ...</description>
+      <category>Raspberry Pi</category>
+      <category>Recensioni</category>
+    </item>
+    <item>
+      <title>Come installare Debian su Raspberry Pi Zero</title>
+      <link>https://www.ingeimaks.it/come-installare-debian-su-raspberry-pi-zero/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-installare-debian-su-raspberry-pi-zero/</guid>
+      <pubDate>Tue, 05 Sep 2017 09:15:18 +0200</pubDate>
+      <description>Tutorial come installare Debian su Raspberry Pi Zero. Come scaricare l&#39;immagine del sistema operativo, come preparare la scheda SD.</description>
+      <category>Raspberry Pi</category>
+    </item>
+    <item>
+      <title>Arduino progetto per Natale</title>
+      <link>https://www.ingeimaks.it/arduino-progetto-per-natale/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/arduino-progetto-per-natale/</guid>
+      <pubDate>Sat, 03 Dec 2016 09:17:00 +0100</pubDate>
+      <description>il Natale è una delle festività più attese dell&#39;anno, e con essa arrivano tante idee per creare regali e decorazioni fai da te con Arduino UNO</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Come si scarica Pronterface e come si usa su Windows</title>
+      <link>https://www.ingeimaks.it/come-si-scarica-pronterface-e-come-si-usa/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-si-scarica-pronterface-e-come-si-usa/</guid>
+      <pubDate>Wed, 26 Oct 2016 21:47:00 +0200</pubDate>
+      <description>Ciao a tutti Pronterface è un software open-source che consente di controllare e gestire una stampante 3D attraverso un&#39;interfaccia grafica.</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Uso dei primi materiali elettronici con Arduino Uno</title>
+      <link>https://www.ingeimaks.it/uso-dei-primi-materiali-elettronici/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/uso-dei-primi-materiali-elettronici/</guid>
+      <pubDate>Mon, 24 Oct 2016 21:45:00 +0200</pubDate>
+      <description>Come utilizzare i primi materiali elettronici con Arduino Uno in questo tutorial passo-passo. Impara a utilizzare LED, resistenze e sensori</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Impara a programmare Arduino Uno: una guida completa per principianti</title>
+      <link>https://www.ingeimaks.it/impariamo-a-programmare-arduino/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/impariamo-a-programmare-arduino/</guid>
+      <pubDate>Tue, 18 Oct 2016 20:41:00 +0200</pubDate>
+      <description>In questo articolo, ti guideremo attraverso i primi passi della programmazione di Arduino Uno, con esempi pratici e istruzioni dettagliate ...</description>
+      <category>Arduino</category>
+    </item>
+    <item>
+      <title>Come caricare il primo programma su Arduino</title>
+      <link>https://www.ingeimaks.it/come-caricare-il-primo-programma-su-arduino/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-caricare-il-primo-programma-su-arduino/</guid>
+      <pubDate>Fri, 14 Oct 2016 20:35:00 +0200</pubDate>
+      <description>In questo tutorial, ti mostreremo come caricare il tuo primo programma su Arduino, con istruzioni dettagliate e esempi pratici.</description>
+      <category>Arduino</category>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,50 @@
+---
+titolo: "How to control a Nema23 with the TB6600 HY-DIV268N-5A using Arduino Uno"
+titoloSeo: "Control a Nema23 with TB6600 HY-DIV268N-5A and Arduino"
+slug: "nema23-tb6600-hy-div268n-5a-arduino"
+descrizione: "Control a Nema23 stepper motor using the TB6600 HY-DIV268N-5A driver with Arduino. Detailed step-by-step guide with wiring diagram."
+---
+
+Hi everyone, today we'll see how to control a **Nema23** with the **TB6600 HY-DIV268N-5A** driver using our beloved **Arduino Uno**.
+
+## What is the TB6600 HY-DIV268N-5A?
+
+The HY-DIV268N-5A is a PWM-type single-chip bipolar sinusoidal stepper motor driver. A 2-phase bipolar stepper motor can be driven with just a clock signal, with low vibration
+
+This driver uses current-loop microstepping control: the motor's torque ripple is very small and low-speed operation is very smooth. Torque at high speed is much higher than with other two-phase drives, and positioning accuracy is high. It is widely used in engraving machines, CNC machine tools, packaging machines and other equipment that requires high resolution. NEMA17, NEMA23, NEMA24 and NEMA34 stepper motors work perfectly with this HY-DIV268N-5A stepper driver
+
+## Technical specifications
+
+- Single-chip PWM constant-current bipolar sinusoidal stepper motor driver
+- Selectable excitation mode (1/1, 1/2, 1/4, 1/8 and 1/16 step)
+- Single power supply. Average current control (in 8 steps from 0.2 A to 5 A), two-phase sinusoidal current drive output
+- DC 12 ~ 42V
+- Single power supply operation
+- Optically isolated inputs
+- Overvoltage, undervoltage, overcurrent and short-circuit protection
+- High starting speed
+- High torque at high speed
+- Sturdy black plastic case and large black aluminum heat sink
+- Mounting holes on the heat sink for fitting the unit into machine panels
+- Input voltage DC 8 ~ 50V input (Operating voltage: 12V – 42V)
+- Input current from 1 to 5 amps
+- Output current: IOUT = 5.0 A (absolute maximum ratings, peak, within 100 ms)
+    IOUT = 4.5 A (operating range, maximum value)
+- Operating temperature: -10 to 45 ℃
+- Storage temperature: -40 ℃ to 70 ℃
+- Weight 200 grams
+
+## PINOUT
+
+![MOTOR PINS](/wp-content/uploads/2023/03/PIN.png)
+
+## Useful documents and links
+
+- [TB6600HG datasheet](http://www.kosmodrom.com.ua/pdf/TB6600HG.pdf)
+- [GRBL, free CNC control software for Arduino](https://github.com/grbl/grbl)
+
+## Download
+
+[Arduino files](https://www.mediafire.com/file/ez8uzcrp41ogvmu/TB6600_HY-DIV268N-5A.rar/file)
+
+@[youtube](HbKDtPwZBa8)

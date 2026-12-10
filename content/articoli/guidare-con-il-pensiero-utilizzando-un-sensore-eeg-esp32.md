@@ -1,6 +1,6 @@
 ---
 titolo: "Guidare un'auto con il potere del pensiero utilizzando ESP32 e un sensore per onde cerebrali"
-titoloSeo: "GUIDARE UN'AUTO CON IL POTERE DEL PENSIERO utilizzando ESP32 e un sensore per onde celebrali"
+titoloSeo: "Guidare un'auto con il pensiero: ESP32 e sensore per onde cerebrali"
 data: "2023-09-20T10:39:38"
 aggiornato: "2023-09-20T10:51:54"
 categorie: ["progetti-esp32"]

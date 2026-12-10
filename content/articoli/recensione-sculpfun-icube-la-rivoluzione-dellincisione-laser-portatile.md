@@ -4,7 +4,7 @@ titoloSeo: "Recensione Sculpfun iCube: La Rivoluzione dell'Incisione Laser Porta
 data: "2026-03-20T15:42:03"
 aggiornato: "2026-03-23T09:56:34"
 categorie: ["recensioni"]
-descrizione: "Benvenuti a questa nuova recensione! Di recente ho avuto l’opportunità di mettere le mani su un dispositivo davvero interessante …"
+descrizione: "Ho provato Sculpfun iCube, un incisore laser chiuso e ultraportatile: recensione pratica con pregi, difetti e risultati dei test."
 copertina: "/wp-content/uploads/2026/03/2f5ea02326f340d581ca9180a9e94934.thumbnail.0000000000-scaled.webp"
 ---
 

@@ -4,7 +4,7 @@ titoloSeo: "ZimaBoard 2 recensione: il mini server x86 per il self-hosting econo
 data: "2026-05-04T19:29:11"
 aggiornato: "2026-05-04T19:30:07"
 categorie: ["recensioni"]
-descrizione: "Diciamocelo: il mondo dei NAS commerciali è bello, comodo, ma costoso. Synology, QNAP, Asustor — tutti ottimi prodotti, ma …"
+descrizione: "I NAS commerciali sono comodi ma costosi. Ho provato la ZimaBoard 2 per capire se questa scheda x86 a basso consumo può sostituirne uno."
 copertina: "/wp-content/uploads/2026/05/ZimaBoard-2-review.jpg"
 ---
 
