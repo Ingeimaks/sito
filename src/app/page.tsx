@@ -315,7 +315,7 @@ export default function Home() {
       </section>
 
       {/* ---------- 5 · App ---------- */}
-      <section className="bg-accent text-white">
+      <section className="overflow-hidden bg-accent text-white">
         <div className="section grid items-center gap-10 md:grid-cols-[1.5fr_1fr]">
           <div>
             <p className="etichetta !text-white/80">Sez. 5 — In sviluppo · Beta a febbraio 2027</p>
@@ -330,7 +330,7 @@ export default function Home() {
             </Link>
           </div>
           <div className="hidden justify-self-center md:block" aria-hidden="true">
-            <p className="timbro text-3xl lg:text-4xl">
+            <p className="timbro text-2xl lg:text-3xl xl:text-4xl">
               Preliminare
               <span className="mt-1 block font-mono text-xs font-medium tracking-[0.2em] [font-stretch:100%]">Beta · 02.2027</span>
             </p>
