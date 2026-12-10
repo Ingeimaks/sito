@@ -39,8 +39,8 @@ Se resta il vecchio AAAA, chi naviga in IPv6 continua a vedere il sito vecchio: 
 
 ## Prima del passaggio (nessun effetto sul sito online)
 
-1. **Backup di WordPress**. I contenuti sono già salvati nella cartella `copia-wordpress/`. Manca il backup completo di Aruba, da scaricare tu: Sicurezza → Backup Hosting, oppure File Manager per i file; Database → phpMyAdmin → Esporta.
-2. **DNS attuali**: già salvati in `copia-wordpress/dns-aruba-2026-12-10.txt`. È la fotografia per tornare indietro.
+1. **Backup di WordPress**. I contenuti sono già salvati in `D:\Documenti\Backup WordPress Ingeimaks\contenuti-dal-sito`. Manca il backup completo di Aruba, da scaricare tu: Sicurezza → Backup Hosting, oppure File Manager per i file; Database → phpMyAdmin → Esporta.
+2. **DNS attuali**: già salvati in `D:\Documenti\Backup WordPress Ingeimaks\contenuti-dal-sito\dns-aruba-2026-12-10.txt`. È la fotografia per tornare indietro.
 3. **Search Console**: esporta Rendimento → Pagine (16 mesi) e il rapporto Link. Se uno dei 14 articoli non migrati ha clic o link esterni, lo migriamo prima del passaggio.
 4. **AdSense: messaggio di consenso**. In AdSense → Privacy e messaggi → Regolamenti europei, crea e pubblica il messaggio per `ingeimaks.it`. Senza questo, in Europa gli annunci personalizzati non partono.
 5. **Approva l'anteprima** pagina per pagina, in italiano e in inglese, da computer e da telefono.
@@ -89,8 +89,8 @@ Obiettivo: tenere solo dominio ed email, da subito e non dal rinnovo di maggio.
 
 **Copia di sicurezza.**
 
-- Già fatta il 10 dicembre 2026: cartella `copia-wordpress/` sul computer (non nel repository) con i 55 articoli e le 6 pagine in HTML, i dati completi in JSON, 126 immagini originali e l'elenco completo dei DNS (`dns-aruba-2026-12-10.txt`).
-- Ancora da fare, da parte tua: il backup completo di Aruba (file del sito e database), perché la copia sopra non contiene tema, plugin, impostazioni e bozze. Pannello di controllo → Sicurezza → Backup Hosting, e Database → phpMyAdmin → Esporta per i due database.
+- Già fatta il 10 dicembre 2026: cartella `D:\Documenti\Backup WordPress Ingeimaks\contenuti-dal-sito` sul computer con i 55 articoli e le 6 pagine in HTML, i dati completi in JSON, 126 immagini originali e l'elenco completo dei DNS (`dns-aruba-2026-12-10.txt`).
+- Ancora da fare, da parte tua: il backup completo (file del sito e database), perché la copia sopra non contiene tema, plugin, impostazioni e bozze. Per i file: lo script `scarica-file-da-aruba.ps1` nella stessa cartella (chiede a te la password di Aruba e scarica tutto in `file-del-sito`). Per il database: pannello Aruba → Database → Gestisci → Vai a phpMyAdmin → Esporta, per tutti e due i database.
 
 **Database.** Tutti e due servivano a WordPress. Dopo il passaggio non servono più: basta non rinnovarli (scadono il 22/05/2027 e il 29/06/2027) oppure chiederne la chiusura nella stessa richiesta.
 
