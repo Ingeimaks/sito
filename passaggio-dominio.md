@@ -1,6 +1,6 @@
 # Passaggio del dominio ingeimaks.it al nuovo sito
 
-Stato: **proposta da approvare**. Finché non dai l'ok, DNS, hosting Aruba e WordPress restano come sono e il sito vecchio resta online.
+Stato: **passaggio avviato il 10 dicembre 2026**, su richiesta di Giovanni. Fatto: variabile `DOMINIO_ATTIVO = si` e dominio `www.ingeimaks.it` impostati su GitHub; su Aruba cambiati i 4 record del sito (A `@` verso i quattro indirizzi di GitHub, AAAA `@` eliminato, A e AAAA `www` eliminati, CNAME `www` verso `ingeimaks.github.io`). I record della posta non sono stati toccati. Ancora da fare: attendere la propagazione, attivare "Enforce HTTPS" su GitHub, provare la posta, poi la richiesta ad Aruba per "Dominio con Email". WordPress è ancora intatto su Aruba.
 
 ## In breve
 
