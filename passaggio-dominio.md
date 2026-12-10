@@ -39,8 +39,8 @@ Se resta il vecchio AAAA, chi naviga in IPv6 continua a vedere il sito vecchio: 
 
 ## Prima del passaggio (nessun effetto sul sito online)
 
-1. **Backup di WordPress**. Dal pannello Aruba: Sicurezza → Backup Hosting, oppure File Manager per scaricare i file; Database → phpMyAdmin → Esporta. In WordPress: Strumenti → Esporta → Tutti i contenuti. Conserva tutto sul computer.
-2. **Esporta i DNS attuali**: nel pannello "Gestione DNS" c'è il pulsante **Esporta**. È la fotografia per tornare indietro.
+1. **Backup di WordPress**. I contenuti sono già salvati nella cartella `copia-wordpress/`. Manca il backup completo di Aruba, da scaricare tu: Sicurezza → Backup Hosting, oppure File Manager per i file; Database → phpMyAdmin → Esporta.
+2. **DNS attuali**: già salvati in `copia-wordpress/dns-aruba-2026-12-10.txt`. È la fotografia per tornare indietro.
 3. **Search Console**: esporta Rendimento → Pagine (16 mesi) e il rapporto Link. Se uno dei 14 articoli non migrati ha clic o link esterni, lo migriamo prima del passaggio.
 4. **AdSense: messaggio di consenso**. In AdSense → Privacy e messaggi → Regolamenti europei, crea e pubblica il messaggio per `ingeimaks.it`. Senza questo, in Europa gli annunci personalizzati non partono.
 5. **Approva l'anteprima** pagina per pagina, in italiano e in inglese, da computer e da telefono.
@@ -67,19 +67,36 @@ Se resta il vecchio AAAA, chi naviga in IPv6 continua a vedere il sito vecchio: 
 
 Su Aruba rimetti i valori attuali della tabella (A `89.46.107.242`, AAAA `2a00:6d40:4:1::c260:242`, per `@` e per `www`) e togli il CNAME; oppure usa "Ripristina" nel pannello DNS. Il sito WordPress torna visibile entro un'ora circa. Per questo **WordPress non va cancellato** finché il nuovo sito non è stabile.
 
-## Aruba: cosa non rinnovare a maggio 2027
+## Aruba: passare subito a "Dominio con Email"
 
-Obiettivo: tenere solo dominio ed email.
+Obiettivo: tenere solo dominio ed email, da subito e non dal rinnovo di maggio.
 
-1. **Non disattivare il rinnovo automatico di "Hosting Easy Linux" e basta.** Dominio ed email sono dentro quel piano: se scade senza un sostituto, il 22/05/2027 si perdono anche loro.
-2. **Cambio di piano a "Dominio con Email"**. Nel pannello (Gestisci → modifica servizio) il passaggio in autonomia è previsto solo verso piani superiori; "Passare a Dominio con Email" è nell'elenco "Modifica servizio tramite assistenza". Va quindi aperta una richiesta all'assistenza Aruba, chiedendo che il cambio valga dal rinnovo del 22/05/2027 e quanto costa. Testo suggerito:
+**L'ordine conta.** Quando Aruba toglie l'hosting, il vecchio WordPress sparisce. Quindi:
 
-   > Buongiorno, per il dominio ingeimaks.it (Hosting Easy Linux, scadenza 22/05/2027) vorrei passare al servizio "Dominio con Email" a partire dal prossimo rinnovo, mantenendo le caselle email esistenti. Potete indicarmi costo, tempi e se le caselle e i messaggi restano invariati? Chiedo anche di non rinnovare i database MySQL Sql1219696 (con Backup) e Sql1451285. Grazie.
+1. copia di sicurezza di WordPress (vedi sotto);
+2. dominio collegato al sito nuovo e verificato (sezione "Il passaggio");
+3. solo a quel punto, la richiesta ad Aruba.
 
-   Da chiedere esplicitamente: che le caselle e i messaggi non vengano azzerati nel cambio, e quando sparisce lo spazio web (così WordPress resta disponibile fino a quel momento per tornare indietro).
-3. **Database**. Tutti e due servivano a WordPress (gli articoli stavano lì dentro). Nel sito nuovo gli articoli sono file del progetto, quindi dopo il passaggio i database non servono più: basta non rinnovarli. Prima però va scaricata una copia (phpMyAdmin → Esporta) da tenere come archivio.
-4. **PEC**: è un servizio separato dal sito, resta com'è.
-5. **Sicurezza dell'account**: la verifica in 2 passaggi di Aruba risulta non attiva. Conviene attivarla, soprattutto ora che il pannello controlla i DNS del sito.
+**Come si fa la richiesta.** Non è un'email: nell'area clienti, sul servizio `ingeimaks.it`, Gestisci → modifica servizio → elenco "Modifica servizio tramite assistenza" → "Passare a Dominio con Email". In autonomia Aruba permette solo di salire di piano. Testo da usare se viene chiesto un messaggio:
+
+> Buongiorno, per il dominio ingeimaks.it (Hosting Easy Linux, scadenza 22/05/2027) chiedo di passare subito al servizio "Dominio con Email". Il sito è ora ospitato altrove: mi servono solo il dominio, la gestione DNS e le caselle email esistenti. Vi chiedo di confermare prima di procedere: 1) che le caselle e i messaggi restano invariati; 2) che la gestione DNS (record A e CNAME personalizzati) resta disponibile; 3) costo del cambio e nuova scadenza. Chiedo inoltre di non rinnovare i database MySQL Sql1219696 (con Backup) e Sql1451285. Grazie.
+
+**Da sapere prima di confermare:**
+
+- Hai già pagato l'hosting fino al 22/05/2027 (73,19 € + 12,20 € a maggio 2026). Passando ora è probabile che la parte non usata non venga rimborsata e che il cambio abbia un costo: lo dice l'assistenza, nel pannello non c'è scritto.
+- Il punto 2 della richiesta è decisivo: il sito nuovo funziona solo se dal pannello si possono ancora modificare i record DNS. Se con "Dominio con Email" non fosse possibile, non si procede.
+- Tolto l'hosting non si torna più al vecchio WordPress: per questo la richiesta va mandata solo dopo aver visto il sito nuovo funzionare sul dominio per qualche giorno.
+
+**Copia di sicurezza.**
+
+- Già fatta il 10 dicembre 2026: cartella `copia-wordpress/` sul computer (non nel repository) con i 55 articoli e le 6 pagine in HTML, i dati completi in JSON, 126 immagini originali e l'elenco completo dei DNS (`dns-aruba-2026-12-10.txt`).
+- Ancora da fare, da parte tua: il backup completo di Aruba (file del sito e database), perché la copia sopra non contiene tema, plugin, impostazioni e bozze. Pannello di controllo → Sicurezza → Backup Hosting, e Database → phpMyAdmin → Esporta per i due database.
+
+**Database.** Tutti e due servivano a WordPress. Dopo il passaggio non servono più: basta non rinnovarli (scadono il 22/05/2027 e il 29/06/2027) oppure chiederne la chiusura nella stessa richiesta.
+
+**PEC.** È un servizio separato dal sito, resta com'è.
+
+**Sicurezza dell'account.** La verifica in 2 passaggi di Aruba risulta non attiva. Conviene attivarla, soprattutto ora che il pannello controlla i DNS del sito.
 
 ## Cosa cambia per Google
 

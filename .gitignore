@@ -69,3 +69,6 @@ next-env.d.ts
 /reports/
 /research_notes/
 /youtube-autopost/
+
+# copia di sicurezza del vecchio sito e dei DNS: resta solo sul computer
+/copia-wordpress/
