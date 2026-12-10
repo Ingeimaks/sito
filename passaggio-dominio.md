@@ -52,7 +52,7 @@ Se resta il vecchio AAAA, chi naviga in IPv6 continua a vedere il sito vecchio: 
 3. **GitHub, imposta il dominio**. Nel repository: Settings → Pages → Custom domain → `www.ingeimaks.it` → Save.
 4. **Aruba, cambia i 4 record** della tabella sopra (Pannello di controllo → Dominio → Gestione DNS e Name Server).
 5. **Aspetta e controlla**. Dopo 15–60 minuti apri `https://www.ingeimaks.it` in una finestra anonima. Su GitHub, in Settings → Pages, quando compare la spunta verde attiva **Enforce HTTPS**. Finché il certificato non è pronto (di solito pochi minuti, al massimo 24 ore) il browser può mostrare un avviso di sicurezza.
-6. **Prova la posta**: manda una email a `info@ingeimaks.it` da un altro indirizzo e rispondi.
+6. **Prova la posta**: manda una email a `info@ingeimaks.it` da un altro indirizzo e rispondi. **Fatto il 10/12/2026: Giovanni conferma che le email arrivano.**
 
 ## Subito dopo
 
