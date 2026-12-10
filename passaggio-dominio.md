@@ -90,7 +90,7 @@ Obiettivo: tenere solo dominio ed email, da subito e non dal rinnovo di maggio.
 **Copia di sicurezza.**
 
 - Già fatta il 10 dicembre 2026: cartella `D:\Documenti\Backup WordPress Ingeimaks\contenuti-dal-sito` sul computer con i 55 articoli e le 6 pagine in HTML, i dati completi in JSON, 126 immagini originali e l'elenco completo dei DNS (`dns-aruba-2026-12-10.txt`).
-- Ancora da fare, da parte tua: il backup completo (file del sito e database), perché la copia sopra non contiene tema, plugin, impostazioni e bozze. Per i file: lo script `scarica-file-da-aruba.ps1` nella stessa cartella (chiede a te la password di Aruba e scarica tutto in `file-del-sito`). Per il database: pannello Aruba → Database → Gestisci → Vai a phpMyAdmin → Esporta, per tutti e due i database.
+- **Backup completo fatto il 10/12/2026.** File: `D:\\Documenti\\Backup WordPress Ingeimaks\\file-del-sito\\ingeimaks.it_Backup_Giornaliero` (copia automatica di Aruba del sito intero: 19.304 file, 985 MB, con `wp-config.php`, tema, plugin, immagini, `wp-admin` e `wp-includes`). Database: cartella `database` (`Sql1219696`, 60 tabelle; WordPress sta in `Sql1219696_5`; `Sql1451285` è vuoto). Lo scarico si è interrotto al riavvio del PC durante la copia settimanale, che quindi è incompleta e non serve; la cartella `www.ingeimaks.it` non è stata scaricata, ma è lo stesso sito della copia giornaliera. Per scaricare è stato aggiunto l'IP 93.149.240.197 a "Limita accesso FTP" su Aruba.
 
 **Database.** Tutti e due servivano a WordPress. Dopo il passaggio non servono più: basta non rinnovarli (scadono il 22/05/2027 e il 29/06/2027) oppure chiederne la chiusura nella stessa richiesta.
 
