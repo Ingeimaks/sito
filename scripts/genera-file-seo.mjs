@@ -76,8 +76,9 @@ const FEED = {
 
 // Vecchi indirizzi del sito WordPress che hanno un equivalente vero nel sito nuovo:
 // a sinistra il vecchio indirizzo, a destra dove deve portare.
-// Tutti gli altri vecchi indirizzi (altri tag, archivi per data, pagine di servizio...) restano
-// VOLUTAMENTE "non trovati": mandarli tutti alla home confonderebbe Google e i lettori.
+// Gli indirizzi che non compaiono qui (archivi per data, pagine di servizio di WordPress...) restano
+// "non trovati". Nota: per Google un rimando vale davvero solo se la pagina di arrivo parla della
+// stessa cosa; per gli articoli fuori tema serve soprattutto a non lasciare a piedi i lettori.
 const VECCHI_INDIRIZZI = {
   "/tag/esp32/": "/category/progetti-esp32/",
   "/tag/esp8266/": "/category/progetti-esp8266/",
@@ -100,6 +101,28 @@ const VECCHI_INDIRIZZI = {
   "/category/about-me/": "/chi-sono/",
 
   "/come-funziona-blynk-con-esp8266-insieme-alla-sonda-ph/": "/come-misurare-il-ph-con-arduino-uno/",
+
+  // Articoli, categorie, tag e pagine del vecchio sito che non esistono più: rimandano alla pagina
+  // nuova più vicina per argomento, così chi arriva da un vecchio link trova comunque qualcosa di utile.
+  "/tutto-quello-che-ce-da-sapere-sullarduino-day-2023/": "/category/progetti-arduino/",
+  "/hack-fortnite-invisible-man-con-arduino/": "/category/progetti-arduino/",
+  "/download-simplify-3d-patch/": "/category/progetti-stampa-3d/",
+  "/recensione-zxinwei-caricabatterie-da-muro/": "/category/recensioni/",
+  "/presentazione-canale/": "/chi-sono/",
+  "/come-hackerare-il-t-rex-di-google-chrome-tutorial-ita/": "/progetti/",
+  "/download-kali-linux-2-0-su-pen-drive/": "/progetti/",
+  "/il-futuro-di-whatsapp/": "/progetti/",
+  "/cosa-contengono-le-mystery-box/": "/progetti/",
+  "/come-giocare-a-fortnite-in-realta-virtuale-vr/": "/progetti/",
+  "/category/news/": "/progetti/",
+  "/category/linux/": "/progetti/",
+  "/category/cose-varie/": "/progetti/",
+  "/tag/game/": "/progetti/",
+  "/tag/kali-linux/": "/progetti/",
+  "/tag/linux/": "/progetti/",
+  "/tag/sistema-operativo/": "/progetti/",
+  "/member-directory/": "/",
+  "/avventura-su-due-ruote-napoli-roma/": "/",
 
   // Il vecchio feed di WordPress.
   "/feed/": "/feed.xml",

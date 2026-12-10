@@ -4,7 +4,7 @@
 // immagini negli stessi percorsi di oggi (/wp-content/uploads/...), così anche
 // gli indirizzi delle immagini restano validi per Google.
 //
-// Uso: node scripts/importa-wordpress.mjs
+// Uso: node scripts/importa-wordpress.mjs [nome-articolo ...]
 // Non modifica nulla sul sito WordPress: legge soltanto.
 
 import { mkdir, readFile, readdir, writeFile, access } from "node:fs/promises";
@@ -20,6 +20,10 @@ const ORIGINE = "https://www.ingeimaks.it";
 const UA = "Mozilla/5.0 (migrazione sito Ingeimaks)";
 
 const daMigrare = JSON.parse(await readFile(path.join(radice, "scripts", "articoli-da-migrare.json"), "utf8"));
+
+// Senza argomenti importa tutto l'elenco (ATTENZIONE: riscrive gli articoli, perdendo i ritocchi fatti a mano).
+// Con argomenti importa solo quegli articoli: node scripts/importa-wordpress.mjs nome-articolo altro-articolo
+const soloQuesti = process.argv.slice(2);
 
 async function api(percorso) {
   const risposta = await fetch(`${ORIGINE}/wp-json/wp/v2/${percorso}`, { headers: { "User-Agent": UA } });
@@ -158,6 +162,7 @@ let importati = 0;
 for (const articolo of articoli) {
   const scelta = daMigrare[articolo.slug];
   if (!scelta) continue;
+  if (soloQuesti.length > 0 && !soloQuesti.includes(articolo.slug)) continue;
 
   const corpo = turndown
     .turndown(articolo.content.rendered)

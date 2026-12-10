@@ -120,6 +120,14 @@
       <category>Arduino</category>
     </item>
     <item>
+      <title>How to make a DIY game with Arduino</title>
+      <link>https://www.ingeimaks.it/en/diy-arduino-buzz-wire-game/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/en/diy-arduino-buzz-wire-game/</guid>
+      <pubDate>Sat, 22 Feb 2020 10:30:00 +0100</pubDate>
+      <description>Make a fun DIY game with Arduino Nano using a buzz wire. Follow the tutorial to find out how to create your own custom game.</description>
+      <category>Arduino</category>
+    </item>
+    <item>
       <title>Serial communication between Python and Arduino Uno, explained in 3 minutes</title>
       <link>https://www.ingeimaks.it/en/python-arduino-uno-serial-communication/</link>
       <guid isPermaLink="true">https://www.ingeimaks.it/en/python-arduino-uno-serial-communication/</guid>
@@ -241,6 +249,13 @@
       <category>Arduino</category>
     </item>
     <item>
+      <title>How to build a DIY bioethanol stove</title>
+      <link>https://www.ingeimaks.it/en/diy-bioethanol-stove-build/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/en/diy-bioethanol-stove-build/</guid>
+      <pubDate>Tue, 25 Dec 2018 06:54:20 +0100</pubDate>
+      <description>How to build a DIY bioethanol stove: a step-by-step tutorial with the materials you need, the assembly procedure and the DXF file to download.</description>
+    </item>
+    <item>
       <title>Guide to using an analog joystick with Arduino: projects and applications</title>
       <link>https://www.ingeimaks.it/en/analog-joystick-arduino-guide/</link>
       <guid isPermaLink="true">https://www.ingeimaks.it/en/analog-joystick-arduino-guide/</guid>
@@ -280,6 +295,13 @@
       <pubDate>Tue, 05 Sep 2017 09:15:18 +0200</pubDate>
       <description>Tutorial on installing Debian on a Raspberry Pi Zero: how to download the operating system image and how to prepare the SD card.</description>
       <category>Raspberry Pi</category>
+    </item>
+    <item>
+      <title>How to build a DIY pillar drill</title>
+      <link>https://www.ingeimaks.it/en/build-diy-pillar-drill/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/en/build-diy-pillar-drill/</guid>
+      <pubDate>Tue, 21 Feb 2017 08:29:05 +0100</pubDate>
+      <description>How I built a DIY pillar drill (drill press) with easy-to-find materials and at an affordable price, with the DXF file to download.</description>
     </item>
     <item>
       <title>Arduino Christmas project</title>

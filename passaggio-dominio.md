@@ -15,10 +15,12 @@ Stato: **proposta da approvare**. Finché non dai l'ok, DNS, hosting Aruba e Wor
 |---|---|---|---|
 | `ingeimaks.it` — Hosting Easy Linux | dominio, spazio web (0,99 GB usati), PHP, caselle email | 22/05/2027 | attivo |
 | Database MySQL `Sql1219696` (1 GB) + Backup | il database di WordPress, legato a `ingeimaks.it` | 22/05/2027 | da verificare al rinnovo |
-| Database MySQL `Sql1451285` (1 GB) | non è legato a nessun dominio: **da capire a cosa serve** | 29/06/2027 | da verificare al rinnovo |
+| Database MySQL `Sql1451285` (1 GB) | non è legato a nessun dominio; anche questo serviva a WordPress (confermato da Giovanni) | 29/06/2027 | da verificare al rinnovo |
 | PEC | posta certificata, servizio separato | non letta | non toccare |
 
 La posta `@ingeimaks.it` fa parte del piano Hosting Easy Linux (si gestisce dall'utente `postmaster@ingeimaks.it`).
+
+**Quanto costa oggi** (dallo storico ordini degli ultimi 12 mesi): 73,19 € e 12,20 € pagati il 15/05/2026 per hosting e domini, più 6,10 € il 26/12/2025 per la PEC. Quindi circa 85 € l'anno per sito e database, non al mese.
 
 ## Record DNS: quali si toccano e quali no
 
@@ -75,29 +77,33 @@ Obiettivo: tenere solo dominio ed email.
    > Buongiorno, per il dominio ingeimaks.it (Hosting Easy Linux, scadenza 22/05/2027) vorrei passare al servizio "Dominio con Email" a partire dal prossimo rinnovo, mantenendo le caselle email esistenti. Potete indicarmi costo, tempi e se le caselle e i messaggi restano invariati? Chiedo anche di non rinnovare i database MySQL Sql1219696 (con Backup) e Sql1451285. Grazie.
 
    Da chiedere esplicitamente: che le caselle e i messaggi non vengano azzerati nel cambio, e quando sparisce lo spazio web (così WordPress resta disponibile fino a quel momento per tornare indietro).
-3. **Database**. `Sql1219696` e il suo Backup servono solo a WordPress: dopo il passaggio non servono più. `Sql1451285` non è legato al dominio: prima di non rinnovarlo va capito se lo usa qualcos'altro (un'app, un altro progetto).
+3. **Database**. Tutti e due servivano a WordPress (gli articoli stavano lì dentro). Nel sito nuovo gli articoli sono file del progetto, quindi dopo il passaggio i database non servono più: basta non rinnovarli. Prima però va scaricata una copia (phpMyAdmin → Esporta) da tenere come archivio.
 4. **PEC**: è un servizio separato dal sito, resta com'è.
 5. **Sicurezza dell'account**: la verifica in 2 passaggi di Aruba risulta non attiva. Conviene attivarla, soprattutto ora che il pannello controlla i DNS del sito.
 
 ## Cosa cambia per Google
 
-**Restano identici** (stesso indirizzo, stessa descrizione, stesse immagini; verificato su tutti i 39 articoli):
+**Restano identici** (stesso indirizzo, stessa descrizione, stesse immagini; verificato sugli articoli migrati):
 
-- i 39 articoli migrati, con lo stesso titolo per Google tranne uno (quello sull'auto guidata col pensiero, che era tutto in maiuscolo);
+- 42 articoli: i 39 della prima migrazione più i 3 che erano in dubbio (stufa a bioetanolo, trapano a colonna, gioco con Arduino), recuperati per non perdere la loro indicizzazione. Il titolo per Google è lo stesso tranne in un caso (quello sull'auto guidata col pensiero, che era tutto in maiuscolo);
 - le 6 categorie (`/category/progetti-esp32/` e le altre);
 - `/chi-sono/` e `/contattami/`;
 - `/sitemap.xml` e `/ads.txt`.
 
-**In più rispetto a prima**: versione inglese sotto `/en/` (39 articoli tradotti) collegata a quella italiana, dati strutturati per sito, autore, articoli e categorie, feed RSS, immagine per le condivisioni sui social.
+**In più rispetto a prima**: versione inglese sotto `/en/` collegata a quella italiana, dati strutturati per sito, autore, articoli e categorie, feed RSS, immagine per le condivisioni sui social.
 
-**Portano alla pagina nuova equivalente** (19 vecchi indirizzi): i tag principali verso la categoria giusta, la pagina autore verso Chi sono, l'articolo su Blynk e sonda pH verso quello sul pH, il vecchio feed verso il nuovo.
+**Portano alla pagina nuova più vicina** (38 vecchi indirizzi, elenco completo in `scripts/genera-file-seo.mjs`):
 
-**Spariranno** (daranno "pagina non trovata", con link per ripartire):
+- i 10 articoli non migrati: Arduino Day 2023 e Hack Fortnite verso Arduino, Simplify 3D verso Stampa 3D, il caricabatterie verso Recensioni, Presentazione canale verso Chi sono, gli altri (T-Rex, Kali Linux, WhatsApp, Mystery Box, Fortnite VR) verso Progetti;
+- l'articolo su Blynk e sonda pH verso quello sul pH;
+- tutte le categorie eliminate, tutti i tag, la pagina autore, le pagine "Altri argomenti", "Member Directory" e "Da Napoli a Roma in bici", il vecchio feed.
 
-- 10 articoli scartati: Arduino Day 2023, T-Rex di Chrome, Kali Linux, Il futuro di WhatsApp, Hack Fortnite, Simplify 3D + Patch, caricabatterie ZXINWEI, Mystery Box, Fortnite in VR, Presentazione canale;
-- 3 articoli in dubbio, se non decidi di tenerli: stufa a bioetanolo, trapano a colonna, gioco con Arduino;
-- pagine "Member Directory" e, se non la teniamo, "Da Napoli a Roma in bici";
-- categorie News, Linux e Cose varie, gli altri tag, i commenti.
+Due limiti da sapere:
+
+- GitHub Pages non permette reindirizzamenti dal server: questi rimandi sono paginette che portano subito alla pagina nuova. Google di norma le tratta come un reindirizzamento.
+- Un rimando conserva il posizionamento solo se la pagina di arrivo parla della stessa cosa. Per gli articoli fuori tema (WhatsApp, Fortnite, Mystery Box...) il posizionamento su quelle ricerche si perde comunque: il rimando serve a non lasciare a piedi chi arriva da un vecchio link.
+
+**Restano "non trovati"**: solo indirizzi tecnici di WordPress (archivi per data, pagine successive degli elenchi, vecchie sitemap, commenti).
 
 ## La leva più grande dopo il passaggio
 

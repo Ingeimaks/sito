@@ -1,8 +1,17 @@
 {
-  "zimaboard-2-recensione-il-mini-server-x86-per-il-self-hosting-economico": { "categorie": ["recensioni"] },
+  "zimaboard-2-recensione-il-mini-server-x86-per-il-self-hosting-economico": {
+    "categorie": [
+      "recensioni"
+    ]
+  },
   "recensione-sculpfun-icube-la-rivoluzione-dellincisione-laser-portatile": { "titolo": "Recensione Sculpfun iCube: la rivoluzione dell'incisione laser portatile?" },
   "guidare-con-il-pensiero-utilizzando-un-sensore-eeg-esp32": { "titolo": "Guidare un'auto con il potere del pensiero utilizzando ESP32 e un sensore per onde cerebrali" },
-  "tutorial-mini-cnc-arduino": { "titolo": "Tutorial mini CNC Arduino Uno: guida passo passo", "categorie": ["progetti-arduino"] },
+  "tutorial-mini-cnc-arduino": {
+    "titolo": "Tutorial mini CNC Arduino Uno: guida passo passo",
+    "categorie": [
+      "progetti-arduino"
+    ]
+  },
   "come-salvare-dei-file-su-memoria-flash-spiffs-con-esp8266-ide-arduino": { "titolo": "Come salvare dei file su memoria flash SPIFFS con ESP8266 e IDE Arduino" },
   "come-utilizzare-arduino-uno-in-deep-sleep": { "titolo": "Come utilizzare Arduino Uno in deep sleep" },
   "come-misurare-il-ph-con-arduino-uno": { "titolo": "Come misurare il pH con Arduino Uno" },
@@ -31,11 +40,30 @@
   "utilizzo-joystick-analogico-con-arduino": {},
   "come-creare-un-volante-joystick-con-arduino-uno-library-unojoy": {},
   "controllare-un-led-da-smartphone-con-arduino-bluetooth-hc-05-hc-06": { "titolo": "Controllare un LED da smartphone con Arduino e Bluetooth HC-05 / HC-06" },
-  "recensione-raspberry-pi-3": { "categorie": ["progetti-raspberry-pi", "recensioni"] },
+  "recensione-raspberry-pi-3": {
+    "categorie": [
+      "progetti-raspberry-pi",
+      "recensioni"
+    ]
+  },
   "come-installare-debian-su-raspberry-pi-zero": {},
   "arduino-progetto-per-natale": {},
   "come-si-scarica-pronterface-e-come-si-usa": {},
   "uso-dei-primi-materiali-elettronici": {},
   "impariamo-a-programmare-arduino": {},
-  "come-caricare-il-primo-programma-su-arduino": {}
+  "come-caricare-il-primo-programma-su-arduino": {},
+  "come-costruire-una-stufa-a-bioetanolo-fai-da-te": {
+    "titolo": "Come costruire una stufa a bioetanolo fai da te",
+    "categorie": []
+  },
+  "come-costruire-un-trapano-a-colonna-fai-da-te": {
+    "titolo": "Come costruire un trapano a colonna fai da te",
+    "categorie": []
+  },
+  "come-realizzare-un-gioco-con-arduino-fai-da-te": {
+    "titolo": "Come realizzare un gioco con Arduino fai da te",
+    "categorie": [
+      "progetti-arduino"
+    ]
+  }
 }

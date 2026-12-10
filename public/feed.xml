@@ -120,6 +120,14 @@
       <category>Arduino</category>
     </item>
     <item>
+      <title>Come realizzare un gioco con Arduino fai da te</title>
+      <link>https://www.ingeimaks.it/come-realizzare-un-gioco-con-arduino-fai-da-te/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-realizzare-un-gioco-con-arduino-fai-da-te/</guid>
+      <pubDate>Sat, 22 Feb 2020 10:30:00 +0100</pubDate>
+      <description>Realizza un divertente gioco con Arduino utilizzando un buzzer wire. Segui il tutorial per scoprire come creare il tuo gioco personalizzato</description>
+      <category>Arduino</category>
+    </item>
+    <item>
       <title>Comunicazione seriale fra Python e Arduino Uno, spiegata in 3 minuti</title>
       <link>https://www.ingeimaks.it/comunicazione-seriale-fra-python-e-arduino-uno-spiegato-in-3-minuti/</link>
       <guid isPermaLink="true">https://www.ingeimaks.it/comunicazione-seriale-fra-python-e-arduino-uno-spiegato-in-3-minuti/</guid>
@@ -241,6 +249,13 @@
       <category>Arduino</category>
     </item>
     <item>
+      <title>Come costruire una stufa a bioetanolo fai da te</title>
+      <link>https://www.ingeimaks.it/come-costruire-una-stufa-a-bioetanolo-fai-da-te/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-costruire-una-stufa-a-bioetanolo-fai-da-te/</guid>
+      <pubDate>Tue, 25 Dec 2018 06:54:20 +0100</pubDate>
+      <description>Realizzare una stufa a bioetanolo fai-da-te. Tutorial passo-passo con materiali e procedura di assemblaggio.</description>
+    </item>
+    <item>
       <title>Guida all’utilizzo di un joystick analogico con Arduino: progetti e applicazioni</title>
       <link>https://www.ingeimaks.it/utilizzo-joystick-analogico-con-arduino/</link>
       <guid isPermaLink="true">https://www.ingeimaks.it/utilizzo-joystick-analogico-con-arduino/</guid>
@@ -280,6 +295,13 @@
       <pubDate>Tue, 05 Sep 2017 09:15:18 +0200</pubDate>
       <description>Tutorial come installare Debian su Raspberry Pi Zero. Come scaricare l&#39;immagine del sistema operativo, come preparare la scheda SD.</description>
       <category>Raspberry Pi</category>
+    </item>
+    <item>
+      <title>Come costruire un trapano a colonna fai da te</title>
+      <link>https://www.ingeimaks.it/come-costruire-un-trapano-a-colonna-fai-da-te/</link>
+      <guid isPermaLink="true">https://www.ingeimaks.it/come-costruire-un-trapano-a-colonna-fai-da-te/</guid>
+      <pubDate>Tue, 21 Feb 2017 08:29:05 +0100</pubDate>
+      <description>Come ho costruito un trapano a colonna fai da te con materiali facilmente reperibili e a un prezzo accessibile, con il file DXF da scaricare.</description>
     </item>
     <item>
       <title>Arduino progetto per Natale</title>

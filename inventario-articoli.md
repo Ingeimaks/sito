@@ -2,6 +2,8 @@
 
 Rilevato il 9 dicembre 2026 dal sito pubblico. Totale: **55 articoli** e 6 pagine.
 
+> **Aggiornamento del 10 dicembre 2026.** Migrati 42 articoli: i 39 della proposta più 3 dei 4 "in dubbio" (stufa a bioetanolo, trapano a colonna, gioco con Arduino). Il quarto (Blynk e sonda pH) e i 10 scartati non sono stati migrati, ma i loro indirizzi rimandano alla pagina nuova più vicina. Quello che segue è la proposta originale.
+
 Riepilogo della proposta:
 
 - **Da migrare: 39 articoli** (stesso indirizzo di oggi, quindi Google non perde nulla)
