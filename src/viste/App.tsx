@@ -24,8 +24,8 @@ const testi = {
       { titolo: "Il tuo primo programma", testo: "Completi Blink pezzo per pezzo, con codice vero: setup, loop, digitalWrite, delay." },
     ],
     nota: "Il test su Android sta per partire. Per entrare usa il pulsante «Diventa tester» su voltvale.app: lì trovi anche una prova da fare subito nel browser.",
-    timbro: "Preliminare",
-    timbroSotto: "Android · Test in arrivo",
+    timbro: "In arrivo",
+    timbroSotto: "Android · voltvale.app",
   },
   en: {
     metaTitolo: "Voltvale, the game for learning electronics and Arduino",
@@ -43,8 +43,8 @@ const testi = {
       { titolo: "Your first program", testo: "You complete Blink piece by piece, with real code: setup, loop, digitalWrite, delay." },
     ],
     nota: "The Android test is about to start. To join, use the tester button on voltvale.app: there is also a demo you can try right away in the browser.",
-    timbro: "Preliminary",
-    timbroSotto: "Android · Test coming",
+    timbro: "Coming soon",
+    timbroSotto: "Android · voltvale.app",
   },
 };
 
