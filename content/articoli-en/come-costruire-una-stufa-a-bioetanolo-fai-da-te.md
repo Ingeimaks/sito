@@ -60,7 +60,7 @@ Now that we've understood the various differences and the advantages, we can bui
 
 As for the first option (creating an Autocad profile and having it cut with a CNC), if you don't have a CNC there are plenty of websites where you can have the profiles cut with a laser CNC or a CNC router.
 
-One site where you can ask for a free quote is "https://www.lasermio.com/": upload your .dxf file, enter the thickness and the material, and it will give you the total price. I'll leave the .dxf file below; if you have any problems or suggestions, you can send me an e-mail or write to me on Instagram.
+One site where you can ask for a free quote is [lasermio.com](https://www.lasermio.com/): upload your .dxf file, enter the thickness and the material, and it will give you the total price. I'll leave the .dxf file below; if you have any problems or suggestions, you can send me an e-mail or write to me on Instagram.
 
 ### Download
 

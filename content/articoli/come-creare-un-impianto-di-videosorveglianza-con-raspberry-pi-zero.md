@@ -30,6 +30,6 @@ Per installare Cam Web Interface ci sono 6 FASI:
 - FASE 5: Clona il codice da github e abilitiamolo:
 
     `git clone https://github.com/silvanmelchior/RPi_Cam_Web_Interface.git   cd RPi_Cam_Web_Interface   ./install.sh`
-- FASE 6: Apri qualsiasi browser e inserisci l’URL per accedere al sito Web della videocamera.” http: // ipAddress: port / subfolder ”. **Se volete fare una foto invece aprite il terminale e scrivete = raspistill -o “”NOMEDELLAFOTO””.jpg**
+- FASE 6: Apri qualsiasi browser e inserisci l’URL per accedere al sito Web della videocamera: `http://ipAddress:port/subfolder`. **Se volete fare una foto invece aprite il terminale e scrivete = raspistill -o “”NOMEDELLAFOTO””.jpg**
 
 @[youtube](zveXD3jraTM)

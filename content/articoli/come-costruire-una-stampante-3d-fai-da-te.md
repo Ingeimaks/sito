@@ -66,7 +66,7 @@ La creazione della struttura è la parte più importante realizzazione di una st
 
 Per quanto riguarda il primo punto(Creare un profilo Autocad e farlo stampare con una CNC) se non avete una Cnc, esistono molti siti online dove è possibile farsi stampare i profili con una CNC Laser oppure Fresa.
 
-Un sito dove potete chiedere un preventivo gratis è “https://www.lasermio.com/”, dove inserendo il vostro file .dxf, inserendo spessore e materiale vi uscirà il prezzo totale… Ho provato ad inserire il mio file .dxf ed il costo totale con ferro 2mm è circa 150 €.
+Un sito dove potete chiedere un preventivo gratis è [lasermio.com](https://www.lasermio.com/), dove inserendo il vostro file .dxf, inserendo spessore e materiale vi uscirà il prezzo totale… Ho provato ad inserire il mio file .dxf ed il costo totale con ferro 2mm è circa 150 €.
 
 ## Download
 

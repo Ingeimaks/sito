@@ -63,7 +63,7 @@ Building the frame is the most important part of making a 3D printer: the stiffe
 
 As for the first option (drawing the outlines in AutoCAD and having them cut on a CNC machine), if you don't have a CNC there are many websites where you can have your outlines cut with a CNC laser or router.
 
-One site where you can ask for a free quote is “https://www.lasermio.com/”: upload your .dxf file, enter the thickness and material, and it will give you the total price… I tried uploading my .dxf file and the total cost in 2 mm steel is about €150.
+One site where you can ask for a free quote is [lasermio.com](https://www.lasermio.com/): upload your .dxf file, enter the thickness and material, and it will give you the total price… I tried uploading my .dxf file and the total cost in 2 mm steel is about €150.
 
 ## Download
 
