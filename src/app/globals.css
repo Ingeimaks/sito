@@ -512,3 +512,10 @@
     transition: none !important;
   }
 }
+
+/* Campo di ricerca: niente "x" del browser, c'è già il pulsante "Cancella". */
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}

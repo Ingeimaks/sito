@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { ArticoloCard } from "@/components/ArticoloCard";
+import { CercaGuide, type Guida } from "@/components/CercaGuide";
 import { TabellaArgomenti } from "@/components/TabellaArgomenti";
 import { Testata } from "@/components/Testata";
-import { tuttiGliArticoli } from "@/lib/articoli";
+import { nomeCategoria, tuttiGliArticoli, type Articolo } from "@/lib/articoli";
+import { normalizza } from "@/lib/cerca";
 import { jsonLd, metaPagina } from "@/lib/seo";
-import { pagine, sito, type Lingua } from "@/lib/sito";
+import { file, pagine, sito, type Lingua } from "@/lib/sito";
 
 const testi = {
   it: {
@@ -28,6 +29,22 @@ const testi = {
     tutte: "All guides",
   },
 };
+
+// Per la ricerca bastano titolo, descrizione, argomenti, titoli interni e parole in grassetto
+// (tra cui i nomi dei file di codice): l'elenco resta leggero anche con molte guide.
+function perRicerca(a: Articolo): Guida {
+  const categorie = a.categorie.map((c) => nomeCategoria(c, a.lingua)).join(" · ");
+  const evidenze = [...a.html.matchAll(/<(h2|h3|strong)[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2].replace(/<[^>]+>/g, " "));
+  const parole = new Set(normalizza([a.titolo, a.titoloSeo, a.descrizione, categorie, ...evidenze].join(" ")).split(" "));
+  return {
+    href: a.href,
+    titolo: a.titolo,
+    copertina: a.copertina ? file(a.copertina) : null,
+    categorie,
+    anno: new Date(a.data).getFullYear(),
+    testo: " " + [...parole].join(" ") + " " + normalizza(a.titolo) + " ",
+  };
+}
 
 export function metadati(lingua: Lingua): Metadata {
   const t = testi[lingua];
@@ -62,10 +79,8 @@ export default function Progetti({ lingua }: { lingua: Lingua }) {
 
       <section className="section !pt-8">
         <h2 className="titolo border-t-2 border-ink pt-5 text-3xl sm:text-4xl">{t.tutte}</h2>
-        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {articoli.map((a) => (
-            <ArticoloCard key={a.slug} articolo={a} />
-          ))}
+        <div id="cerca-guide" className="mt-8 scroll-mt-24">
+          <CercaGuide guide={articoli.map(perRicerca)} lingua={lingua} />
         </div>
       </section>
 
