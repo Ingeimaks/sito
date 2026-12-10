@@ -30,12 +30,17 @@ const testi = {
   },
 };
 
-// Per la ricerca bastano titolo, descrizione, argomenti, titoli interni e parole in grassetto
-// (tra cui i nomi dei file di codice): l'elenco resta leggero anche con molte guide.
+// La ricerca guarda tutto il testo della guida, i componenti di "Cosa serve" e i nomi dei file di codice.
+// Il codice vero e proprio resta fuori; ogni parola è tenuta una volta sola, così l'elenco resta leggero.
 function perRicerca(a: Articolo): Guida {
   const categorie = a.categorie.map((c) => nomeCategoria(c, a.lingua)).join(" · ");
-  const evidenze = [...a.html.matchAll(/<(h2|h3|strong)[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2].replace(/<[^>]+>/g, " "));
-  const parole = new Set(normalizza([a.titolo, a.titoloSeo, a.descrizione, categorie, ...evidenze].join(" ")).split(" "));
+  const testo = a.html.replace(/<pre>[\s\S]*?<\/pre>/g, " ").replace(/<[^>]+>/g, " ");
+  const serve = a.serve.map(([nome, nota]) => `${nome} ${nota}`).join(" ");
+  const parole = new Set(
+    normalizza([a.titolo, a.titoloSeo, a.descrizione, categorie, serve, testo].join(" "))
+      .split(" ")
+      .filter(Boolean),
+  );
   return {
     href: a.href,
     titolo: a.titolo,

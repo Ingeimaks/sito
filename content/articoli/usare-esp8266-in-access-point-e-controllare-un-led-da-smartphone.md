@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:13:32"
 categorie: ["progetti-esp8266"]
 descrizione: "Scopri come utilizzare ESP8266 in modalità Access Point e controllare un Led direttamente dal tuo smartphone grazie a questo tutorial ..."
 copertina: "/wp-content/uploads/2023/03/webserver_esp8266_AP.png"
+serve: [["Scheda ESP8266","per esempio NodeMCU o WeMos D1 mini: si usa il LED già sulla scheda"],["Cavo micro USB",""],["Smartphone","si collega alla rete creata dalla ESP"],["Arduino IDE","con il supporto per le schede ESP8266 installato"]]
 ---
 
 Ciao a tutti maker, oggi realizziamo un **web server** con ESP8266 in modalità AP, utilizzeremo IDE di Arduino per programmare ESP.

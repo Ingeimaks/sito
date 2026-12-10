@@ -6,6 +6,7 @@ aggiornato: "2023-03-20T12:16:27"
 categorie: ["progetti-arduino"]
 descrizione: "In questo tutorial passo-passo, imparerai come creare una mini CNC utilizzando Arduino Uno. Realizza il tuo progetto in pochi semplici ..."
 copertina: "/wp-content/uploads/2023/03/tutorial-mini-cnc-arduino-italia.png"
+serve: [["Arduino Uno",""],["2 unità DVD da recuperare","se ne usano i motori passo-passo con le slitte"],["2 driver L293D","asse X sui pin 8–11, asse Y sui pin 2–5"],["Servomotore","alza e abbassa la penna, sul pin 6"],["Breadboard e cavetti",""],["Pronterface e Inkscape","sul computer"]]
 ---
 
 Ciao a tutti, in questo articolo andremo a realizzare un progetto con Arduino. Nello specifico realizzeremo una Mini Cnc.

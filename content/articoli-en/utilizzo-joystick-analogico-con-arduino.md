@@ -3,6 +3,7 @@ titolo: "Guide to using an analog joystick with Arduino: projects and applicatio
 titoloSeo: "Guide to using an analog joystick with Arduino Uno"
 slug: "analog-joystick-arduino-guide"
 descrizione: "How to use an analog joystick with Arduino Uno. A complete guide with practical examples, sample code, wiring diagram and video tutorial."
+serve: [["Arduino Uno",""],["Analog joystick module","X axis on A0, Y axis on A1, button on pin 2"],["5 jumper wires","5V, GND and the three signals"]]
 ---
 
 **Arduino** is an open-source prototyping platform that offers **many possibilities for electronic design**, making it possible to build **control devices of all kinds**. One of the most widely used **sensors** is the **analog joystick**, which can provide a variety of information depending on the kind of **project it's used in.**

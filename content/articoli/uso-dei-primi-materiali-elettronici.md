@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:58:15"
 categorie: ["progetti-arduino"]
 descrizione: "Come utilizzare i primi materiali elettronici con Arduino Uno in questo tutorial passo-passo. Impara a utilizzare LED, resistenze e sensori"
 copertina: "/wp-content/uploads/2023/03/tutorial-arduino-3.png"
+serve: [["Arduino Uno",""],["LED",""],["Resistenza da 220 Ω",""],["Breadboard",""],["Cavetti maschio-maschio",""],["Cavo USB",""]]
 ---
 
 Ciao a tutti, accendere un LED con Arduino è uno dei primi progetti che molti appassionati di elettronica e programmazione sperimentano. In questo articolo, spiegheremo come fare per accendere un LED utilizzando Arduino Uno.

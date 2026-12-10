@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T19:18:09"
 categorie: ["progetti-arduino"]
 descrizione: "Misura la tua frequenza cardiaca con Arduino XD-58C! Scopri come realizzare un sistema di monitoraggio personalizzato con questa guida ..."
 copertina: "/wp-content/uploads/2023/03/copertina_sensore_cuore.png"
+serve: [["Arduino Uno",""],["Sensore di battito XD-58C","segnale sul pin A0"],["3 cavetti","GND, 5V e A0"],["LED","facoltativo, sul pin 13"],["Computer con Processing","per vedere il grafico del battito"]]
 ---
 
 Ciao a tutti, in questo nuovo articolo andremo a realizzare un progetto con Arduino utilizzando il sensore XD-58C. Questo sensore non fa altro che misurare la frequenza cardiaca e quindi è adatto in tutti i progetti che richiedono dati sulla frequenza cardiaca.

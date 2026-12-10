@@ -3,6 +3,7 @@ titolo: "Rotary encoders vs potentiometers: let's clear things up"
 titoloSeo: "Difference between rotary encoders and potentiometers"
 slug: "rotary-encoders-vs-potentiometers"
 descrizione: "What a rotary encoder is, how it works and how it differs from a potentiometer, with the wiring diagram to connect it to Arduino."
+serve: [["Arduino Uno",""],["Rotary encoder","output A on pin 2, output B on pin 3"],["Potentiometer","for the comparison"],["Jumper wires",""]]
 ---
 
 Hi everyone, makers, today we'll see what a **rotary encoder** is and how it differs from a **potentiometer**.

@@ -3,6 +3,7 @@ titolo: "How a 28BYJ-48 stepper motor works with the ULN2003 driver"
 titoloSeo: "How to use the 28BYJ-48 stepper motor with the ULN2003"
 slug: "28byj-48-stepper-motor-uln2003-driver"
 descrizione: "Find out how the 28BYJ-48 stepper motor works together with the ULN2003 driver and learn how to control its movement precisely with Arduino."
+serve: [["Arduino Uno",""],["28BYJ-48 stepper motor","5 V version"],["ULN2003 driver board","IN1–IN4 on pins 8, 9, 10 and 11"],["Jumper wires",""]]
 ---
 
 Hi Makers, today we'll see how to control a **28BYJ-48 stepper motor** with the **ULN2003 driver board and Arduino**.

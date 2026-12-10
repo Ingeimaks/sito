@@ -3,6 +3,7 @@ titolo: "How to upload your first program to Arduino"
 titoloSeo: "How to upload your first program to Arduino"
 slug: "upload-first-program-arduino"
 descrizione: "In this tutorial I'll show you how to upload your first program to Arduino, with detailed instructions and a practical Blink example."
+serve: [["Arduino Uno",""],["USB cable","the one that fits the board"],["Arduino IDE","on your computer, to upload the sketch"]]
 ---
 
 Hi everyone, I'm an electronics enthusiast and I decided to write this article to help anyone who is just getting started with Arduino upload their first program.

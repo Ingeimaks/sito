@@ -3,6 +3,7 @@ titolo: "Using the ESP8266 as an access point and controlling an LED from a smar
 titoloSeo: "ESP8266 access point mode: control an LED from your phone"
 slug: "esp8266-access-point-control-led"
 descrizione: "Find out how to use the ESP8266 in access point mode and control an LED straight from your smartphone with this Arduino IDE web server tutorial."
+serve: [["ESP8266 board","for example a NodeMCU or WeMos D1 mini: it uses the LED already on the board"],["Micro USB cable",""],["Smartphone","it joins the network created by the ESP"],["Arduino IDE","with ESP8266 board support installed"]]
 ---
 
 Hi makers, today we're building a **web server** with the ESP8266 in AP mode, and we'll use the Arduino IDE to program the ESP.

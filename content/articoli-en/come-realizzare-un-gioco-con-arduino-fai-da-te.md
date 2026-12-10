@@ -3,6 +3,7 @@ titolo: "How to make a DIY game with Arduino"
 titoloSeo: "How to make a DIY Arduino buzz wire game"
 slug: "diy-arduino-buzz-wire-game"
 descrizione: "Make a fun DIY game with Arduino Nano using a buzz wire. Follow the tutorial to find out how to create your own custom game."
+serve: [["Arduino Nano",""],["16×2 LCD display","on pins 7, 6, 5, 4, 3 and 2"],["Aluminium wire","for the track and the wand"],["Push button","on pin 10"],["Piezo","the buzzer"],["2 LEDs",""],["220 Ω and 10 kΩ resistors",""],["Breadboard and jumper wires","male-male and male-female"],["Pliers","to bend the wire"]]
 ---
 
 Hi everyone, today we're making the game called **Buzz wire with score counter** with Arduino NANO
@@ -22,6 +23,34 @@ You can download the structure and the STL files [HERE](https://bit.ly/2HNceZ2).
 - LCD;
 - Button;
 - 220 Ohm – 10K resistors;
+
+## How the game works
+
+The aluminium wire track and the wand with the loop form a switch: when the loop touches the wire the circuit closes and Arduino reads it on **pin 9**. The button on **pin 10** starts the game and signals that you reached the end of the track.
+
+The sketch follows these steps:
+
+1. at power-on the display shows "START GAME !" and then "PREMI IL BOTTONE PER INIZIARE" (press the button to start);
+2. once the button is pressed the game starts and the error count appears on the second row;
+3. every time the loop touches the wire the count goes up by one, then the game waits a second: this way a single touch is not counted several times;
+4. at the **third error** "GAME OVER !" appears;
+5. if you press the button before the third error, "HAI VINTO !" (you won) appears and the count starts again from zero.
+
+## Wiring
+
+| Part | Arduino Nano pin |
+| --- | --- |
+| LCD display (RS, E, D4, D5, D6, D7) | 7, 6, 5, 4, 3, 2 |
+| Wand with loop | 9 |
+| Push button | 10 |
+
+The wand and the button are read as plain inputs: the **10 kΩ** resistors go between each pin and GND, so the value stays at zero when there is no contact. Without them the game counts random errors.
+
+## Building tips
+
+- Bend the wire with the pliers without making the curves too tight, otherwise it is impossible to get through.
+- The loop on the wand should be only slightly wider than the wire: the tighter it is, the harder the game.
+- Insulate the start and the end of the track with tape, where the wand rests.
 
 ## Code and downloads
 

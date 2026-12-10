@@ -6,6 +6,7 @@ aggiornato: "2023-03-12T19:43:14"
 categorie: ["progetti-esp32"]
 descrizione: "Impara a utilizzare la connessione Bluetooth Classic dell'ESP32 con Arduino IDE: una guida completa con esempi pratici ..."
 copertina: "/wp-content/uploads/2023/03/esp32-blueooth-comunicazione-seriale-android-ide-arduino.png"
+serve: [["Scheda ESP32","il modello classico: le varianti S2, S3 e C3 non hanno il Bluetooth Classic"],["Cavo micro USB",""],["Smartphone Android","con l'app Serial Bluetooth Terminal"],["Arduino IDE","con il supporto per le schede ESP32 installato"]]
 ---
 
 Ciao a tutti in questo nuovo articolo parleremo del **Bluetooth** integrato del ESP32.
@@ -22,6 +23,27 @@ Ciao a tutti in questo nuovo articolo parleremo del **Bluetooth** integrato del 
 - [ESP32 Forum](https://www.esp32.com/)
 - [ESP32 Datasheet](https://cdn-shop.adafruit.com/product-files/3269/esp32_datasheet_en_0.pdf)
 - [Serial Bluetooth Terminal – ANDROID](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal&hl=en)
+
+## Come provarlo, passo per passo
+
+1. Carica lo sketch sulla ESP32. Sul monitor seriale, a **115200 baud**, compare la scritta "The device started, now you can pair it with bluetooth!".
+2. Sul telefono apri le impostazioni Bluetooth e associa il dispositivo chiamato **ESP32**.
+3. Apri l'app **Serial Bluetooth Terminal**, vai su *Devices*, scegli ESP32 e premi il simbolo della connessione.
+4. Scrivi `led_on` e invia: il LED della scheda si accende. Con `led_off` si spegne.
+
+Tutto quello che invii dal telefono compare anche sul monitor seriale del computer.
+
+## Come funziona il codice
+
+- `SerialBT.begin("ESP32")` accende il Bluetooth e decide il nome con cui la scheda si fa vedere. Puoi cambiarlo con quello che vuoi.
+- `SerialBT.available()` e `SerialBT.read()` funzionano come quelli della seriale normale: leggono un carattere alla volta.
+- I caratteri vengono accodati nella variabile `message` finché arriva il ritorno a capo, che la svuota. Se nel frattempo il messaggio è uguale a `led_on` o `led_off`, il LED cambia stato.
+
+## Cose da sapere
+
+- **Solo Android.** Gli iPhone non supportano il profilo seriale del Bluetooth Classic: con iOS serve il Bluetooth Low Energy, che si programma in un altro modo.
+- **Il LED.** Lo sketch usa `LED_BUILTIN`, il LED saldato sulla scheda. Su alcune ESP32 quella parola non è definita e la compilazione si ferma: in quel caso sostituiscila con il numero del pin, spesso il `2`.
+- **Caricamento.** Se il caricamento non parte, tieni premuto il pulsante *BOOT* della scheda quando l'IDE scrive "Connecting…".
 
 ## Codice
 

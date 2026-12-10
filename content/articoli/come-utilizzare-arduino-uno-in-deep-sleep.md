@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:24:41"
 categorie: ["progetti-arduino"]
 descrizione: "Come utilizzare al meglio la modalità Deep Sleep di Arduino Uno per ridurre il consumo energetico del microcontrollore. Leggi ..."
 copertina: "/wp-content/uploads/2023/03/arduino_deep_sleep.png"
+serve: [["Arduino Uno","vanno bene anche Nano e Pro Mini, stesso microcontrollore"],["Pulsante","su un pin di interrupt esterno, per il risveglio"],["Breadboard e cavetti",""]]
 ---
 
 Ciao a tutti Maker, oggi vediamo come si utilizza Arduino uno in **Deep Sleep.**

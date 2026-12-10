@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:51:22"
 categorie: ["progetti-arduino"]
 descrizione: "Come utilizzare un joystick analogico con Arduino Uno. Guida completa con esempi pratici e video Tutorial"
 copertina: "/wp-content/uploads/2023/03/joystick-arduino.png"
+serve: [["Arduino Uno",""],["Modulo joystick analogico","asse X su A0, asse Y su A1, pulsante sul pin 2"],["5 cavetti","5V, GND e i tre segnali"]]
 ---
 
 **Arduino** è una piattaforma di prototipazione open source che offre **molte possibilità di progettazione** elettronica, grazie alla quale è possibile realizzare **dispositivi di controllo di vario tipo**. Uno dei **sensori** più utilizzati è il **joystick analogico**, in grado di fornire una varietà di informazioni a seconda del tipo di **progetto in cui viene utilizzato.**

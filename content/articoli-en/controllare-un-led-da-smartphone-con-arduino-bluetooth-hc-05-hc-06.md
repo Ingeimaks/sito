@@ -3,6 +3,7 @@ titolo: "Controlling an LED from a smartphone with Arduino and Bluetooth HC-05 /
 titoloSeo: "Control an LED with Arduino Bluetooth HC-05 and HC-06"
 slug: "arduino-bluetooth-hc-05-hc-06-led"
 descrizione: "A guide to using Arduino and the HC-05 and HC-06 Bluetooth modules to control an LED from a smartphone: projects and applications."
+serve: [["Arduino Uno",""],["HC-06 Bluetooth module","an HC-05 also works"],["LED",""],["220 Ω resistor",""],["Android phone or tablet","with the app made in MIT App Inventor"],["Breadboard and jumper wires",""]]
 ---
 
 Hi everyone, in this article we're going to set up a connection between **Arduino and an Android smartphone** using Bluetooth **(Hc-05, Hc-06)**, and we'll also build an app with **MITAppInventor2**.

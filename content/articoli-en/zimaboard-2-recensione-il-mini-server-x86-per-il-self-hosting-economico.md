@@ -161,3 +161,5 @@ If after reading this article you want to try it too, I have a **discount code**
 * * *
 
 **Disclosure:** This article contains affiliate links and a discount code provided by IceWhale. The price doesn't change for you, but if you decide to buy through these links you support my work on the blog and channels. The opinions expressed are my own and based on my direct experience with the product.
+
+@[youtube](mpZgaeHbox0)

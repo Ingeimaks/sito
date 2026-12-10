@@ -3,6 +3,7 @@ titolo: "Arduino Christmas project"
 titoloSeo: "Arduino Christmas project"
 slug: "arduino-christmas-project"
 descrizione: "Christmas is one of the most eagerly awaited holidays of the year, and it brings plenty of ideas for DIY gifts and decorations with Arduino UNO."
+serve: [["Arduino Uno",""],["4 LEDs in different colours","on pins 5, 6, 7 and 8"],["4 × 220 Ω resistors","one for each LED, recommended"],["Potentiometer","to choose the song, on an analog input"],["Push button","to confirm, on pin 3"],["Speaker","on pin 4"],["Breadboard and jumper wires",""]]
 ---
 
 Hi everyone, **Christmas** is one of the most eagerly awaited holidays of the year, and it brings plenty of ideas for DIY gifts and decorations. If you're a tech enthusiast and want to make your home even more festive, you could use **Arduino** to create **custom light decorations.**

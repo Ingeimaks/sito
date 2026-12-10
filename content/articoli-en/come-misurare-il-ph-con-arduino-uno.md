@@ -3,6 +3,7 @@ titolo: "How to measure pH with Arduino Uno"
 titoloSeo: "How to measure pH with Arduino UNO: calibration guide"
 slug: "measure-ph-arduino-uno"
 descrizione: "Learn how to measure pH using an analog pH sensor and Arduino UNO. This tutorial will guide you through the process step by step."
+serve: [["Arduino Uno",""],["pH probe with BNC connector",""],["Interface module for the probe","analog output on pin A0"],["Buffer solutions","pH 7 and pH 4, for calibration"],["Distilled water","to rinse the probe between measurements"],["Jumper wires",""]]
 ---
 
 > Hi everyone, Makers, today we'll see how to use **a pH probe** with Arduino UNO.
@@ -36,6 +37,28 @@ descrizione: "Learn how to measure pH using an analog pH sensor and Arduino UNO.
 - The electrode plug must be kept clean and dry.
 - The electrode reference **solution** is the **3NKCL** solution.
 - The electrode must not be **left immersed in hydrochloric acid solution for a long time.**
+
+## How the code works
+
+The probe alone produces a tiny voltage: the module turns it into a signal that Arduino reads on pin **A0**. The sketch does four things:
+
+1. it reads **10 values** in a row, one every 10 milliseconds;
+2. it sorts them from smallest to largest;
+3. it drops the two lowest and the two highest and takes the **average of the 6 in the middle**, so a single glitch does not spoil the measurement;
+4. it turns the average into a voltage (`× 5.0 / 1024`) and the voltage into pH by multiplying it by **4.5**.
+
+The result appears on the serial monitor at 9600 baud, about once a second.
+
+## Calibration
+
+The number `4.5` in the code is not the same for everyone: it depends on the module and on the individual probe. That is why you need to calibrate.
+
+1. Rinse the probe with distilled water and dab it dry, without rubbing.
+2. Dip it in the **pH 7** buffer solution and wait about a minute for the reading to settle.
+3. If the value is not 7, adjust the coefficient in the code (or the trimmer on the module, if there is one) until it is.
+4. Rinse again and repeat with the **pH 4** solution to check that the reading is right there too.
+
+Keep the response time in mind: after moving the probe from one liquid to another, always wait before reading.
 
 ## Code
 

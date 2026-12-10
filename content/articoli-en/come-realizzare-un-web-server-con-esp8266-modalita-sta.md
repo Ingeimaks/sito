@@ -3,6 +3,7 @@ titolo: "How to build a web server with the ESP8266 in STA mode"
 titoloSeo: "How to build a web server with ESP8266 in STA mode"
 slug: "esp8266-web-server-sta-mode"
 descrizione: "How to create a web server with the ESP8266 in STA mode and control your devices remotely, explained in this detailed tutorial."
+serve: [["ESP8266 board","for example a NodeMCU or WeMos D1 mini"],["Micro USB cable",""],["2.4 GHz Wi-Fi network","with its name and password at hand"],["Arduino IDE","with ESP8266 board support installed"]]
 ---
 
 Hi everyone, makers, today we're building a **web server** with the ESP8266 in STA mode, and we'll use the Arduino IDE to program the ESP.

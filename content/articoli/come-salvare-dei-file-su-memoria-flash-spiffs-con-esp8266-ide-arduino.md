@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:11:40"
 categorie: ["progetti-esp8266"]
 descrizione: "Come scaricare i file nel filesystem ESP8266 usando un plugin per Arduino IDE.SPIFFS ti consente di accedere alla memoria del chip ..."
 copertina: "/wp-content/uploads/2023/03/esp8266_spiffs.png"
+serve: [["Scheda ESP8266","per esempio NodeMCU o WeMos D1 mini"],["Cavo micro USB",""],["Arduino IDE","con il supporto per le schede ESP8266 installato"],["Plugin ESP8266 filesystem uploader","da copiare nella cartella Strumenti dell'IDE"]]
 ---
 
 Ciao a tutti **Maker**,oggi vediamo come scaricare i file nel **filesystem ESP8266** usando un plugin per **Arduino IDE**.

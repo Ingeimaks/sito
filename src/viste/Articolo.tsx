@@ -22,6 +22,9 @@ const testi = {
     utileTesto: "Sul canale trovi il video completo e i progetti più recenti.",
     iscriviti: "Iscriviti al canale",
     altri: "Altri progetti",
+    serve: "Cosa serve",
+    componente: "Componente",
+    note: "Note",
   },
   en: {
     percorso: "Breadcrumb",
@@ -34,6 +37,9 @@ const testi = {
     utileTesto: "The channel has the full video and the most recent projects (in Italian).",
     iscriviti: "Subscribe to the channel",
     altri: "More projects",
+    serve: "What you need",
+    componente: "Part",
+    note: "Notes",
   },
 };
 
@@ -157,6 +163,30 @@ export default function Articolo({ lingua, slug }: { lingua: Lingua; slug: strin
                 </>
               )}
             </p>
+          )}
+
+          {a.serve.length > 0 && (
+            <section aria-labelledby="cosa-serve" className="mb-10 border-[1.5px] border-ink bg-card px-5 pb-2 pt-5">
+              <h2 id="cosa-serve" className="font-mono text-xs font-medium uppercase tracking-[0.16em] text-accent">
+                {t.serve}
+              </h2>
+              <table className="tabella-dati mt-4 text-[0.9375rem]">
+                <thead>
+                  <tr>
+                    <th scope="col">{t.componente}</th>
+                    <th scope="col">{t.note}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {a.serve.map(([nome, nota]) => (
+                    <tr key={nome}>
+                      <td className="w-[45%] font-semibold">{nome}</td>
+                      <td className="text-muted-foreground">{nota}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </section>
           )}
 
           <div className="prosa" dangerouslySetInnerHTML={{ __html: a.html }} />

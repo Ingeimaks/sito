@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:29:56"
 categorie: ["progetti-arduino"]
 descrizione: "Che cos'è un encoder rotativo, come funziona e in cosa è diverso da un potenziometro, con lo schema per collegarlo ad Arduino."
 copertina: "/wp-content/uploads/2023/03/Copertina_Encoder_potenziometro.png"
+serve: [["Arduino Uno",""],["Encoder rotativo","uscita A sul pin 2, uscita B sul pin 3"],["Potenziometro","per fare il confronto"],["Cavetti",""]]
 ---
 
 Ciao a tutti maker, oggi vediamo che cos’è un **encoder rotativo** e vedremo anche la differenza con un **potenziometro**.

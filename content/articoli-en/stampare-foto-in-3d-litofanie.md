@@ -3,6 +3,7 @@ titolo: "How to make lithophanes: 3D print your photos – complete guide"
 titoloSeo: "How to make lithophanes: 3D print your photos"
 slug: "how-to-make-3d-printed-lithophanes"
 descrizione: "Turn your photos into 3D prints with lithophanes! Find out how to 3D print these unusual backlit sculptures with our detailed guide."
+serve: [["3D printer",""],["White PLA filament",""],["A photograph","ideally with good contrast"],["Slicing software","Cura or Simplify3D"],["Hairspray","on the print bed"],["A light","to place behind the finished lithophane"]]
 ---
 
 In this article we'll see **how to turn a photograph into a lithophane** with a 3D printer.

@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:21:54"
 categorie: ["progetti-esp8266"]
 descrizione: "Ottimizza l'efficienza energetica del tuo progetto IoT con ESP8266 in modalità Deep Sleep. Scopri come leggendo la nostra guida."
 copertina: "/wp-content/uploads/2023/03/Copertina_ESP8266_deep_sleep.png"
+serve: [["Scheda ESP8266","per esempio NodeMCU"],["Un cavetto","tra RST e D0 (GPIO 16), per il risveglio a tempo"],["Pulsante","tra RST e GND, per il risveglio esterno"],["Cavo micro USB",""]]
 ---
 
 Ciao a tutti Maker, oggi vediamo come si utilizza un **ESP8266**

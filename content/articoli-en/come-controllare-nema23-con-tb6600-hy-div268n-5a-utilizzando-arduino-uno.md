@@ -3,6 +3,7 @@ titolo: "How to control a Nema23 with the TB6600 HY-DIV268N-5A using Arduino Uno
 titoloSeo: "Control a Nema23 with TB6600 HY-DIV268N-5A and Arduino"
 slug: "nema23-tb6600-hy-div268n-5a-arduino"
 descrizione: "Control a Nema23 stepper motor using the TB6600 HY-DIV268N-5A driver with Arduino. Detailed step-by-step guide with wiring diagram."
+serve: [["Arduino Uno",""],["TB6600 HY-DIV268N-5A driver","DIR on pin 3, STEP on pin 4, EN on pin 5"],["NEMA 23 stepper motor","2-phase bipolar"],["DC power supply","12 to 42 V, sized for the motor current"],["Jumper wires",""]]
 ---
 
 Hi everyone, today we'll see how to control a **Nema23** with the **TB6600 HY-DIV268N-5A** driver using our beloved **Arduino Uno**.

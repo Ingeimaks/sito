@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:57:50"
 categorie: ["progetti-arduino"]
 descrizione: "Ciao a tutti Pronterface è un software open-source che consente di controllare e gestire una stampante 3D attraverso un'interfaccia grafica."
 copertina: "/wp-content/uploads/2023/03/pronterface-arduino.png"
+serve: [["Arduino Uno","o una scheda simile"],["Modulo driver per motori passo-passo","per esempio A4988 o DRV8825"],["Uno o più motori passo-passo",""],["Alimentazione","per la scheda e per il driver"],["Computer con Pronterface",""]]
 ---
 
 Ciao a tutti **Pronterface** è un **software open-source** che consente di controllare e gestire una stampante 3D attraverso un’interfaccia grafica. Tuttavia, **Pronterface** può anche essere utilizzato per controllare motori passo-passo collegati a una **scheda Arduino**, ad esempio per realizzare **un robot o un dispositivo di controllo del movimento.**

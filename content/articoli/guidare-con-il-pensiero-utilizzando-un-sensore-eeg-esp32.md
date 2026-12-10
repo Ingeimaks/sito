@@ -6,6 +6,7 @@ aggiornato: "2023-09-20T10:51:54"
 categorie: ["progetti-esp32"]
 descrizione: "In questo articolo, vi racconterò com'è possibile guidare la vostra auto utilizzando il pensiero, utilizzando un ESP32 e un sensore EEG proveniente dal gioco \"MIND Flex\""
 copertina: "/wp-content/uploads/2023/09/Guidare-con-il-cervello.png"
+serve: [["2 schede ESP32","una sul sensore, una sull'auto: comunicano con ESP-NOW"],["Sensore EEG","recuperato dal gioco Mind Flex"],["Attuatore lineare","spinge il pedale"],["Struttura stampata in 3D","file STL su Patreon"]]
 ---
 
 Ciao a tutti, sono entusiasta di condividere con voi il mio **ultimo progetto**, presentato nel mio video su YouTube dal titolo “**GUIDARE UN’AUTO CON IL POTERE DEL PENSIERO utilizzando ESP32 e un sensore per onde cerebrali**“. In questo articolo, vi racconterò come ho realizzato questo incredibile esperimento, dall’inizio alla fine, **utilizzando un ESP32 e un sensore EEG proveniente dal gioco “MIND Flex”**.

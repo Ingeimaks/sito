@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:58:37"
 categorie: ["progetti-arduino"]
 descrizione: "In questo articolo, ti guideremo attraverso i primi passi della programmazione di Arduino Uno, con esempi pratici e istruzioni dettagliate ..."
 copertina: "/wp-content/uploads/2023/03/tutorial-arduino-2.png"
+serve: [["Arduino Uno",""],["Cavo USB",""],["Arduino IDE","sul computer, per caricare lo sketch"]]
 ---
 
 Ciao a tutti, programmare Arduino può sembrare un’impresa difficile, ma in realtà è abbastanza semplice una volta che si capiscono i concetti base. In questo articolo, vi spiegherò come programmare Arduino passo dopo passo.

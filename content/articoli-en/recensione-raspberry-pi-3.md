@@ -20,4 +20,25 @@ It really is a great product, and it keeps getting better. It's a pity it isn't 
 - Ports: microSD, HDMI 1.4 CEC, 3.5 mm jack, 4× USB 2.0 (SMSC LAN9514);
 - Interfaces: CSI, DSI, 40-pin GPIO header;
 
+## What is new compared to the Raspberry Pi 2
+
+The Raspberry Pi 3 Model B came out in February 2016 and was the first in the series with **built-in Wi-Fi and Bluetooth**: no more USB dongles, and the four ports stay free. It is also the first with a **64-bit** processor.
+
+Size, 40-pin GPIO header and port layout stayed the same, so cases and add-on boards for the previous model still fit.
+
+## Power
+
+It is powered from the 5 V micro USB port. For this model a **2.5 A** power supply is recommended: with a weaker one, especially with USB devices attached, the lightning bolt symbol shows up on screen and the system slows down or reboots.
+
+## What it is good for
+
+- learning Linux and programming, the purpose it was made for;
+- electronics projects with the GPIO header: sensors, relays, displays;
+- a small home server, for example for files or home automation;
+- a media centre and a retro gaming console.
+
+## And the later models
+
+RAM, the main limit in this review, is exactly what changed afterwards: the **Raspberry Pi 4** (2019) arrived with far more memory, up to 8 GB, and the **Raspberry Pi 5** (2023) is faster still. The Pi 3 remains a good choice for projects that do not need much memory, and it draws less power than its bigger siblings.
+
 @[youtube](g9PcEixegHc)

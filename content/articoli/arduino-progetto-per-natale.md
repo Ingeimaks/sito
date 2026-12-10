@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:56:33"
 categorie: ["progetti-arduino"]
 descrizione: "il Natale è una delle festività più attese dell'anno, e con essa arrivano tante idee per creare regali e decorazioni fai da te con Arduino UNO"
 copertina: "/wp-content/uploads/2023/03/arduino-natale.jpg"
+serve: [["Arduino Uno",""],["4 LED di colori diversi","sui pin 5, 6, 7 e 8"],["4 resistenze da 220 Ω","una per ogni LED, consigliate"],["Potenziometro","per scegliere la canzone, su un ingresso analogico"],["Pulsante","per confermare, sul pin 3"],["Cassa o altoparlante","sul pin 4"],["Breadboard e cavetti",""]]
 ---
 
 Ciao a tutti il **Natale** è una delle festività più attese dell’anno, e con essa arrivano tante idee per creare regali e decorazioni fai da te. Se sei un appassionato di tecnologia e vuoi rendere la tua casa ancora più festosa, potresti utilizzare **Arduino** per creare delle **decorazioni luminose personalizzate.**

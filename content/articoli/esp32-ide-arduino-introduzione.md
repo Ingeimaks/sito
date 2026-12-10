@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:10:27"
 categorie: ["progetti-esp32"]
 descrizione: "Come utilizzare l'ESP32 con l'IDE di Arduino per creare progetti IoT avanzati con WiFi, Bluetooth e molto altro. Guida introduttiva completa."
 copertina: "/wp-content/uploads/2019/08/copertina-esp32-ide-arduino-introduzione.png"
+serve: [["Scheda ESP32",""],["Cavo micro USB","che porti anche i dati, non solo la ricarica"],["Arduino IDE","con il supporto per le schede ESP32 installato"]]
 ---
 
 ESP32 il nuovo chip ideato per i progetti IOT dei MAKER.

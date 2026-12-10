@@ -3,6 +3,7 @@ titolo: "Getting started with ESP32 and Arduino IDE: everything you need to know
 titoloSeo: "Getting started with ESP32 and Arduino IDE: complete guide"
 slug: "esp32-arduino-ide-getting-started"
 descrizione: "How to use the ESP32 with the Arduino IDE to build advanced IoT projects with WiFi, Bluetooth and much more. A complete getting-started guide."
+serve: [["ESP32 board",""],["Micro USB cable","one that carries data, not charge-only"],["Arduino IDE","with ESP32 board support installed"]]
 ---
 
 ESP32, the new chip designed for makers' IoT projects.

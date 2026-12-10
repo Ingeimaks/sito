@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T17:19:12"
 categorie: ["progetti-stampa-3d"]
 descrizione: "Come assemblare una stampante 3D con questa guida dettagliata. Impara i passi essenziali per costruire la tua stampante 3D"
 copertina: "/wp-content/uploads/2019/12/assemblaggio-elettronica-stampante-3d-diy.png"
+serve: [["Scheda RUMBA","con il firmware Marlin già caricato"],["Driver per motori passo-passo","A4988 oppure DRV8825"],["Alimentatore","da 12 a 35 V"],["Display LCD RepRap","attenzione ai connettori da invertire"],["Multimetro","per regolare la VREF dei driver"]]
 ---
 
 Ciao a tutti! Sto iniziando a pubblicare una serie di articoli sulla costruzione di una stampante 3D fai da te. Negli articoli parlerò della costruzione di una stampante, partendo dalla realizzazione della struttura, assemblaggio, programmazione, costo …

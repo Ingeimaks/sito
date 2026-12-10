@@ -3,6 +3,7 @@ titolo: "Using your first electronic components with Arduino Uno"
 titoloSeo: "Using your first electronic components with Arduino Uno"
 slug: "first-electronic-components-arduino-uno"
 descrizione: "How to use your first electronic components with Arduino Uno in this step-by-step tutorial. Learn to use LEDs, resistors and sensors."
+serve: [["Arduino Uno",""],["LED",""],["220 Ω resistor",""],["Breadboard",""],["Male-male jumper wires",""],["USB cable",""]]
 ---
 
 Hi everyone, lighting up an LED with Arduino is one of the first projects many electronics and programming enthusiasts try. In this article, we'll explain how to light up an LED using Arduino Uno.

@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:59:06"
 categorie: ["progetti-arduino"]
 descrizione: "In questo tutorial, ti mostreremo come caricare il tuo primo programma su Arduino, con istruzioni dettagliate e esempi pratici."
 copertina: "/wp-content/uploads/2016/10/tutorial-arduino-1.png"
+serve: [["Arduino Uno",""],["Cavo USB","quello della scheda"],["Arduino IDE","sul computer, per caricare lo sketch"]]
 ---
 
 Ciao a tutti, sono appassionato di elettronica e ho deciso di scrivere questo articolo per aiutare chi è alle prime armi con Arduino a caricare il primo programma.

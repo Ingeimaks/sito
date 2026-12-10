@@ -26,6 +26,7 @@ export type Articolo = {
   html: string;
   minuti: number;
   video: string[]; // id dei video YouTube incorporati
+  serve: [string, string][]; // "Cosa serve": componente e nota
 };
 
 const cartelle: Record<Lingua, string> = {
@@ -155,6 +156,7 @@ function carica(): Record<Lingua, Articolo[]> {
       titoloSeo: String(s.it.dati.titoloSeo ?? s.it.dati.titolo),
       descrizione: String(s.it.dati.descrizione ?? ""),
       html: inHtml(s.it.corpo, "it", interni.it),
+      serve: (s.it.dati.serve as [string, string][] | undefined) ?? [],
       minuti: Math.max(1, Math.round(s.it.corpo.split(/\s+/).length / 200)),
     });
 
@@ -169,6 +171,7 @@ function carica(): Record<Lingua, Articolo[]> {
         titoloSeo: String(s.en.dati.titoloSeo ?? s.en.dati.titolo),
         descrizione: String(s.en.dati.descrizione ?? ""),
         html: inHtml(s.en.corpo, "en", interni.en),
+        serve: (s.en.dati.serve as [string, string][] | undefined) ?? [],
         minuti: Math.max(1, Math.round(s.en.corpo.split(/\s+/).length / 200)),
       });
     }

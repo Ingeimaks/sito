@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:46:40"
 categorie: ["progetti-arduino"]
 descrizione: "Realizzazione di un inseguitore solare controllato da Arduino: scopri come costruire il tuo progetto fai-da-te per ottimizzare l'efficienza"
 copertina: "/wp-content/uploads/2023/03/inseguitore-solare-arduino-ita.png"
+serve: [["Arduino Uno",""],["4 fotoresistenze","sugli ingressi analogici da A0 ad A3"],["4 resistenze da 220 Ω",""],["2 servomotori","verticale sul pin 9, orizzontale sul pin 10"],["Pannello solare","piccolo"],["Breadboard e cavetti",""],["Struttura stampata in 3D","file STL nel link in fondo"]]
 ---
 
 Inseguitore Solare Arduino, un progetto rapido ed efficiente per la salvaguardia dell’ambiente.**Solar tracker non solo è facile da usare ma è anche poco costoso.**

@@ -3,6 +3,7 @@ titolo: "How to build a steering wheel joystick with Arduino Uno (UnoJoy library
 titoloSeo: "Build a steering wheel joystick with Arduino Uno and UnoJoy"
 slug: "arduino-uno-steering-wheel-joystick-unojoy"
 descrizione: "Detailed guide to building a steering wheel joystick with Arduino Uno using the UnoJoy library: the project and how to use it on Steam."
+serve: [["Arduino Uno","original, or a compatible with a reprogrammable USB chip"],["10 kΩ potentiometer","it is the steering, on pin A0"],["USB cable",""],["Windows PC","with UnoJoy, Atmel FLIP and x360ce"],["Steering wheel frame","from the AutoCAD file at the bottom of the article"]]
 ---
 
 Hi everyone, in this article we're going to build a project with Arduino. Specifically, we'll make a steering wheel that acts as a joystick.

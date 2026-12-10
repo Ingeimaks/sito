@@ -3,6 +3,7 @@ titolo: "How to use the ESP8266 in deep sleep to save power"
 titoloSeo: "How to use ESP8266 in deep sleep to save power"
 slug: "esp8266-deep-sleep-power-saving"
 descrizione: "Optimize the energy efficiency of your IoT project with the ESP8266 in Deep Sleep mode. Find out how by reading our guide."
+serve: [["ESP8266 board","for example a NodeMCU"],["One jumper wire","between RST and D0 (GPIO 16), for the timer wake-up"],["Push button","between RST and GND, for the external wake-up"],["Micro USB cable",""]]
 ---
 
 Hi everyone, Makers, today we'll see how to use an **ESP8266**

@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T17:29:22"
 categorie: ["progetti-stampa-3d"]
 descrizione: "Realizza le tue foto in 3D con le litofanie! Scopri come stampare in 3D queste particolari sculture luminose con la nostra guida dettagliata."
 copertina: "/wp-content/uploads/2019/04/stampare-foto-in-3d-litofanie.png"
+serve: [["Stampante 3D",""],["Filamento PLA bianco",""],["Una fotografia","meglio se con buon contrasto"],["Programma di slicing","Cura oppure Simplify3D"],["Lacca","sul piatto di stampa"],["Una luce","da mettere dietro la litofania finita"]]
 ---
 
 In questo articolo andremo a vedere **come trasformare una fotografia in una litofania** con una stampante 3D.

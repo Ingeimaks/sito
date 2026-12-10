@@ -3,6 +3,7 @@ titolo: "How to download Pronterface and use it on Windows"
 titoloSeo: "How to download Pronterface and use it on Windows"
 slug: "pronterface-download-and-use-windows"
 descrizione: "Pronterface is open-source software for controlling a 3D printer through a graphical interface. Here is how to use it with Arduino and stepper motors."
+serve: [["Arduino Uno","or a similar board"],["Stepper motor driver module","for example A4988 or DRV8825"],["One or more stepper motors",""],["Power supply","for the board and for the driver"],["Computer with Pronterface",""]]
 ---
 
 Hi everyone, **Pronterface** is **open-source software** that lets you control and manage a 3D printer through a graphical interface. However, **Pronterface** can also be used to control stepper motors connected to an **Arduino board**, for example to build **a robot or a motion control device.**

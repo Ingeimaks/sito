@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:17:08"
 categorie: ["progetti-esp8266"]
 descrizione: "Come creare un web server con ESP8266 in modalità STA e controllare i tuoi dispositivi da remoto con questo tutorial dettagliato."
 copertina: "/wp-content/uploads/2023/03/Copertina_webserver_esp8266_STA.png"
+serve: [["Scheda ESP8266","per esempio NodeMCU o WeMos D1 mini"],["Cavo micro USB",""],["Rete Wi-Fi a 2,4 GHz","con nome e password a portata di mano"],["Arduino IDE","con il supporto per le schede ESP8266 installato"]]
 ---
 
 Ciao a tutti maker, oggi realizziamo un **web server** con ESP8266 in modalità STA, utilizzeremo IDE di Arduino per programmare ESP.

@@ -3,6 +3,7 @@ titolo: "How to measure heart rate with Arduino and the XD-58C sensor"
 titoloSeo: "How to measure heart rate with Arduino and the XD-58C"
 slug: "measure-heart-rate-arduino-xd-58c"
 descrizione: "Measure your heart rate with Arduino and the XD-58C sensor. Find out how to build your own custom monitoring system with this guide."
+serve: [["Arduino Uno",""],["XD-58C pulse sensor","signal on pin A0"],["3 jumper wires","GND, 5V and A0"],["LED","optional, on pin 13"],["Computer with Processing","to see the heartbeat graph"]]
 ---
 
 Hi everyone, in this new article we're going to build an Arduino project using the XD-58C sensor. All this sensor does is measure heart rate, so it's a good fit for any project that needs heart rate data.

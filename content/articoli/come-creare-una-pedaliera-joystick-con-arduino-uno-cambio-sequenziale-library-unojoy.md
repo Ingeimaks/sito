@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:39:27"
 categorie: ["progetti-arduino"]
 descrizione: "Realizza una pedaliera joystick personalizzata con Arduino Uno grazie alla guida passo-passo di questo tutorial:"
 copertina: "/wp-content/uploads/2023/03/copertina-pedaliera-joystick-arduino-diy-fai-da-te.png"
+serve: [["Arduino Uno","originale o compatibile con il chip USB riprogrammabile"],["Potenziometri da 10 kΩ","uno per ogni pedale, sugli ingressi analogici"],["Pulsanti","per il cambio sequenziale, sugli ingressi digitali"],["Cavo USB",""],["PC con Windows","con UnoJoy, Atmel FLIP e x360ce"]]
 ---
 
 Ciao a tutti, in questo articolo andremo a realizzare e costruire una pedaliera e un cambio sequenziale con Arduino uno, rendendolo un joystick.

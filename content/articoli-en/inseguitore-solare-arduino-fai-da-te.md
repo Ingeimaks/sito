@@ -3,6 +3,7 @@ titolo: "How to build a DIY solar tracker with Arduino Uno"
 titoloSeo: "How to build a DIY solar tracker with Arduino Uno"
 slug: "diy-arduino-solar-tracker"
 descrizione: "Build a solar tracker controlled by Arduino: find out how to make your own DIY project and optimize the efficiency of a solar panel."
+serve: [["Arduino Uno",""],["4 photoresistors","on analog inputs A0 to A3"],["4 × 220 Ω resistors",""],["2 servo motors","vertical on pin 9, horizontal on pin 10"],["Solar panel","a small one"],["Breadboard and jumper wires",""],["3D-printed frame","STL files in the link at the bottom"]]
 ---
 
 An Arduino solar tracker: a quick, efficient project that helps protect the environment. **A solar tracker is not only easy to use, it's also inexpensive.**

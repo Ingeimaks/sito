@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:52:50"
 categorie: ["progetti-arduino"]
 descrizione: "Guida dettagliata alla creazione di un volante joystick con Arduino Uno utilizzando la libreria UnoJoy: progetti e applicazioni."
 copertina: "/wp-content/uploads/2023/03/copertina-joystick-arduino-volante.png"
+serve: [["Arduino Uno","originale o compatibile con il chip USB riprogrammabile"],["Potenziometro da 10 kΩ","è lo sterzo, sul pin A0"],["Cavo USB",""],["PC con Windows","con UnoJoy, Atmel FLIP e x360ce"],["Struttura del volante","dal file AutoCAD in fondo all'articolo"]]
 ---
 
 Ciao a tutti, in questo articolo andremo a realizzare un progetto con Arduino. Nello specifico realizzeremo un volante che simula un joystick.

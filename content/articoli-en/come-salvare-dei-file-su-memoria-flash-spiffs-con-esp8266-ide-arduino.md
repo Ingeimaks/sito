@@ -3,6 +3,7 @@ titolo: "How to save files to SPIFFS flash memory with ESP8266 and the Arduino I
 titoloSeo: "How to save files to SPIFFS flash memory with ESP8266"
 slug: "esp8266-spiffs-save-files-flash-memory"
 descrizione: "How to upload files to the ESP8266 filesystem using an Arduino IDE plugin. SPIFFS lets you access the chip's flash memory like a normal filesystem."
+serve: [["ESP8266 board","for example a NodeMCU or WeMos D1 mini"],["Micro USB cable",""],["Arduino IDE","with ESP8266 board support installed"],["ESP8266 filesystem uploader plugin","to copy into the IDE Tools folder"]]
 ---
 
 Hi everyone, **Makers**, today we'll see how to upload files to the **ESP8266 filesystem** using a plugin for the **Arduino IDE**.

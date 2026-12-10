@@ -3,6 +3,7 @@ titolo: "How to build a DIY bioethanol stove"
 titoloSeo: "How to build a DIY bioethanol stove"
 slug: "diy-bioethanol-stove-build"
 descrizione: "How to build a DIY bioethanol stove: a step-by-step tutorial with the materials you need, the assembly procedure and the DXF file to download."
+serve: [["Cut iron sheet","from the .DXF file at the bottom of the article"],["Ceramic sponge","it goes inside the burner tank"],["Bioethanol","96° denatured"]]
 ---
 
 Hi everyone, winter has finally arrived, and the cold with it. That's why I decided to build this DIY fan-assisted bioethanol stove. First of all, I'd like to clear up the difference between ethanol and bioethanol.

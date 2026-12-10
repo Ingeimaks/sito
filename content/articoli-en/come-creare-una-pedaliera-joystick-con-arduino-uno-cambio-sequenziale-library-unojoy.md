@@ -3,6 +3,7 @@ titolo: "How to build joystick pedals with Arduino Uno + sequential shifter (Uno
 titoloSeo: "How to build joystick pedals with Arduino Uno"
 slug: "arduino-uno-joystick-pedals-sequential-shifter"
 descrizione: "Build your own custom joystick pedals with Arduino Uno and the UnoJoy library by following the step-by-step guide in this tutorial."
+serve: [["Arduino Uno","original, or a compatible with a reprogrammable USB chip"],["10 kΩ potentiometers","one for each pedal, on the analog inputs"],["Push buttons","for the sequential shifter, on the digital inputs"],["USB cable",""],["Windows PC","with UnoJoy, Atmel FLIP and x360ce"]]
 ---
 
 Hi everyone, in this article we're going to design and build a set of pedals and a sequential shifter with Arduino Uno, turning it into a joystick.

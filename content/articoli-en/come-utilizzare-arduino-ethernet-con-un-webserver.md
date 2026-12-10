@@ -3,6 +3,7 @@ titolo: "How to use Arduino Ethernet with a web server"
 titoloSeo: "How to use Arduino Ethernet with a web server"
 slug: "arduino-ethernet-shield-web-server"
 descrizione: "Find out how to use the Ethernet Shield with Arduino Uno and connect your project to the internet. Connection speed up to 10/100 Mb."
+serve: [["Arduino Uno",""],["Ethernet Shield","it plugs on top of the Arduino"],["Ethernet cable","to your home router"],["LED with a 220 Ω resistor","on pin 7"],["USB cable","to upload the sketch and read the serial monitor"]]
 ---
 
 Hi everyone, Makers, today we'll explore how to use **the Ethernet Shield** with **Arduino Uno** in a detailed and professional way. **The Ethernet Shield** is a device that lets **Arduino** connect to the Internet easily, so it can send and receive data from anywhere in the world through **an Internet connection.**
@@ -22,6 +23,25 @@ If you're interested in using **the Ethernet Shield** for your next **IoT applic
 ## Wiring diagram
 
 ![Arduino Ethernet](/wp-content/uploads/2023/03/Arduino_ethernet-jpg.webp)
+
+## How the code works
+
+1. **MAC address.** The lines with `byte mac[]` give the board a network address. If you use two Arduinos with an Ethernet Shield on the same network, they must have two different MACs.
+2. **IP address.** `Ethernet.begin(mac)` asks the router for an address, so you do not have to type it by hand. The sketch prints it on the serial monitor (9600 baud) after the text "server is at".
+3. **The page.** Type that address in the browser of a computer or phone connected to the same network: the "Webserver Arduino Ingeimaks" page appears with an icon.
+4. **The command.** A click on the icon reloads the page with `?on` or `?off` at the end of the address. Arduino reads that word and changes the state of **pin 7**.
+
+In the sketch `?on` drives the pin LOW and `?off` drives it HIGH. That is the right logic for many relay modules and for an LED wired to 5 V. If your LED is wired between pin 7 and GND and you see it doing the opposite, swap `LOW` and `HIGH` in those two lines.
+
+## Pins to keep free
+
+The Ethernet Shield talks to Arduino over the SPI port: on an Arduino Uno it uses pins **10, 11, 12 and 13**, plus **pin 4** for the microSD card. Use the others for LEDs, sensors and relays.
+
+## If the page does not open
+
+- The serial monitor shows `0.0.0.0`: the router did not assign an address. Check the cable and that the lights on the Ethernet socket are on.
+- The computer or phone must be on the **same network** as the Arduino.
+- After plugging in the cable, press the reset button on the board so the address request starts again.
 
 ## Code
 

@@ -3,6 +3,7 @@ titolo: "Assembling a 3D printer: the complete guide to building your own DIY pr
 titoloSeo: "Assembling a 3D printer: the complete guide"
 slug: "3d-printer-electronics-assembly"
 descrizione: "How to assemble a 3D printer with this detailed guide. Learn the essential steps for wiring the electronics and building your own 3D printer."
+serve: [["RUMBA board","with the Marlin firmware already loaded"],["Stepper motor drivers","A4988 or DRV8825"],["Power supply","12 to 35 V"],["RepRap LCD display","mind the connectors that need swapping"],["Multimeter","to set the VREF on the drivers"]]
 ---
 
 Hi everyone! I'm starting to publish a series of articles on building a DIY 3D printer. In these articles I'll talk about building a printer, from making the frame to assembly, programming, cost …

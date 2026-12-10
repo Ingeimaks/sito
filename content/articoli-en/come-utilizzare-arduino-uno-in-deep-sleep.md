@@ -3,6 +3,7 @@ titolo: "How to use Arduino Uno in deep sleep"
 titoloSeo: "Arduino Uno in deep sleep: a guide to saving power"
 slug: "arduino-uno-deep-sleep"
 descrizione: "How to make the most of Arduino Uno's Deep Sleep mode to reduce the microcontroller's power consumption. Read the full guide."
+serve: [["Arduino Uno","a Nano or Pro Mini also works, same microcontroller"],["Push button","on an external interrupt pin, to wake it up"],["Breadboard and jumper wires",""]]
 ---
 
 Hi everyone, Makers, today we'll see how to use Arduino Uno in **Deep Sleep.**

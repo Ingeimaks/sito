@@ -3,6 +3,7 @@ titolo: "Learn to program Arduino Uno: a complete guide for beginners"
 titoloSeo: "Learn to program Arduino Uno: a complete guide"
 slug: "learn-to-program-arduino-uno"
 descrizione: "In this article we walk you through the first steps of programming Arduino Uno, with practical examples and detailed instructions for beginners."
+serve: [["Arduino Uno",""],["USB cable",""],["Arduino IDE","on your computer, to upload the sketch"]]
 ---
 
 Hi everyone, programming Arduino may seem like a daunting task, but it's actually quite simple once you understand the basic concepts. In this article, I'll explain how to program Arduino step by step.

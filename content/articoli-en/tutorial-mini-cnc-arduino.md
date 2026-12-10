@@ -3,6 +3,7 @@ titolo: "Arduino Uno mini CNC tutorial: step-by-step guide"
 titoloSeo: "Arduino Uno mini CNC tutorial: step-by-step guide"
 slug: "arduino-uno-mini-cnc-tutorial"
 descrizione: "In this step-by-step tutorial you'll learn how to build a mini CNC machine using Arduino Uno, two DVD drives and a few simple components."
+serve: [["Arduino Uno",""],["2 salvaged DVD drives","you use their stepper motors and sleds"],["2 L293D drivers","X axis on pins 8–11, Y axis on pins 2–5"],["Servo motor","it lifts and lowers the pen, on pin 6"],["Breadboard and jumper wires",""],["Pronterface and Inkscape","on your computer"]]
 ---
 
 Hi everyone, in this article we're going to build a project with Arduino. Specifically, we'll build a mini CNC.

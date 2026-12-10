@@ -3,6 +3,7 @@ titolo: "Driving a car with the power of thought using an ESP32 and a brainwave 
 titoloSeo: "Driving a car with your mind: ESP32 and an EEG sensor"
 slug: "mind-controlled-car-esp32-eeg-sensor"
 descrizione: "In this article I'll tell you how a car can be driven by thought, using an ESP32 and an EEG sensor taken from the \"MIND Flex\" game."
+serve: [["2 ESP32 boards","one on the sensor, one in the car: they talk over ESP-NOW"],["EEG sensor","salvaged from the Mind Flex game"],["Linear actuator","it pushes the pedal"],["3D-printed frame","STL files on Patreon"]]
 ---
 
 Hi everyone, I'm excited to share my **latest project** with you, presented in my YouTube video titled "**DRIVING A CAR WITH THE POWER OF THOUGHT using an ESP32 and a brainwave sensor**". In this article, I'll tell you how I carried out this incredible experiment, from start to finish, **using an ESP32 and an EEG sensor taken from the "MIND Flex" game**.

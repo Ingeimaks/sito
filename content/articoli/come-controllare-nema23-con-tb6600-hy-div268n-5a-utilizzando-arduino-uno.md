@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:40:34"
 categorie: ["progetti-arduino"]
 descrizione: "Controllare un motore Nema23 utilizzando il driver TB6600 HY-DIV268N-5A con Arduino. Guida dettagliata passo-passo con schema elettrico ..."
 copertina: "/wp-content/uploads/2023/03/come-controllare-nema23-con-TB6600-HY-DIV268N-5A-utilizzando-arduino.png"
+serve: [["Arduino Uno",""],["Driver TB6600 HY-DIV268N-5A","DIR sul pin 3, STEP sul pin 4, EN sul pin 5"],["Motore passo-passo NEMA 23","bipolare a 2 fasi"],["Alimentatore in continua","da 12 a 42 V, adatto alla corrente del motore"],["Cavetti",""]]
 ---
 
 Ciao a tutti, oggi vedremo come controllare un **Nema23** con il driver **TB6600 HY-DIV268N-5A** utilizzando il nostro amato **Arduino Uno**.

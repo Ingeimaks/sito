@@ -6,6 +6,7 @@ aggiornato: "2023-03-12T20:48:45"
 categorie: []
 descrizione: "Realizzare una stufa a bioetanolo fai-da-te. Tutorial passo-passo con materiali e procedura di assemblaggio."
 copertina: "/wp-content/uploads/2018/12/stufa-bioetanolo.png"
+serve: [["Lamiera di ferro tagliata","dal file .DXF in fondo all'articolo"],["Spugna di ceramica","va nel serbatoio del bruciatore"],["Bioetanolo","denaturato a 96°"]]
 ---
 
 Ciao a tutti, finalmente è arrivato l’inverno e con lui anche il freddo. Ed è per questo motivo che ho deciso di realizzare questa stufa a bio-etanolo ventilata fai da te. Innanzitutto volevo chiarire la differenza fra etanolo e bioetanolo.

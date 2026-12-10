@@ -6,6 +6,7 @@ aggiornato: "2023-03-26T18:56:06"
 categorie: ["progetti-arduino"]
 descrizione: "Guida all'utilizzo di Arduino e moduli Bluetooth HC-05 e HC-06 per controllare un LED: progetti e applicazioni."
 copertina: "/wp-content/uploads/2023/03/accendere-led-arduino-bluetooth.png"
+serve: [["Arduino Uno",""],["Modulo Bluetooth HC-06","va bene anche l'HC-05"],["LED",""],["Resistenza da 220 Ω",""],["Smartphone o tablet Android","con l'app fatta con MIT App Inventor"],["Breadboard e cavetti",""]]
 ---
 
 Ciao a tutti, in questo articolo andremo a realizzare una connessione fra **Arduino e uno Smartphone Android**, con la connettività Bluetooth **(Hc-05, Hc-06)** in più andremo anche a realizzare un’applicazione con **MITAppInventor2**.
