@@ -71,6 +71,8 @@ Su Aruba rimetti i valori attuali della tabella (A `89.46.107.242`, AAAA `2a00:6
 
 Obiettivo: tenere solo dominio ed email, da subito e non dal rinnovo di maggio.
 
+**Stato: richiesta inviata il 10/12/2026 da Giovanni, ID `19326504A`.** Aruba fa le prime verifiche e scrive a `ingeimaks@hotmail.com` prima di procedere. Costo indicato dal pannello: 10 € + IVA per la modifica durante l'annualità, più eventuale differenza tra i due servizi. Prima di accettare: farsi confermare che caselle e messaggi restano e che la gestione DNS (record A, AAAA, CNAME) resta disponibile.
+
 **L'ordine conta.** Quando Aruba toglie l'hosting, il vecchio WordPress sparisce. Quindi:
 
 1. copia di sicurezza di WordPress (vedi sotto);
