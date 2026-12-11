@@ -25,7 +25,7 @@ export function Testata({
           </span>
         </p>
         <div className="py-12 md:py-16">
-          <h1 className="titolo max-w-4xl text-balance text-[1.9rem] min-[420px]:text-4xl sm:text-5xl lg:text-6xl">{titolo}</h1>
+          <h1 className="titolo max-w-4xl text-balance text-[1.6rem] min-[360px]:text-[1.75rem] min-[390px]:text-[1.9rem] min-[420px]:text-4xl sm:text-5xl lg:text-6xl">{titolo}</h1>
           {children && <div className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">{children}</div>}
         </div>
       </div>

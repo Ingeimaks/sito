@@ -107,9 +107,10 @@
     text-transform: uppercase;
     letter-spacing: -0.02em;
     line-height: 0.94;
-    /* Rete di sicurezza su schermi stretti: le parole lunghe vanno a capo con il trattino. */
+    /* Le parole dei titoli non si spezzano mai con il trattino: le dimensioni sono scelte perché
+       ogni parola stia su una riga. break-word resta solo come ultima rete su schermi strettissimi. */
     overflow-wrap: break-word;
-    hyphens: auto;
+    hyphens: manual;
   }
 
   /* Passata di evidenziatore sotto una parola. */

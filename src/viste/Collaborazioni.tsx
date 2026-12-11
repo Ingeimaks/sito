@@ -194,7 +194,7 @@ export default function Collaborazioni({ lingua }: { lingua: Lingua }) {
           <span aria-hidden="true">—</span>
           <span>{t.formatiEtichetta}</span>
         </p>
-        <h2 className="titolo mt-5 text-3xl sm:text-5xl">{t.formatiTitolo}</h2>
+        <h2 className="titolo mt-5 text-[1.45rem] min-[400px]:text-3xl sm:text-5xl">{t.formatiTitolo}</h2>
         <p className="mt-3 max-w-xl text-muted-foreground">{t.formatiIntro}</p>
         <ol className="mt-8 grid gap-4 md:grid-cols-3">
           {t.formati.map((f, i) => (
@@ -221,7 +221,7 @@ export default function Collaborazioni({ lingua }: { lingua: Lingua }) {
             <span aria-hidden="true">—</span>
             <span>{t.lineaEtichetta}</span>
           </p>
-          <h2 className="titolo mt-5 text-3xl sm:text-5xl">{t.lineaTitolo}</h2>
+          <h2 className="titolo mt-5 text-[1.45rem] min-[400px]:text-3xl sm:text-5xl">{t.lineaTitolo}</h2>
           <p className="mt-3 max-w-xl text-muted-foreground">{t.lineaIntro}</p>
           <dl className="mt-8 grid gap-6 md:grid-cols-3">
             {t.policy.map((p) => (
@@ -241,7 +241,7 @@ export default function Collaborazioni({ lingua }: { lingua: Lingua }) {
           <span aria-hidden="true">—</span>
           <span>{t.brandEtichetta}</span>
         </p>
-        <h2 className="titolo mt-5 text-3xl sm:text-5xl">{t.brandTitolo}</h2>
+        <h2 className="titolo mt-5 text-[1.45rem] min-[400px]:text-3xl sm:text-5xl">{t.brandTitolo}</h2>
         <ul className="mt-8 grid grid-cols-3 border-l border-t sm:grid-cols-4 md:grid-cols-6">
           {partner.map(([nome, immagine]) => (
             <li key={nome} className="flex h-20 items-center justify-center border-b border-r p-4">

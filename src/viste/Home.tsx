@@ -243,7 +243,7 @@ export default function Home({ lingua }: { lingua: Lingua }) {
 
           <div className="grid items-center gap-10 py-12 md:grid-cols-[1.08fr_1fr] md:gap-6 md:py-16 lg:gap-12">
             <div>
-              <h1 className="titolo text-[2.05rem] min-[420px]:text-[2.4rem] sm:text-[3.4rem] md:text-[2.5rem] lg:text-[3.35rem] xl:text-[3.6rem]">
+              <h1 className="titolo text-[2.05rem] min-[420px]:text-[2.4rem] sm:text-[3.3rem] md:text-[2.5rem] lg:text-[3.35rem] xl:text-[3.6rem]">
                 {t.titolo[0]}
                 <span className="evidenzia">{t.titolo[1]}</span>
               </h1>
@@ -290,7 +290,7 @@ export default function Home({ lingua }: { lingua: Lingua }) {
       <section className="section grid gap-10 lg:grid-cols-12">
         <div className="lg:col-span-4">
           {sezione("1", t.s1)}
-          <h2 className="titolo mt-5 text-4xl lg:text-[2.1rem] xl:text-[2.6rem]">{t.numeri}</h2>
+          <h2 className="titolo mt-5 text-4xl lg:text-[1.9rem] xl:text-[2.35rem]">{t.numeri}</h2>
           <p className="mt-5 max-w-xs leading-relaxed text-muted-foreground">{t.numeriTesto}</p>
         </div>
 
@@ -435,7 +435,7 @@ export default function Home({ lingua }: { lingua: Lingua }) {
         <div className="section grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-4">
             {sezione("4", t.s4)}
-            <h2 className="titolo mt-5 text-4xl lg:text-[2.1rem] xl:text-[2.6rem]">{t.impara}</h2>
+            <h2 className="titolo mt-5 text-4xl lg:text-[1.9rem] xl:text-[2.35rem]">{t.impara}</h2>
             <p className="mt-5 max-w-xs leading-relaxed text-muted-foreground">{t.imparaTesto}</p>
             <Link href={pagine.progetti[lingua]} className="btn btn-primary mt-7">
               {t.tutteGuide} <Freccia />
@@ -492,9 +492,15 @@ export default function Home({ lingua }: { lingua: Lingua }) {
       <section className="section grid gap-10 lg:grid-cols-12">
         <div className="lg:col-span-4">
           {sezione("6", t.s6)}
-          <h2 className="titolo mt-5 text-4xl lg:text-[2.1rem] xl:text-[2.6rem]">
+          {/* "Collaborazioni" è una parola sola e lunga: ha misure sue, così sta sempre su una riga senza trattino. */}
+          <h2
+            className={
+              lingua === "it"
+                ? "titolo mt-5 text-[1.5rem] min-[420px]:text-[2rem] sm:text-4xl lg:text-[1.5rem] xl:text-[1.85rem]"
+                : "titolo mt-5 text-4xl lg:text-[1.9rem] xl:text-[2.35rem]"
+            }
+          >
             {t.collab[0]}
-            {lingua === "it" && <>&shy;</>}
             {t.collab[1]}
           </h2>
           <p className="mt-5 max-w-xs leading-relaxed text-muted-foreground">{t.collabTesto}</p>
@@ -541,7 +547,7 @@ export default function Home({ lingua }: { lingua: Lingua }) {
       {/* ---------- Chiusura ---------- */}
       <section className="border-t border-ink bg-paper-2">
         <div className="section flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-          <h2 className="titolo max-w-3xl text-4xl sm:text-5xl lg:text-6xl">
+          <h2 className="titolo max-w-3xl text-4xl sm:text-5xl md:text-4xl lg:text-6xl">
             {t.chiusura[0]}
             <span className="evidenzia">{t.chiusura[1]}</span>
           </h2>
