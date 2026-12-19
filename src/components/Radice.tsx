@@ -1,3 +1,4 @@
+import { GuardiaAnnunci } from "@/components/Annunci";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Misure } from "@/components/Misure";
@@ -24,6 +25,7 @@ export function Radice({ lingua, children }: { lingua: Lingua; children: React.R
         <Footer lingua={lingua} />
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(grafoSito(lingua))} />
         <Misure />
+        <GuardiaAnnunci />
       </body>
     </html>
   );

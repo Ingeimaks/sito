@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Script from "next/script";
 import { ArticoloCard } from "@/components/ArticoloCard";
+import { AvvisoBlocco } from "@/components/Annunci";
 import { AttivaVideo } from "@/components/AttivaVideo";
 import { IconaYoutube } from "@/components/Icone";
 import { articolo, conFuso, correlati, nomeCategoria, tuttiGliArticoli } from "@/lib/articoli";
@@ -102,7 +103,7 @@ export default function Articolo({ lingua, slug }: { lingua: Lingua; slug: strin
 
   return (
     <>
-      <article>
+      <article data-annunci>
         <header className="relative border-b border-ink">
           <div className="bg-grid absolute inset-0" aria-hidden="true" />
           <div className="relative mx-auto max-w-3xl px-4 pb-10 pt-10 sm:px-6 md:pt-14">
@@ -216,6 +217,7 @@ export default function Articolo({ lingua, slug }: { lingua: Lingua; slug: strin
       </section>
 
       <AttivaVideo />
+      <AvvisoBlocco lingua={lingua} attivo={Boolean(adsense)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(datiStrutturati)} />
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(briciole(percorso))} />
       {/* Pubblicità: solo negli articoli e solo sul dominio vero (annunci automatici di AdSense). */}
