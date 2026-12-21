@@ -10,49 +10,49 @@
       "id": "V2UXJo-gcsU",
       "titolo": "Ho provato il primo Drone a 360° al mondo: Unboxing & Primo Volo",
       "data": "2026-09-05T13:00:13+00:00",
-      "visualizzazioni": 2703
+      "visualizzazioni": 2704
     },
     {
       "id": "0rxIZ0Pih8w",
       "titolo": "La Fat Bike DEFINITIVA a norma di legge (ma sbloccabile!) 😱 Duotts F26 Lite",
       "data": "2026-08-22T13:00:32+00:00",
-      "visualizzazioni": 3335
+      "visualizzazioni": 3348
     },
     {
       "id": "VYtPrdF8PB8",
       "titolo": "Il mio PRIMO PCB Personalizzato! Dallo schema alla saldatura SMD",
       "data": "2026-08-08T13:00:23+00:00",
-      "visualizzazioni": 1216
+      "visualizzazioni": 1219
     },
     {
       "id": "2A_FhUChvtE",
       "titolo": "Ho spinto al LIMITE i 4 Toolhead della Snapmaker U1... Risultato PAZZESCO! 🤯",
       "data": "2026-07-25T13:00:36+00:00",
-      "visualizzazioni": 4509
+      "visualizzazioni": 4537
     },
     {
       "id": "5oWgXcUSbOU",
       "titolo": "Revopoint POP 4 3D Scanner - Reverse Engineering estremo!",
       "data": "2026-07-04T13:00:12+00:00",
-      "visualizzazioni": 4472
+      "visualizzazioni": 4479
     },
     {
       "id": "kq7VXfa0tMg",
       "titolo": "4 Testine e ZERO Scarti a 699$?! La Verità sulla Flashforge Creator 5",
       "data": "2026-06-29T16:00:39+00:00",
-      "visualizzazioni": 4228
+      "visualizzazioni": 4251
     },
     {
       "id": "GK07RsHQ3tU",
       "titolo": "ZimaCube 2 Pro: 1300$ per un NAS... o per il Server AI Definitivo? (Recensione Onesta)",
       "data": "2026-06-26T13:55:46+00:00",
-      "visualizzazioni": 2591
+      "visualizzazioni": 2595
     },
     {
       "id": "vUl222SlBfU",
       "titolo": "Ho Costruito una Pianta INTELLIGENTE con Arduino UNO Q si innaffia da sola + Telegram!",
       "data": "2026-05-30T13:00:19+00:00",
-      "visualizzazioni": 9189
+      "visualizzazioni": 9254
     },
     {
       "id": "8gDemgw_elc",
@@ -64,88 +64,88 @@
       "id": "Vmp_cmLDThg",
       "titolo": "Laser Sculpfun iCube Ultra 12W Diode + 1.2W IR: Recensione ITA | Incide davvero il METALLO?",
       "data": "2026-03-28T14:00:38+00:00",
-      "visualizzazioni": 4224
+      "visualizzazioni": 4230
     },
     {
       "id": "UozGRuhMvS0",
       "titolo": "Come ho utilizzato Gemini + Hitem3D per creare modelli stampabili in 3D in pochi minuti!",
       "data": "2026-03-14T14:00:53+00:00",
-      "visualizzazioni": 10296
+      "visualizzazioni": 10312
     }
   ],
   "short": [
     {
+      "id": "IwCxG-xO168",
+      "titolo": "Lettore microSD con ESP32 | Avvento in Serie 20/25",
+      "data": "2026-12-20T17:35:43+00:00",
+      "visualizzazioni": 512
+    },
+    {
+      "id": "QKAzGEZWpgw",
+      "titolo": "Potenziometro con ESP32 | Avvento in Serie 19/25",
+      "data": "2026-12-19T15:12:46+00:00",
+      "visualizzazioni": 1497
+    },
+    {
       "id": "2b2lvbSUTNg",
       "titolo": "Amplificatore e cassa con ESP32 | Avvento in Serie 18/25",
       "data": "2026-12-18T17:35:56+00:00",
-      "visualizzazioni": 1015
+      "visualizzazioni": 1212
     },
     {
       "id": "7s7kn3kgJj8",
       "titolo": "Sfida ESP32: gioco dei riflessi | Avvento in Serie 17/25",
       "data": "2026-12-17T17:35:47+00:00",
-      "visualizzazioni": 1282
+      "visualizzazioni": 1330
     },
     {
       "id": "tjZ0q45Ru5s",
       "titolo": "Accelerometro con ESP32 | Avvento in Serie 16/25",
       "data": "2026-12-16T17:35:38+00:00",
-      "visualizzazioni": 1096
+      "visualizzazioni": 1160
     },
     {
       "id": "ALOMwLmy4nQ",
       "titolo": "Sfida ESP32: joystick virtuale | Avvento in Serie 15/25",
       "data": "2026-12-15T17:37:05+00:00",
-      "visualizzazioni": 1186
+      "visualizzazioni": 1237
     },
     {
       "id": "K9-UmrncHe0",
       "titolo": "Ricevitore a infrarossi con ESP32 | Avvento in Serie 14/25",
       "data": "2026-12-14T17:34:40+00:00",
-      "visualizzazioni": 1556
+      "visualizzazioni": 1611
     },
     {
       "id": "6PnezuUbWRY",
       "titolo": "Sfida ESP32: web server | Avvento in Serie 13/25",
       "data": "2026-12-13T17:34:07+00:00",
-      "visualizzazioni": 1440
+      "visualizzazioni": 1457
     },
     {
       "id": "bCjS80_7j_g",
       "titolo": "Temperatura e umidità con ESP32 | Avvento in Serie 12/25",
       "data": "2026-12-12T17:35:24+00:00",
-      "visualizzazioni": 1433
+      "visualizzazioni": 1460
     },
     {
       "id": "9rN0SLFOeQ0",
       "titolo": "Sfida ESP32: notifiche su Telegram | Avvento in Serie 11/25",
       "data": "2026-12-11T17:35:35+00:00",
-      "visualizzazioni": 856
+      "visualizzazioni": 865
     },
     {
       "id": "tPeoHx9Ujuo",
       "titolo": "Sensore di movimento con ESP32 | Avvento in Serie 10/25",
       "data": "2026-12-10T17:34:15+00:00",
-      "visualizzazioni": 1581
+      "visualizzazioni": 1600
     },
     {
       "id": "zAoPjBx8PlY",
       "titolo": "Servomotore con ESP32 | Avvento in Serie 9/25",
       "data": "2026-12-09T17:34:20+00:00",
-      "visualizzazioni": 1412
-    },
-    {
-      "id": "6aDxPpdjPMc",
-      "titolo": "Sensore a ultrasuoni con ESP32 | Avvento in Serie 8/25",
-      "data": "2026-12-08T17:34:34+00:00",
-      "visualizzazioni": 990
-    },
-    {
-      "id": "OCbR0l0km3s",
-      "titolo": "Sfida ESP32: sensi insieme | Avvento in Serie 7/25",
-      "data": "2026-12-07T19:51:21+00:00",
-      "visualizzazioni": 1619
+      "visualizzazioni": 1423
     }
   ],
-  "aggiornato": "2026-12-19T14:48:34.460Z"
+  "aggiornato": "2026-12-21T09:29:41.755Z"
 }
