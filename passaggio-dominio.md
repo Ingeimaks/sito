@@ -129,3 +129,13 @@ Due limiti da sapere:
 ## La leva più grande dopo il passaggio
 
 L'analisi SEO segnala che 22 articoli su 39 hanno meno di 340 parole e quasi tutto il codice sta su MediaFire o Patreon invece che nella pagina. Portare il codice dentro gli articoli (a partire dai 10 più corti) e scrivere un articolo per ogni video lungo è ciò che può far crescere di più il sito.
+
+## Posta: firma DKIM e regola DMARC
+
+Serve a impedire che qualcuno spedisca email fingendosi `@ingeimaks.it`.
+
+1. **Firma DKIM: record aggiunto il 21/12/2026.** Nel pannello DNS di Aruba c'è ora il record TXT `a1._domainkey` con la chiave pubblica indicata nella guida ufficiale Aruba (la stessa pubblicata su `a1._domainkey.aruba.it`). Aruba firma da sola le email in uscita.
+2. **Verifica, da fare dopo qualche giorno:** mandare una email da `info@ingeimaks.it` a un indirizzo Gmail, aprire "Mostra originale" e controllare che compaia `DKIM: PASS` con dominio `ingeimaks.it`.
+3. **Regola DMARC, solo dopo il punto 2:** nel record TXT `_dmarc` cambiare `p=none` in `p=quarantine`. Valore attuale: `v=DMARC1; p=none; adkim=r; aspf=r;`. Per tornare indietro basta rimettere `p=none`.
+
+Per `voltvale.app` la regola è già su `quarantine` dal 10/12/2026 (DNS su Cloudflare).
